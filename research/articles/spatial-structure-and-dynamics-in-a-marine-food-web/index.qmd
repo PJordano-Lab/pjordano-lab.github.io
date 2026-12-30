@@ -1,0 +1,67 @@
+---
+title: "Spatial structure and dynamics in a marine food web"
+authors: "Carlos J. Melián, Jordi Bascompte, Pedro Jordano"
+date: '2005-04-07'
+pub-journal: "Oxford University Press eBooks"
+year: "2005"
+pages: "19–24"
+citation-detail: "2005, 19–24"
+volume-pages: "pp. 19–24"
+pub-type: "incollection"
+authors-full: "Melián, C. J., Bascompte, J. and Jordano, P."
+booktitle: "Aquatic Food Webs"
+publisher: "Oxford University PressOxford"
+isbn: "019856483X"
+doi: 10.1093/acprof:oso/9780198564836.003.0003
+citation-url: https://doi.org/10.1093/acprof:oso/9780198564836.003.0003
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Melián, C. J., Bascompte, J. and Jordano, P. 2005. Spatial structure and dynamics in a marine food web. In: *Aquatic Food Webs*, pp. 19–24. Oxford University PressOxford. <https://doi.org/10.1093/acprof:oso/9780198564836.003.0003>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Aquatic Food Webs&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1093/acprof:oso/9780198564836.003.0003" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1093/acprof:oso/9780198564836.003.0003" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1093/acprof:oso/9780198564836.003.0003){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/40607)
+[OpenAlex](https://openalex.org/W126296694)
+:::
+
+## BibTeX
+
+```bibtex
+@incollection{melin2005spatial,
+  title     = {Spatial structure and dynamics in a marine food web},
+  author    = {Melián, Carlos J. and Bascompte, Jordi and Jordano, Pedro},
+  booktitle = {Aquatic Food Webs},
+  year      = {2005},
+  pages     = {19--24},
+  publisher = {Oxford University PressOxford},
+  isbn      = {019856483X},
+  doi       = {10.1093/acprof:oso/9780198564836.003.0003},
+  url       = {https://doi.org/10.1093/acprof:oso/9780198564836.003.0003},
+  pdf       = {http://hdl.handle.net/10261/40607},
+  selected  = {false}
+}
+```

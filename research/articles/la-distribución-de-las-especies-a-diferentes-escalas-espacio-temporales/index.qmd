@@ -1,0 +1,47 @@
+---
+title: "La distribución de las especies a diferentes escalas espacio-temporales"
+authors: "Juan Arroyo, José Sebastián Carrión, Arndt Hampe et al."
+date: '2004-01-01'
+pub-journal: "DIGITAL.CSIC (Spanish National Research Council (CSIC))"
+year: "2004"
+citation-detail: "2004"
+pub-type: "incollection"
+authors-full: "Arroyo, J., Carrión, J. S., Hampe, A. and Jordano, P."
+publisher: "Consejo Superior de Investigaciones Científicas"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Arroyo, J., Carrión, J. S., Hampe, A. and Jordano, P. 2004. La distribución de las especies a diferentes escalas espacio-temporales. Consejo Superior de Investigaciones Científicas.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** DIGITAL.CSIC (Spanish National Research Council (CSIC))&emsp;&emsp;**Open Access:** Yes
+
+**Citations:** 30
+
+## Links
+
+::: {.paper-links}
+[PDF](http://hdl.handle.net/10261/40604)
+[OpenAlex](https://openalex.org/W1167039079)
+:::
+
+## BibTeX
+
+```bibtex
+@incollection{arroyo2004la,
+  title     = {La distribución de las especies a diferentes escalas espacio-temporales},
+  author    = {Arroyo, Juan and Carrión, José Sebastián and Hampe, Arndt and Jordano, Pedro},
+  booktitle = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
+  year      = {2004},
+  publisher = {Consejo Superior de Investigaciones Científicas},
+  pdf       = {http://hdl.handle.net/10261/40604},
+  selected  = {false}
+}
+```

@@ -1,0 +1,65 @@
+---
+title: "Plant-animal mutualism effectiveness in native and transformed habitats: Assessing the coupled outcomes of pollination and seed dispersal"
+authors: "Francisco E. Fontúrbel, Pedro Jordano, Rodrigo G. Medel"
+date: '2017-09-18'
+pub-journal: "Perspectives in Plant Ecology, Evolution and Systematics"
+year: "2017"
+volume: "28"
+pages: "87–95"
+citation-detail: "2017, 28: 87–95"
+volume-pages: "Vol. 28: 87–95"
+authors-full: "Fontúrbel, F. E., Jordano, P. and Medel, R. G."
+publisher: "Elsevier BV"
+doi: 10.1016/j.ppees.2017.09.003
+citation-url: https://doi.org/10.1016/j.ppees.2017.09.003
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Fontúrbel, F. E., Jordano, P. and Medel, R. G. 2017. Plant-animal mutualism effectiveness in native and transformed habitats: Assessing the coupled outcomes of pollination and seed dispersal. *Perspectives in Plant Ecology, Evolution and Systematics* 28: 87–95. <https://doi.org/10.1016/j.ppees.2017.09.003>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Perspectives in Plant Ecology, Evolution and Systematics&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1016/j.ppees.2017.09.003" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1016/j.ppees.2017.09.003" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1016/j.ppees.2017.09.003){.paper-link-primary}
+[PDF](http://repositorio.uchile.cl/handle/2250/148534)
+[OpenAlex](https://openalex.org/W2755919136)
+:::
+
+## BibTeX
+
+```bibtex
+@article{fontrbel2017plantanimal,
+  title     = {Plant-animal mutualism effectiveness in native and transformed habitats: Assessing the coupled outcomes of pollination and seed dispersal},
+  author    = {Fontúrbel, Francisco E. and Jordano, Pedro and Medel, Rodrigo G.},
+  journal   = {Perspectives in Plant Ecology, Evolution and Systematics},
+  year      = {2017},
+  volume    = {28},
+  pages     = {87--95},
+  doi       = {10.1016/j.ppees.2017.09.003},
+  url       = {https://doi.org/10.1016/j.ppees.2017.09.003},
+  pdf       = {http://repositorio.uchile.cl/handle/2250/148534},
+  abbr      = {PPES},
+  selected  = {false}
+}
+```

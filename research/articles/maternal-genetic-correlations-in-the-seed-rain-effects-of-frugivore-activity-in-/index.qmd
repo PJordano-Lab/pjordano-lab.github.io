@@ -1,0 +1,64 @@
+---
+title: "Maternal genetic correlations in the seed rain: effects of frugivore activity in heterogeneous landscapes"
+authors: "Cristina García, Pedro Jordano, Juan Arroyo et al."
+date: '2009-10-13'
+pub-journal: "Journal of Ecology"
+year: "2009"
+volume: "97"
+pages: "1424–1435"
+citation-detail: "2009, 97: 1424–1435"
+volume-pages: "Vol. 97: 1424–1435"
+authors-full: "García, C., Jordano, P., Arroyo, J. and Godoy, J. A."
+publisher: "Wiley"
+doi: 10.1111/j.1365-2745.2009.01577.x
+citation-url: https://doi.org/10.1111/j.1365-2745.2009.01577.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+García, C., Jordano, P., Arroyo, J. and Godoy, J. A. 2009. Maternal genetic correlations in the seed rain: effects of frugivore activity in heterogeneous landscapes. *Journal of Ecology* 97: 1424–1435. <https://doi.org/10.1111/j.1365-2745.2009.01577.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Journal of Ecology&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1365-2745.2009.01577.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1365-2745.2009.01577.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1365-2745.2009.01577.x){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2160536054)
+:::
+
+## BibTeX
+
+```bibtex
+@article{garca2009maternal,
+  title     = {Maternal genetic correlations in the seed rain: effects of frugivore activity in heterogeneous landscapes},
+  author    = {García, Cristina and Jordano, Pedro and Arroyo, Juan and Godoy, José Antonio},
+  journal   = {Journal of Ecology},
+  year      = {2009},
+  volume    = {97},
+  number    = {6},
+  pages     = {1424--1435},
+  doi       = {10.1111/j.1365-2745.2009.01577.x},
+  url       = {https://doi.org/10.1111/j.1365-2745.2009.01577.x},
+  abbr      = {JE},
+  selected  = {false}
+}
+```

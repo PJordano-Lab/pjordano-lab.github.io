@@ -5,8 +5,9 @@ date: '2026-04-29'
 pub-journal: "Oikos"
 year: "2026"
 volume: "2026"
-citation-detail: "2026, 2026"
-volume-pages: "Vol. 2026"
+pages: "e11991"
+citation-detail: "2026, 2026: e11991"
+volume-pages: "Vol. 2026: e11991"
 authors-full: "Jordano, P."
 publisher: "Wiley"
 doi: 10.1002/oik.11991
@@ -18,7 +19,7 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Jordano, P. 2026. The biodiversity of plant–frugivore interactions: types, functions and consequences. *Oikos* 2026. <https://doi.org/10.1002/oik.11991>
+Jordano, P. 2026. The biodiversity of plant–frugivore interactions: types, functions and consequences. *Oikos* 2026: e11991. <https://doi.org/10.1002/oik.11991>
 :::
 <!-- full-reference:end -->
 
@@ -56,6 +57,7 @@ Jordano, P. 2026. The biodiversity of plant–frugivore interactions: types, fun
   year      = {2026},
   volume    = {2026},
   number    = {9},
+  pages     = {e11991},
   doi       = {10.1002/oik.11991},
   url       = {https://doi.org/10.1002/oik.11991},
   pdf       = {https://www.biorxiv.org/content/biorxiv/early/2025/11/14/2025.11.14.688423.full.pdf},

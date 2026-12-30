@@ -1,0 +1,58 @@
+---
+title: "Functional extinction debt in long-lived plants"
+authors: "Sebastián Cordero, Pedro Jordano"
+date: '2026-12-01'
+pub-journal: "Trends in Ecology & Evolution"
+year: "2026"
+citation-detail: "2026"
+authors-full: "Cordero, S. and Jordano, P."
+publisher: "Elsevier BV"
+doi: 10.1016/j.tree.2026.11.008
+citation-url: https://doi.org/10.1016/j.tree.2026.11.008
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Cordero, S. and Jordano, P. 2026. Functional extinction debt in long-lived plants. *Trends in Ecology & Evolution*. <https://doi.org/10.1016/j.tree.2026.11.008>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Trends in Ecology & Evolution&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1016/j.tree.2026.11.008" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1016/j.tree.2026.11.008" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1016/j.tree.2026.11.008){.paper-link-primary}
+[OpenAlex](https://openalex.org/W7244404389)
+:::
+
+## BibTeX
+
+```bibtex
+@article{cordero2026functional,
+  title     = {Functional extinction debt in long-lived plants},
+  author    = {Cordero, Sebastián and Jordano, Pedro},
+  journal   = {Trends in Ecology \& Evolution},
+  year      = {2026},
+  doi       = {10.1016/j.tree.2026.11.008},
+  url       = {https://doi.org/10.1016/j.tree.2026.11.008},
+  abbr      = {TEE},
+  selected  = {false}
+}
+```

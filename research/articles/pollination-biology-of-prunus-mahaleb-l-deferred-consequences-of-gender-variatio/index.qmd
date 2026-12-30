@@ -1,0 +1,66 @@
+---
+title: "Pollination biology of Prunus mahaleb L.: deferred consequences of gender variation for fecundity and seed size"
+authors: "Pedro Jordano"
+date: '1993-09-01'
+pub-journal: "Biological Journal of the Linnean Society"
+year: "1993"
+volume: "50"
+pages: "65–84"
+citation-detail: "1993, 50: 65–84"
+volume-pages: "Vol. 50: 65–84"
+authors-full: "Jordano, P."
+publisher: "Oxford University Press"
+doi: 10.1111/j.1095-8312.1993.tb00919.x
+citation-url: https://doi.org/10.1111/j.1095-8312.1993.tb00919.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 1993. Pollination biology of Prunus mahaleb L.: deferred consequences of gender variation for fecundity and seed size. *Biological Journal of the Linnean Society* 50: 65–84. <https://doi.org/10.1111/j.1095-8312.1993.tb00919.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Biological Journal of the Linnean Society&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1095-8312.1993.tb00919.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1095-8312.1993.tb00919.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1095-8312.1993.tb00919.x){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/42654)
+[OpenAlex](https://openalex.org/W2105374023)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano1993pollination,
+  title     = {Pollination biology of Prunus mahaleb L.: deferred consequences of gender variation for fecundity and seed size},
+  author    = {Jordano, Pedro},
+  journal   = {Biological Journal of the Linnean Society},
+  year      = {1993},
+  volume    = {50},
+  number    = {1},
+  pages     = {65--84},
+  doi       = {10.1111/j.1095-8312.1993.tb00919.x},
+  url       = {https://doi.org/10.1111/j.1095-8312.1993.tb00919.x},
+  pdf       = {http://hdl.handle.net/10261/42654},
+  abbr      = {BJLS},
+  selected  = {false}
+}
+```

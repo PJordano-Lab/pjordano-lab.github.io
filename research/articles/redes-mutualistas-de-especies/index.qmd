@@ -1,0 +1,50 @@
+---
+title: "Redes mutualistas de especies"
+authors: "Jordi Bascompte, Pedro Jordano"
+date: '2008-09-01'
+pub-journal: "DIGITAL.CSIC (Spanish National Research Council (CSIC))"
+year: "2008"
+pages: "50–59"
+citation-detail: "2008, 50–59"
+volume-pages: "pp. 50–59"
+authors-full: "Bascompte, J. and Jordano, P."
+publisher: "Consejo Superior de Investigaciones Científicas"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Bascompte, J. and Jordano, P. 2008. Redes mutualistas de especies. *DIGITAL.CSIC (Spanish National Research Council (CSIC))* 50–59.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** DIGITAL.CSIC (Spanish National Research Council (CSIC))&emsp;&emsp;**Open Access:** Yes
+
+**Citations:** 4
+
+## Links
+
+::: {.paper-links}
+[PDF](https://digital.csic.es/bitstream/10261/38401/1/Bascompte%26Jordano_2008_InvCiencia.pdf)
+[OpenAlex](https://openalex.org/W1489764016)
+:::
+
+## BibTeX
+
+```bibtex
+@article{bascompte2008redes,
+  title     = {Redes mutualistas de especies},
+  author    = {Bascompte, Jordi and Jordano, Pedro},
+  journal   = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
+  year      = {2008},
+  number    = {384},
+  pages     = {50--59},
+  pdf       = {https://digital.csic.es/bitstream/10261/38401/1/Bascompte%26Jordano_2008_InvCiencia.pdf},
+  abbr      = {NRC},
+  selected  = {false}
+}
+```

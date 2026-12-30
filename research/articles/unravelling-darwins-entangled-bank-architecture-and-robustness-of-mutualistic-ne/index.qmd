@@ -1,0 +1,66 @@
+---
+title: "Unravelling Darwin's entangled bank: architecture and robustness of mutualistic networks with multiple interaction types"
+authors: "Wesley Dáttilo, Nubia Zoe Lara-Rodríguez, Pedro Jordano et al."
+date: '2016-11-30'
+pub-journal: "Proceedings of the Royal Society B: Biological Sciences"
+year: "2016"
+volume: "283"
+pages: "20161564"
+citation-detail: "2016, 283: 20161564"
+volume-pages: "Vol. 283: 20161564"
+authors-full: "Dáttilo, W., Lara-Rodríguez, N. Z., Jordano, P., Guimarães, P. R., Thompson, J. N., Marquis, R. J., Medeiros, L. P., Ortiz‐Pulido, R., Marcos-García, M. Á. and Rico‐Gray, V."
+publisher: "Royal Society"
+doi: 10.1098/rspb.2016.1564
+citation-url: https://doi.org/10.1098/rspb.2016.1564
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Dáttilo, W., Lara-Rodríguez, N. Z., Jordano, P., Guimarães, P. R., Thompson, J. N., Marquis, R. J., Medeiros, L. P., Ortiz‐Pulido, R., Marcos-García, M. Á. and Rico‐Gray, V. 2016. Unravelling Darwin's entangled bank: architecture and robustness of mutualistic networks with multiple interaction types. *Proceedings of the Royal Society B: Biological Sciences* 283: 20161564. <https://doi.org/10.1098/rspb.2016.1564>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Proceedings of the Royal Society B: Biological Sciences&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1098/rspb.2016.1564" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1098/rspb.2016.1564" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1098/rspb.2016.1564){.paper-link-primary}
+[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC5136579/pdf/rspb20161564.pdf)
+[OpenAlex](https://openalex.org/W2556148975)
+:::
+
+## BibTeX
+
+```bibtex
+@article{dttilo2016unravelling,
+  title     = {Unravelling Darwin's entangled bank: architecture and robustness of mutualistic networks with multiple interaction types},
+  author    = {Dáttilo, Wesley and Lara-Rodríguez, Nubia Zoe and Jordano, Pedro and Guimarães, Paulo R. and Thompson, John N. and Marquis, Robert J. and Medeiros, Lucas P. and Ortiz‐Pulido, Raúl and Marcos-García, Ma Ángeles and Rico‐Gray, Víctor},
+  journal   = {Proceedings of the Royal Society B: Biological Sciences},
+  year      = {2016},
+  volume    = {283},
+  number    = {1843},
+  pages     = {20161564},
+  doi       = {10.1098/rspb.2016.1564},
+  url       = {https://doi.org/10.1098/rspb.2016.1564},
+  pdf       = {https://pmc.ncbi.nlm.nih.gov/articles/PMC5136579/pdf/rspb20161564.pdf},
+  abbr      = {PRSBBS},
+  selected  = {false}
+}
+```

@@ -1,0 +1,66 @@
+---
+title: "The timing of frugivore‐mediated seed dispersal effectiveness"
+authors: "Juan P. González‐Varo, Juan Arroyo, Pedro Jordano"
+date: '2018-09-17'
+pub-journal: "Molecular Ecology"
+year: "2018"
+volume: "28"
+pages: "219–231"
+citation-detail: "2018, 28: 219–231"
+volume-pages: "Vol. 28: 219–231"
+authors-full: "González‐Varo, J. P., Arroyo, J. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/mec.14850
+citation-url: https://doi.org/10.1111/mec.14850
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+González‐Varo, J. P., Arroyo, J. and Jordano, P. 2018. The timing of frugivore‐mediated seed dispersal effectiveness. *Molecular Ecology* 28: 219–231. <https://doi.org/10.1111/mec.14850>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Molecular Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/mec.14850" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/mec.14850" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/mec.14850){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.14850)
+[OpenAlex](https://openalex.org/W2889430216)
+:::
+
+## BibTeX
+
+```bibtex
+@article{gonzlezvaro2018timing,
+  title     = {The timing of frugivore‐mediated seed dispersal effectiveness},
+  author    = {González‐Varo, Juan P. and Arroyo, Juan and Jordano, Pedro},
+  journal   = {Molecular Ecology},
+  year      = {2018},
+  volume    = {28},
+  number    = {2},
+  pages     = {219--231},
+  doi       = {10.1111/mec.14850},
+  url       = {https://doi.org/10.1111/mec.14850},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.14850},
+  abbr      = {ME},
+  selected  = {false}
+}
+```

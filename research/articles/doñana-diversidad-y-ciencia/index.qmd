@@ -1,0 +1,46 @@
+---
+title: "Doñana, diversidad y ciencia"
+authors: "Regla Alonso Miura, Fernando Toro Álvarez, Juan Luís Arsuaga et al."
+date: '2007-01-01'
+pub-journal: "DIGITAL.CSIC (Spanish National Research Council (CSIC))"
+year: "2007"
+citation-detail: "2007"
+pub-type: "book"
+authors-full: "Miura, R. A., Álvarez, F. T., Arsuaga, J. L., Bascompte, J., Nogueira, H. C., de Castro, M. D., Paniagua, C. D., Díaz-Delgado, R., Donázar, J. A., Díaz, P. F., Díaz, C. F., Palacios, J. M. F., Ferrer, M., Murillo, P. G., Ruiz, J. M. G., Popa‐Lisseanu, A. G., Garrido, H., Palacios, M. G., Godoy, J. A., Jordano, P., Franquelo, R. M., de la Morena, B. A., Negro, J. J., Palomares, F., Ramo‐Tello, C., de Buruaga, M. S., Serrano, L. and Soler, M."
+publisher: "Consejo Superior de Investigaciones Científicas"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Miura, R. A., Álvarez, F. T., Arsuaga, J. L., Bascompte, J., Nogueira, H. C., de Castro, M. D., Paniagua, C. D., Díaz-Delgado, R., Donázar, J. A., Díaz, P. F., Díaz, C. F., Palacios, J. M. F., Ferrer, M., Murillo, P. G., Ruiz, J. M. G., Popa‐Lisseanu, A. G., Garrido, H., Palacios, M. G., Godoy, J. A., Jordano, P., Franquelo, R. M., de la Morena, B. A., Negro, J. J., Palomares, F., Ramo‐Tello, C., de Buruaga, M. S., Serrano, L. and Soler, M. 2007. *Doñana, diversidad y ciencia*. Consejo Superior de Investigaciones Científicas.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Consejo Superior de Investigaciones Científicas&emsp;&emsp;**Open Access:** Yes
+
+**Citations:** 0
+
+## Links
+
+::: {.paper-links}
+[PDF](https://digital.csic.es/bitstream/10261/27296/1/donana.pdf)
+[OpenAlex](https://openalex.org/W2885659)
+:::
+
+## BibTeX
+
+```bibtex
+@book{miura2007doana,
+  title     = {Doñana, diversidad y ciencia},
+  author    = {Miura, Regla Alonso and Álvarez, Fernando Toro and Arsuaga, Juan Luís and Bascompte, Jordi and Nogueira, Hermelindo Castro and Castro, Miguel Delibes de and Paniagua, Carmen Díaz and Díaz-Delgado, Ricardo and Donázar, José Antonio and Díaz, Pilar Fernández and Díaz, Carmen Fernández and Palacios, José María Fernández and Ferrer, Miguel and Murillo, Pablo García and Ruiz, José Manuel García and Popa‐Lisseanu, Ana G. and Garrido, Héctor and Palacios, Manuel Garrido and Godoy, José Antonio and Jordano, Pedro and Franquelo, Rosalía Martín and Morena, B. A. de la and Negro, Juan J. and Palomares, Francisço and Ramo‐Tello, Cristina and Buruaga, Mario Sáenz de and Serrano, Laura and Soler, Manuel},
+  year      = {2007},
+  publisher = {Consejo Superior de Investigaciones Científicas},
+  pdf       = {https://digital.csic.es/bitstream/10261/27296/1/donana.pdf},
+  selected  = {false}
+}
+```

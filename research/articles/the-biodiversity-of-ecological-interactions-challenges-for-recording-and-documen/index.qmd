@@ -1,0 +1,65 @@
+---
+title: "The Biodiversity of Ecological Interactions: Challenges for recording and documenting the Web of Life"
+authors: "Pedro Jordano"
+date: '2021-09-21'
+pub-journal: "Biodiversity Information Science and Standards"
+year: "2021"
+volume: "5"
+pages: "e75564"
+citation-detail: "2021, 5: e75564"
+volume-pages: "Vol. 5: e75564"
+authors-full: "Jordano, P."
+publisher: "Pensoft Publishers"
+doi: 10.3897/biss.5.75564
+citation-url: https://doi.org/10.3897/biss.5.75564
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 2021. The Biodiversity of Ecological Interactions: Challenges for recording and documenting the Web of Life. *Biodiversity Information Science and Standards* 5: e75564. <https://doi.org/10.3897/biss.5.75564>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Biodiversity Information Science and Standards&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.3897/biss.5.75564" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.3897/biss.5.75564" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.3897/biss.5.75564){.paper-link-primary}
+[PDF](https://biss.pensoft.net/article/75564/download/pdf/)
+[OpenAlex](https://openalex.org/W3201449494)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2021biodiversity,
+  title     = {The Biodiversity of Ecological Interactions: Challenges for recording and documenting the Web of Life},
+  author    = {Jordano, Pedro},
+  journal   = {Biodiversity Information Science and Standards},
+  year      = {2021},
+  volume    = {5},
+  pages     = {e75564},
+  doi       = {10.3897/biss.5.75564},
+  url       = {https://doi.org/10.3897/biss.5.75564},
+  pdf       = {https://biss.pensoft.net/article/75564/download/pdf/},
+  abbr      = {BISS},
+  selected  = {false}
+}
+```

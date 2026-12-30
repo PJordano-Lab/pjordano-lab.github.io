@@ -1,0 +1,66 @@
+---
+title: "The modularity of pollination networks"
+authors: "Jens Mogens Olesen, Jordi Bascompte, Yoko Luise Dupont et al."
+date: '2007-12-11'
+pub-journal: "Proceedings of the National Academy of Sciences"
+year: "2007"
+volume: "104"
+pages: "19891–19896"
+citation-detail: "2007, 104: 19891–19896"
+volume-pages: "Vol. 104: 19891–19896"
+authors-full: "Olesen, J. M., Bascompte, J., Dupont, Y. L. and Jordano, P."
+publisher: "National Academy of Sciences"
+doi: 10.1073/pnas.0706375104
+citation-url: https://doi.org/10.1073/pnas.0706375104
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Olesen, J. M., Bascompte, J., Dupont, Y. L. and Jordano, P. 2007. The modularity of pollination networks. *Proceedings of the National Academy of Sciences* 104: 19891–19896. <https://doi.org/10.1073/pnas.0706375104>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Proceedings of the National Academy of Sciences&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1073/pnas.0706375104" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1073/pnas.0706375104" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1073/pnas.0706375104){.paper-link-primary}
+[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC2148393/pdf/zpq19891.pdf)
+[OpenAlex](https://openalex.org/W2070304262)
+:::
+
+## BibTeX
+
+```bibtex
+@article{olesen2007modularity,
+  title     = {The modularity of pollination networks},
+  author    = {Olesen, Jens Mogens and Bascompte, Jordi and Dupont, Yoko Luise and Jordano, Pedro},
+  journal   = {Proceedings of the National Academy of Sciences},
+  year      = {2007},
+  volume    = {104},
+  number    = {50},
+  pages     = {19891--19896},
+  doi       = {10.1073/pnas.0706375104},
+  url       = {https://doi.org/10.1073/pnas.0706375104},
+  pdf       = {https://pmc.ncbi.nlm.nih.gov/articles/PMC2148393/pdf/zpq19891.pdf},
+  abbr      = {PNAS},
+  selected  = {false}
+}
+```

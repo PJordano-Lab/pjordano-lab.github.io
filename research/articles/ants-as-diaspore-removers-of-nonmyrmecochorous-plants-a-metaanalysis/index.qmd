@@ -1,0 +1,64 @@
+---
+title: "Ants as diaspore removers of non‐myrmecochorous plants: a meta‐analysis"
+authors: "Diego Vinicius Anjos, Laura Carolina Leal, Pedro Jordano et al."
+date: '2020-04-09'
+pub-journal: "Oikos"
+year: "2020"
+volume: "129"
+pages: "775–786"
+citation-detail: "2020, 129: 775–786"
+volume-pages: "Vol. 129: 775–786"
+authors-full: "Anjos, D. V., Leal, L. C., Jordano, P. and Del‐Claro, K."
+publisher: "Wiley"
+doi: 10.1111/oik.06940
+citation-url: https://doi.org/10.1111/oik.06940
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Anjos, D. V., Leal, L. C., Jordano, P. and Del‐Claro, K. 2020. Ants as diaspore removers of non‐myrmecochorous plants: a meta‐analysis. *Oikos* 129: 775–786. <https://doi.org/10.1111/oik.06940>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Oikos&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/oik.06940" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/oik.06940" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/oik.06940){.paper-link-primary}
+[OpenAlex](https://openalex.org/W3013105633)
+:::
+
+## BibTeX
+
+```bibtex
+@article{anjos2020ants,
+  title     = {Ants as diaspore removers of non‐myrmecochorous plants: a meta‐analysis},
+  author    = {Anjos, Diego Vinicius and Leal, Laura Carolina and Jordano, Pedro and Del‐Claro, Kleber},
+  journal   = {Oikos},
+  year      = {2020},
+  volume    = {129},
+  number    = {6},
+  pages     = {775--786},
+  doi       = {10.1111/oik.06940},
+  url       = {https://doi.org/10.1111/oik.06940},
+  abbr      = {O},
+  selected  = {false}
+}
+```

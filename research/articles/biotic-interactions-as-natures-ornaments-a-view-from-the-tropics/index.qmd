@@ -1,0 +1,64 @@
+---
+title: "Biotic Interactions as Nature's Ornaments: A View from the Tropics"
+authors: "Pedro Jordano"
+date: '2014-06-10'
+pub-journal: "BioScience"
+year: "2014"
+volume: "64"
+pages: "630–631"
+citation-detail: "2014, 64: 630–631"
+volume-pages: "Vol. 64: 630–631"
+authors-full: "Jordano, P."
+publisher: "Oxford University Press"
+doi: 10.1093/biosci/biu081
+citation-url: https://doi.org/10.1093/biosci/biu081
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 2014. Biotic Interactions as Nature's Ornaments: A View from the Tropics. *BioScience* 64: 630–631. <https://doi.org/10.1093/biosci/biu081>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** BioScience&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1093/biosci/biu081" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1093/biosci/biu081" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1093/biosci/biu081){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2118433593)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2014biotic,
+  title     = {Biotic Interactions as Nature's Ornaments: A View from the Tropics},
+  author    = {Jordano, Pedro},
+  journal   = {BioScience},
+  year      = {2014},
+  volume    = {64},
+  number    = {7},
+  pages     = {630--631},
+  doi       = {10.1093/biosci/biu081},
+  url       = {https://doi.org/10.1093/biosci/biu081},
+  abbr      = {B},
+  selected  = {false}
+}
+```

@@ -1,0 +1,68 @@
+---
+title: "Biodiversity, Species Interactions and Ecological Networks in a Fragmented World"
+authors: "Melanie Hagen, Wilm Daniel Kissling, Claus Rasmussen et al."
+date: '2012-01-01'
+pub-journal: "Advances in Ecological Research"
+year: "2012"
+volume: "46"
+pages: "89–210"
+citation-detail: "2012, 46: 89–210"
+volume-pages: "Vol. 46: 89–210"
+pub-type: "incollection"
+authors-full: "Hagen, M., Kissling, W. D., Rasmussen, C., de Aguiar, M. A. M., Brown, L. E., Carstensen, D. W., Alves‐dos‐Santos, I., Dupont, Y. L., Edwards, F., Genini, J., Guimarães, P. R., Jenkins, G. B., Jordano, P., Kaiser‐Bunbury, C. N., Ledger, M. E., Maia, K. P., Marquitti, F. M. D., McLaughlin, Ó. B., Morellato, L. P. C., O’Gorman, E. J., Trøjelsgaard, K., Tylianakis, J. M., Vidal, M. M., Woodward, G. and Olesen, J. M."
+booktitle: "Global Change in Multispecies Systems Part 1"
+publisher: "Elsevier"
+isbn: "9780123969927"
+doi: 10.1016/b978-0-12-396992-7.00002-2
+citation-url: https://doi.org/10.1016/b978-0-12-396992-7.00002-2
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Hagen, M., Kissling, W. D., Rasmussen, C., de Aguiar, M. A. M., Brown, L. E., Carstensen, D. W., Alves‐dos‐Santos, I., Dupont, Y. L., Edwards, F., Genini, J., Guimarães, P. R., Jenkins, G. B., Jordano, P., Kaiser‐Bunbury, C. N., Ledger, M. E., Maia, K. P., Marquitti, F. M. D., McLaughlin, Ó. B., Morellato, L. P. C., O’Gorman, E. J., Trøjelsgaard, K., Tylianakis, J. M., Vidal, M. M., Woodward, G. and Olesen, J. M. 2012. Biodiversity, Species Interactions and Ecological Networks in a Fragmented World. In: *Global Change in Multispecies Systems Part 1*, pp. 89–210. Elsevier. <https://doi.org/10.1016/b978-0-12-396992-7.00002-2>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Global Change in Multispecies Systems Part 1&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1016/b978-0-12-396992-7.00002-2" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1016/b978-0-12-396992-7.00002-2" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1016/b978-0-12-396992-7.00002-2){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/64172)
+[OpenAlex](https://openalex.org/W1680689898)
+:::
+
+## BibTeX
+
+```bibtex
+@incollection{hagen2012biodiversity,
+  title     = {Biodiversity, Species Interactions and Ecological Networks in a Fragmented World},
+  author    = {Hagen, Melanie and Kissling, Wilm Daniel and Rasmussen, Claus and Aguiar, Marcus A. M. de and Brown, Lee E. and Carstensen, Daniel Wisbech and Alves‐dos‐Santos, Isabel and Dupont, Yoko Luise and Edwards, François and Genini, Julieta and Guimarães, Paulo R. and Jenkins, Gareth B. and Jordano, Pedro and Kaiser‐Bunbury, Christopher N. and Ledger, Mark E. and Maia, Kate Pereira and Marquitti, Flávia Maria Darcie and McLaughlin, Órla B. and Morellato, Leonor Patrícia Cerdeira and O’Gorman, Eoin J. and Trøjelsgaard, Kristian and Tylianakis, Jason M. and Vidal, Mariana Morais and Woodward, Guy and Olesen, Jens Mogens},
+  booktitle = {Global Change in Multispecies Systems Part 1},
+  year      = {2012},
+  pages     = {89--210},
+  publisher = {Elsevier},
+  isbn      = {9780123969927},
+  doi       = {10.1016/b978-0-12-396992-7.00002-2},
+  url       = {https://doi.org/10.1016/b978-0-12-396992-7.00002-2},
+  pdf       = {http://hdl.handle.net/10261/64172},
+  selected  = {false}
+}
+```

@@ -1,0 +1,66 @@
+---
+title: "Non-random coextinctions in phylogenetically structured mutualistic networks"
+authors: "Enrico L. Rezende, Jessica E. Lavabre, Paulo R. Guimarães et al."
+date: '2007-08-01'
+pub-journal: "Nature"
+year: "2007"
+volume: "448"
+pages: "925–928"
+citation-detail: "2007, 448: 925–928"
+volume-pages: "Vol. 448: 925–928"
+authors-full: "Rezende, E. L., Lavabre, J. E., Guimarães, P. R., Jordano, P. and Bascompte, J."
+publisher: "Nature Portfolio"
+doi: 10.1038/nature05956
+citation-url: https://doi.org/10.1038/nature05956
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Rezende, E. L., Lavabre, J. E., Guimarães, P. R., Jordano, P. and Bascompte, J. 2007. Non-random coextinctions in phylogenetically structured mutualistic networks. *Nature* 448: 925–928. <https://doi.org/10.1038/nature05956>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Nature&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1038/nature05956" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1038/nature05956" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1038/nature05956){.paper-link-primary}
+[PDF](https://hdl.handle.net/20.500.12733/1666413)
+[OpenAlex](https://openalex.org/W2121045435)
+:::
+
+## BibTeX
+
+```bibtex
+@article{rezende2007nonrandom,
+  title     = {Non-random coextinctions in phylogenetically structured mutualistic networks},
+  author    = {Rezende, Enrico L. and Lavabre, Jessica E. and Guimarães, Paulo R. and Jordano, Pedro and Bascompte, Jordi},
+  journal   = {Nature},
+  year      = {2007},
+  volume    = {448},
+  number    = {7156},
+  pages     = {925--928},
+  doi       = {10.1038/nature05956},
+  url       = {https://doi.org/10.1038/nature05956},
+  pdf       = {https://hdl.handle.net/20.500.12733/1666413},
+  abbr      = {N},
+  selected  = {false}
+}
+```

@@ -1,0 +1,66 @@
+---
+title: "In remembrance of Victor Rico Gray (1951‐2021): An astonishing tropical ecologist"
+authors: "Wesley Dáttilo, Juan Carlos Serio‐Silva, John N. Thompson et al."
+date: '2021-06-26'
+pub-journal: "Biotropica"
+year: "2021"
+volume: "53"
+pages: "1238–1243"
+citation-detail: "2021, 53: 1238–1243"
+volume-pages: "Vol. 53: 1238–1243"
+authors-full: "Dáttilo, W., Serio‐Silva, J. C., Thompson, J. N., Del‐Claro, K., Guimarães, P. R., Oliveira, P. S., Jordano, P., Marquis, R. J. and Koptur, S."
+publisher: "Wiley"
+doi: 10.1111/btp.12987
+citation-url: https://doi.org/10.1111/btp.12987
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Dáttilo, W., Serio‐Silva, J. C., Thompson, J. N., Del‐Claro, K., Guimarães, P. R., Oliveira, P. S., Jordano, P., Marquis, R. J. and Koptur, S. 2021. In remembrance of Victor Rico Gray (1951‐2021): An astonishing tropical ecologist. *Biotropica* 53: 1238–1243. <https://doi.org/10.1111/btp.12987>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Biotropica&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/btp.12987" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/btp.12987" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/btp.12987){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/btp.12987)
+[OpenAlex](https://openalex.org/W3177381569)
+:::
+
+## BibTeX
+
+```bibtex
+@article{dttilo2021remembrance,
+  title     = {In remembrance of Victor Rico Gray (1951‐2021): An astonishing tropical ecologist},
+  author    = {Dáttilo, Wesley and Serio‐Silva, Juan Carlos and Thompson, John N. and Del‐Claro, Kleber and Guimarães, Paulo R. and Oliveira, Paulo S. and Jordano, Pedro and Marquis, Robert J. and Koptur, Suzanne},
+  journal   = {Biotropica},
+  year      = {2021},
+  volume    = {53},
+  number    = {4},
+  pages     = {1238--1243},
+  doi       = {10.1111/btp.12987},
+  url       = {https://doi.org/10.1111/btp.12987},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/btp.12987},
+  abbr      = {B},
+  selected  = {false}
+}
+```

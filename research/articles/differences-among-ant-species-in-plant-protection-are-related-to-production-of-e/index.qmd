@@ -1,0 +1,64 @@
+---
+title: "Differences among ant species in plant protection are related to production of extrafloral nectar and degree of leaf herbivory"
+authors: "Roberth Fagundes, Wesley Dáttilo, Sérvio Pontes Ribeiro et al."
+date: '2017-06-17'
+pub-journal: "Biological Journal of the Linnean Society"
+year: "2017"
+volume: "122"
+pages: "71–83"
+citation-detail: "2017, 122: 71–83"
+volume-pages: "Vol. 122: 71–83"
+authors-full: "Fagundes, R., Dáttilo, W., Ribeiro, S. P., Rico‐Gray, V., Jordano, P. and Del‐Claro, K."
+publisher: "Oxford University Press"
+doi: 10.1093/biolinnean/blx059
+citation-url: https://doi.org/10.1093/biolinnean/blx059
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Fagundes, R., Dáttilo, W., Ribeiro, S. P., Rico‐Gray, V., Jordano, P. and Del‐Claro, K. 2017. Differences among ant species in plant protection are related to production of extrafloral nectar and degree of leaf herbivory. *Biological Journal of the Linnean Society* 122: 71–83. <https://doi.org/10.1093/biolinnean/blx059>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Biological Journal of the Linnean Society&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1093/biolinnean/blx059" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1093/biolinnean/blx059" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1093/biolinnean/blx059){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2625191500)
+:::
+
+## BibTeX
+
+```bibtex
+@article{fagundes2017differences,
+  title     = {Differences among ant species in plant protection are related to production of extrafloral nectar and degree of leaf herbivory},
+  author    = {Fagundes, Roberth and Dáttilo, Wesley and Ribeiro, Sérvio Pontes and Rico‐Gray, Víctor and Jordano, Pedro and Del‐Claro, Kleber},
+  journal   = {Biological Journal of the Linnean Society},
+  year      = {2017},
+  volume    = {122},
+  number    = {1},
+  pages     = {71--83},
+  doi       = {10.1093/biolinnean/blx059},
+  url       = {https://doi.org/10.1093/biolinnean/blx059},
+  abbr      = {BJLS},
+  selected  = {false}
+}
+```

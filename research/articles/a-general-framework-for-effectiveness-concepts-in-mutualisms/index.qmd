@@ -1,0 +1,66 @@
+---
+title: "A general framework for effectiveness concepts in mutualisms"
+authors: "Eugene W. Schupp, Pedro Jordano, José María Gómez"
+date: '2017-03-28'
+pub-journal: "Ecology Letters"
+year: "2017"
+volume: "20"
+pages: "577–590"
+citation-detail: "2017, 20: 577–590"
+volume-pages: "Vol. 20: 577–590"
+authors-full: "Schupp, E. W., Jordano, P. and Gómez, J. M."
+publisher: "Wiley"
+doi: 10.1111/ele.12764
+citation-url: https://doi.org/10.1111/ele.12764
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Schupp, E. W., Jordano, P. and Gómez, J. M. 2017. A general framework for effectiveness concepts in mutualisms. *Ecology Letters* 20: 577–590. <https://doi.org/10.1111/ele.12764>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecology Letters&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/ele.12764" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/ele.12764" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/ele.12764){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ele.12764)
+[OpenAlex](https://openalex.org/W2602713794)
+:::
+
+## BibTeX
+
+```bibtex
+@article{schupp2017general,
+  title     = {A general framework for effectiveness concepts in mutualisms},
+  author    = {Schupp, Eugene W. and Jordano, Pedro and Gómez, José María},
+  journal   = {Ecology Letters},
+  year      = {2017},
+  volume    = {20},
+  number    = {5},
+  pages     = {577--590},
+  doi       = {10.1111/ele.12764},
+  url       = {https://doi.org/10.1111/ele.12764},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ele.12764},
+  abbr      = {EL},
+  selected  = {false}
+}
+```

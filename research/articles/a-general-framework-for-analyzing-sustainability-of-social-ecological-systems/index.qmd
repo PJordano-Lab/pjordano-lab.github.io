@@ -1,0 +1,41 @@
+---
+title: "A General Framework for Analyzing Sustainability of Social-Ecological Systems"
+authors: "Charles Darwin, John G. Murray, Jane E. Cohen et al."
+date: '2009-01-01'
+pub-journal: ""
+year: "2009"
+citation-detail: "2009"
+authors-full: "Darwin, C., Murray, J. G., Cohen, J. E., Space, N., Pimm, S. L., Sugihara, G., Stouffer, D. B., Camacho, J. I., Jiang, W., Amaral, L. A. N., Kondoh, M., Fortuna, M. D., Holt, R. D., Jordano, P., Keitt, T. H., Lavabre, J., Olesen, J. E. and Stouffer, D. B."
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Darwin, C., Murray, J. G., Cohen, J. E., Space, N., Pimm, S. L., Sugihara, G., Stouffer, D. B., Camacho, J. I., Jiang, W., Amaral, L. A. N., Kondoh, M., Fortuna, M. D., Holt, R. D., Jordano, P., Keitt, T. H., Lavabre, J., Olesen, J. E. and Stouffer, D. B. 2009. A General Framework for Analyzing Sustainability of Social-Ecological Systems.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Open Access:** No
+
+**Citations:** 31
+
+## Links
+
+::: {.paper-links}
+[OpenAlex](https://openalex.org/W2336285099)
+:::
+
+## BibTeX
+
+```bibtex
+@article{darwin2009general,
+  title     = {A General Framework for Analyzing Sustainability of Social-Ecological Systems},
+  author    = {Darwin, Charles and Murray, John G. and Cohen, Jane E. and Space, Niche and Pimm, Stuart L. and Sugihara, Goro and Stouffer, Daniel B. and Camacho, Jorge I. and Jiang, Wenxin and Amaral, Luís A. Nunes and Kondoh, Michio and Fortuna, Monique D'Assunção and Holt, Robert D. and Jordano, Pedro and Keitt, Tim H and Lavabre, J. and Olesen, Jørgen Eivind and Stouffer, David B.},
+  year      = {2009},
+  selected  = {false}
+}
+```

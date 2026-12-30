@@ -1,0 +1,44 @@
+---
+title: "Relaciones entre plantas y aves frugivoras en el matorral mediterráneo del área de Doñana"
+authors: "Pedro Jordano, Pedro Diego"
+date: '2013-06-07'
+pub-journal: "Dialnet (Universidad de la Rioja)"
+year: "2013"
+citation-detail: "2013"
+authors-full: "Jordano, P. and Diego, P."
+publisher: "Universidad de La Rioja"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. and Diego, P. 2013. Relaciones entre plantas y aves frugivoras en el matorral mediterráneo del área de Doñana. *Dialnet (Universidad de la Rioja)*.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Dialnet (Universidad de la Rioja)&emsp;&emsp;**Open Access:** No
+
+**Citations:** 8
+
+## Links
+
+::: {.paper-links}
+[OpenAlex](https://openalex.org/W1608040068)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2013relaciones,
+  title     = {Relaciones entre plantas y aves frugivoras en el matorral mediterráneo del área de Doñana},
+  author    = {Jordano, Pedro and Diego, Pedro},
+  journal   = {Dialnet (Universidad de la Rioja)},
+  year      = {2013},
+  abbr      = {DDL},
+  selected  = {false}
+}
+```

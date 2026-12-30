@@ -1,0 +1,47 @@
+---
+title: "Ecological and demographic research in Mediterranean forests of Southern Spain: applications to conservation and restoration."
+authors: "Pedro Jordano, Regino Zamora, Teodoro Marañón et al."
+date: '2001-01-01'
+pub-journal: "DIGITAL.CSIC (Spanish National Research Council (CSIC))"
+year: "2001"
+pages: "377–381"
+citation-detail: "2001, 377–381"
+volume-pages: "pp. 377–381"
+authors-full: "Jordano, P., Zamora, R., Marañón, T. and Arroyo, J."
+publisher: "Consejo Superior de Investigaciones Científicas"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P., Zamora, R., Marañón, T. and Arroyo, J. 2001. Ecological and demographic research in Mediterranean forests of Southern Spain: applications to conservation and restoration. *DIGITAL.CSIC (Spanish National Research Council (CSIC))* 377–381.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** DIGITAL.CSIC (Spanish National Research Council (CSIC))&emsp;&emsp;**Open Access:** No
+
+**Citations:** 8
+
+## Links
+
+::: {.paper-links}
+[OpenAlex](https://openalex.org/W1006099515)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2001ecological,
+  title     = {Ecological and demographic research in Mediterranean forests of Southern Spain: applications to conservation and restoration.},
+  author    = {Jordano, Pedro and Zamora, Regino and Marañón, Teodoro and Arroyo, Juan},
+  journal   = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
+  year      = {2001},
+  pages     = {377--381},
+  abbr      = {NRC},
+  selected  = {false}
+}
+```

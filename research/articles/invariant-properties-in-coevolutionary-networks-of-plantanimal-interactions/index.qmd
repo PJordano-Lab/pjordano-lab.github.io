@@ -1,0 +1,66 @@
+---
+title: "Invariant properties in coevolutionary networks of plant–animal interactions"
+authors: "Pedro Jordano, Jordi Bascompte, Jens Mogens Olesen"
+date: '2002-12-13'
+pub-journal: "Ecology Letters"
+year: "2002"
+volume: "6"
+pages: "69–81"
+citation-detail: "2002, 6: 69–81"
+volume-pages: "Vol. 6: 69–81"
+authors-full: "Jordano, P., Bascompte, J. and Olesen, J. M."
+publisher: "Wiley"
+doi: 10.1046/j.1461-0248.2003.00403.x
+citation-url: https://doi.org/10.1046/j.1461-0248.2003.00403.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P., Bascompte, J. and Olesen, J. M. 2002. Invariant properties in coevolutionary networks of plant–animal interactions. *Ecology Letters* 6: 69–81. <https://doi.org/10.1046/j.1461-0248.2003.00403.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecology Letters&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1046/j.1461-0248.2003.00403.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1046/j.1461-0248.2003.00403.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1046/j.1461-0248.2003.00403.x){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/41710)
+[OpenAlex](https://openalex.org/W2096871615)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2002invariant,
+  title     = {Invariant properties in coevolutionary networks of plant–animal interactions},
+  author    = {Jordano, Pedro and Bascompte, Jordi and Olesen, Jens Mogens},
+  journal   = {Ecology Letters},
+  year      = {2002},
+  volume    = {6},
+  number    = {1},
+  pages     = {69--81},
+  doi       = {10.1046/j.1461-0248.2003.00403.x},
+  url       = {https://doi.org/10.1046/j.1461-0248.2003.00403.x},
+  pdf       = {http://hdl.handle.net/10261/41710},
+  abbr      = {EL},
+  selected  = {false}
+}
+```

@@ -5,9 +5,10 @@ date: '2026-02-16'
 pub-journal: "Scientific Data"
 year: "2026"
 volume: "13"
-citation-detail: "2026, 13"
-volume-pages: "Vol. 13"
-authors-full: "Moracho, E., Arroyo, J. M., Arroyo‐Correa, B., Calvo, G., Homet, P., Isla, J., Jácome‐Flores, M. E., Mendoza, I., Quintero, E., Rodriguez-Sanchez, F., Villalva, P. and Jordano, P."
+pages: "459"
+citation-detail: "2026, 13: 459"
+volume-pages: "Vol. 13: 459"
+authors-full: "Moracho, E., Arroyo, J. M., Arroyo‐Correa, B., Calvo, G., Homet, P., Isla, J., Jácome‐Flores, M. E., Mendoza, I., Quintero, E., Rodríguez‐Sánchez, F., Villalva, P. and Jordano, P."
 publisher: "Nature Portfolio"
 doi: 10.1038/s41597-026-06835-x
 citation-url: https://doi.org/10.1038/s41597-026-06835-x
@@ -18,7 +19,7 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Moracho, E., Arroyo, J. M., Arroyo‐Correa, B., Calvo, G., Homet, P., Isla, J., Jácome‐Flores, M. E., Mendoza, I., Quintero, E., Rodriguez-Sanchez, F., Villalva, P. and Jordano, P. 2026. A comprehensive, multi-method dataset of plant-frugivore interactions in a Mediterranean hotspot. *Scientific Data* 13. <https://doi.org/10.1038/s41597-026-06835-x>
+Moracho, E., Arroyo, J. M., Arroyo‐Correa, B., Calvo, G., Homet, P., Isla, J., Jácome‐Flores, M. E., Mendoza, I., Quintero, E., Rodríguez‐Sánchez, F., Villalva, P. and Jordano, P. 2026. A comprehensive, multi-method dataset of plant-frugivore interactions in a Mediterranean hotspot. *Scientific Data* 13: 459. <https://doi.org/10.1038/s41597-026-06835-x>
 :::
 <!-- full-reference:end -->
 
@@ -50,11 +51,12 @@ Moracho, E., Arroyo, J. M., Arroyo‐Correa, B., Calvo, G., Homet, P., Isla, J.,
 ```bibtex
 @article{moracho2026comprehensive,
   title     = {A comprehensive, multi-method dataset of plant-frugivore interactions in a Mediterranean hotspot},
-  author    = {Moracho, Eva and Arroyo, Juan Miguel and Arroyo‐Correa, Blanca and Calvo, Gemma and Homet, Pablo and Isla, Jorge and Jácome‐Flores, Miguel E. and Mendoza, Irene and Quintero, Elena and Rodriguez-Sanchez, Francisco and Villalva, Pablo and Jordano, Pedro},
+  author    = {Moracho, Eva and Arroyo, Juan Miguel and Arroyo‐Correa, Blanca and Calvo, Gemma and Homet, Pablo and Isla, Jorge and Jácome‐Flores, Miguel E. and Mendoza, Irene and Quintero, Elena and Rodríguez‐Sánchez, Francisco and Villalva, Pablo and Jordano, Pedro},
   journal   = {Scientific Data},
   year      = {2026},
   volume    = {13},
   number    = {1},
+  pages     = {459},
   doi       = {10.1038/s41597-026-06835-x},
   url       = {https://doi.org/10.1038/s41597-026-06835-x},
   pdf       = {https://doi.org/10.1038/s41597-026-06835-x},

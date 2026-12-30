@@ -1,0 +1,64 @@
+---
+title: "Isolation of 91 polymorphic microsatellite loci in the western Mediterranean endemic Carex helodes (Cyperaceae)"
+authors: "Juan Arroyo, Marcial Escudero, Pedro Jordano"
+date: '2016-01-06'
+pub-journal: "Applications in Plant Sciences"
+year: "2016"
+volume: "4"
+citation-detail: "2016, 4"
+volume-pages: "Vol. 4"
+authors-full: "Arroyo, J., Escudero, M. and Jordano, P."
+publisher: "Botanical Society of America"
+doi: 10.3732/apps.1500085
+citation-url: https://doi.org/10.3732/apps.1500085
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Arroyo, J., Escudero, M. and Jordano, P. 2016. Isolation of 91 polymorphic microsatellite loci in the western Mediterranean endemic Carex helodes (Cyperaceae). *Applications in Plant Sciences* 4. <https://doi.org/10.3732/apps.1500085>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Applications in Plant Sciences&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.3732/apps.1500085" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.3732/apps.1500085" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.3732/apps.1500085){.paper-link-primary}
+[PDF](https://bsapubs.onlinelibrary.wiley.com/doi/pdfdirect/10.3732/apps.1500085)
+[OpenAlex](https://openalex.org/W2277582621)
+:::
+
+## BibTeX
+
+```bibtex
+@article{arroyo2016isolation,
+  title     = {Isolation of 91 polymorphic microsatellite loci in the western Mediterranean endemic Carex helodes (Cyperaceae)},
+  author    = {Arroyo, Juan and Escudero, Marcial and Jordano, Pedro},
+  journal   = {Applications in Plant Sciences},
+  year      = {2016},
+  volume    = {4},
+  number    = {1},
+  doi       = {10.3732/apps.1500085},
+  url       = {https://doi.org/10.3732/apps.1500085},
+  pdf       = {https://bsapubs.onlinelibrary.wiley.com/doi/pdfdirect/10.3732/apps.1500085},
+  abbr      = {APS},
+  selected  = {false}
+}
+```

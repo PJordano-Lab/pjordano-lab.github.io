@@ -1,0 +1,66 @@
+---
+title: "Variation in seed dispersal effectiveness: the redundancy of consequences in diversified tropical frugivore assemblages"
+authors: "Débora Cristina Rother, Marco Aurélio Pizo, Pedro Jordano"
+date: '2015-10-16'
+pub-journal: "Oikos"
+year: "2015"
+volume: "125"
+pages: "336–342"
+citation-detail: "2015, 125: 336–342"
+volume-pages: "Vol. 125: 336–342"
+authors-full: "Rother, D. C., Pizo, M. A. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/oik.02629
+citation-url: https://doi.org/10.1111/oik.02629
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Rother, D. C., Pizo, M. A. and Jordano, P. 2015. Variation in seed dispersal effectiveness: the redundancy of consequences in diversified tropical frugivore assemblages. *Oikos* 125: 336–342. <https://doi.org/10.1111/oik.02629>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Oikos&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/oik.02629" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/oik.02629" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/oik.02629){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/oik.02629)
+[OpenAlex](https://openalex.org/W2121148529)
+:::
+
+## BibTeX
+
+```bibtex
+@article{rother2015variation,
+  title     = {Variation in seed dispersal effectiveness: the redundancy of consequences in diversified tropical frugivore assemblages},
+  author    = {Rother, Débora Cristina and Pizo, Marco Aurélio and Jordano, Pedro},
+  journal   = {Oikos},
+  year      = {2015},
+  volume    = {125},
+  number    = {3},
+  pages     = {336--342},
+  doi       = {10.1111/oik.02629},
+  url       = {https://doi.org/10.1111/oik.02629},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/oik.02629},
+  abbr      = {O},
+  selected  = {false}
+}
+```

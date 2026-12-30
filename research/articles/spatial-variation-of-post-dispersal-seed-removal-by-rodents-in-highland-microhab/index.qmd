@@ -1,0 +1,66 @@
+---
+title: "Spatial variation of post-dispersal seed removal by rodents in highland microhabitats of Spain and Switzerland"
+authors: "Juan Luis García‐Castaño, Johannes Kollmann, Pedro Jordano"
+date: '2006-09-01'
+pub-journal: "Seed Science Research"
+year: "2006"
+volume: "16"
+pages: "213–222"
+citation-detail: "2006, 16: 213–222"
+volume-pages: "Vol. 16: 213–222"
+authors-full: "García‐Castaño, J. L., Kollmann, J. and Jordano, P."
+publisher: "Cambridge University Press"
+doi: 10.1079/ssr2006245
+citation-url: https://doi.org/10.1079/ssr2006245
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+García‐Castaño, J. L., Kollmann, J. and Jordano, P. 2006. Spatial variation of post-dispersal seed removal by rodents in highland microhabitats of Spain and Switzerland. *Seed Science Research* 16: 213–222. <https://doi.org/10.1079/ssr2006245>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Seed Science Research&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1079/ssr2006245" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1079/ssr2006245" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1079/ssr2006245){.paper-link-primary}
+[PDF](https://curis.ku.dk/ws/files/10761741/Garcia-Castano_et_al._2006__pre-print_.pdf)
+[OpenAlex](https://openalex.org/W2163313664)
+:::
+
+## BibTeX
+
+```bibtex
+@article{garcacastao2006spatial,
+  title     = {Spatial variation of post-dispersal seed removal by rodents in highland microhabitats of Spain and Switzerland},
+  author    = {García‐Castaño, Juan Luis and Kollmann, Johannes and Jordano, Pedro},
+  journal   = {Seed Science Research},
+  year      = {2006},
+  volume    = {16},
+  number    = {3},
+  pages     = {213--222},
+  doi       = {10.1079/ssr2006245},
+  url       = {https://doi.org/10.1079/ssr2006245},
+  pdf       = {https://curis.ku.dk/ws/files/10761741/Garcia-Castano_et_al._2006__pre-print_.pdf},
+  abbr      = {SSR},
+  selected  = {false}
+}
+```

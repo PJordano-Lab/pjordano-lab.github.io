@@ -1,0 +1,69 @@
+---
+title: "Living in the land of ghosts: fruit traits and the importance of large mammals as seed dispersers in the Pantanal, Brazil."
+authors: "Camila I. Donatti, Mauro Galetti, Marco Aurélio Pizo et al."
+date: '2007-01-01'
+pub-journal: "CABI eBooks"
+year: "2007"
+pages: "104–123"
+citation-detail: "2007, 104–123"
+volume-pages: "pp. 104–123"
+pub-type: "incollection"
+authors-full: "Donatti, C. I., Galetti, M., Pizo, M. A., R., J. G. P. and Jordano, P."
+booktitle: "Seed dispersal: theory and its application in a changing world"
+publisher: "CABI"
+place: "UK"
+isbn: "9781845931650"
+doi: 10.1079/9781845931650.0104
+citation-url: https://doi.org/10.1079/9781845931650.0104
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Donatti, C. I., Galetti, M., Pizo, M. A., R., J. G. P. and Jordano, P. 2007. Living in the land of ghosts: fruit traits and the importance of large mammals as seed dispersers in the Pantanal, Brazil. In: *Seed dispersal: theory and its application in a changing world*, pp. 104–123. CABI, UK. <https://doi.org/10.1079/9781845931650.0104>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Seed dispersal: theory and its application in a changing world&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1079/9781845931650.0104" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1079/9781845931650.0104" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1079/9781845931650.0104){.paper-link-primary}
+[PDF](http://hdl.handle.net/11449/227373)
+[OpenAlex](https://openalex.org/W1485096388)
+:::
+
+## BibTeX
+
+```bibtex
+@incollection{donatti2007living,
+  title     = {Living in the land of ghosts: fruit traits and the importance of large mammals as seed dispersers in the Pantanal, Brazil.},
+  author    = {Donatti, Camila I. and Galetti, Mauro and Pizo, Marco Aurélio and R., Jr. Guimarães P. and Jordano, Pedro},
+  booktitle = {Seed dispersal: theory and its application in a changing world},
+  year      = {2007},
+  pages     = {104--123},
+  publisher = {CABI},
+  address   = {UK},
+  isbn      = {9781845931650},
+  doi       = {10.1079/9781845931650.0104},
+  url       = {https://doi.org/10.1079/9781845931650.0104},
+  pdf       = {http://hdl.handle.net/11449/227373},
+  selected  = {false}
+}
+```

@@ -1,0 +1,66 @@
+---
+title: "Random initial condition in small Barabasi-Albert networks and deviations from the scale-free behavior"
+authors: "Paulo R. Guimarães, Marcus A. M. de Aguiar, Jordi Bascompte et al."
+date: '2005-03-18'
+pub-journal: "Physical Review E"
+year: "2005"
+volume: "71"
+pages: "037101"
+citation-detail: "2005, 71: 037101"
+volume-pages: "Vol. 71: 037101"
+authors-full: "Guimarães, P. R., de Aguiar, M. A. M., Bascompte, J., Jordano, P. and dos Reis, S. F."
+publisher: "American Physical Society"
+doi: 10.1103/physreve.71.037101
+citation-url: https://doi.org/10.1103/physreve.71.037101
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Guimarães, P. R., de Aguiar, M. A. M., Bascompte, J., Jordano, P. and dos Reis, S. F. 2005. Random initial condition in small Barabasi-Albert networks and deviations from the scale-free behavior. *Physical Review E* 71: 037101. <https://doi.org/10.1103/physreve.71.037101>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Physical Review E&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1103/physreve.71.037101" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1103/physreve.71.037101" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1103/physreve.71.037101){.paper-link-primary}
+[PDF](http://americanae.aecid.es/americanae/es/registros/registro.do?tipoRegistro=MTD&idBib=2831291)
+[OpenAlex](https://openalex.org/W2006489743)
+:::
+
+## BibTeX
+
+```bibtex
+@article{guimares2005random,
+  title     = {Random initial condition in small Barabasi-Albert networks and deviations from the scale-free behavior},
+  author    = {Guimarães, Paulo R. and Aguiar, Marcus A. M. de and Bascompte, Jordi and Jordano, Pedro and Reis, Sérgio F. dos},
+  journal   = {Physical Review E},
+  year      = {2005},
+  volume    = {71},
+  number    = {3},
+  pages     = {037101},
+  doi       = {10.1103/physreve.71.037101},
+  url       = {https://doi.org/10.1103/physreve.71.037101},
+  pdf       = {http://americanae.aecid.es/americanae/es/registros/registro.do?tipoRegistro=MTD&idBib=2831291},
+  abbr      = {PRE},
+  selected  = {false}
+}
+```

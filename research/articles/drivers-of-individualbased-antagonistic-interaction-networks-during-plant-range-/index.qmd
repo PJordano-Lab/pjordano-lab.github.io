@@ -1,7 +1,7 @@
 ---
 title: "Drivers of individual‐based, antagonistic interaction networks during plant range expansion"
 authors: "Jorge Isla, Miguel E. Jácome‐Flores, Daniel Pareja et al."
-date: '2022-06-08'
+date: '2022-06-25'
 pub-journal: "Journal of Ecology"
 year: "2022"
 volume: "110"

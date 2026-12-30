@@ -1,0 +1,64 @@
+---
+title: "Functional Extinction of Birds Drives Rapid Evolutionary Changes in Seed Size"
+authors: "Mauro Galetti, Roger Guevara, Marina Corrêa Côrtes et al."
+date: '2013-05-30'
+pub-journal: "Science"
+year: "2013"
+volume: "340"
+pages: "1086–1090"
+citation-detail: "2013, 340: 1086–1090"
+volume-pages: "Vol. 340: 1086–1090"
+authors-full: "Galetti, M., Guevara, R., Côrtes, M. C., Fadini, R. F., Von Matter, S., Leite, A. D. B., Labecca, F. M., Ribeiro, T., Carvalho, C. D. S., Collevatti, R. G., Pires, M. M., Guimarães, P. R., Brancalion, P. H. S., Ribeiro, M. C. and Jordano, P."
+publisher: "American Association for the Advancement of Science"
+doi: 10.1126/science.1233774
+citation-url: https://doi.org/10.1126/science.1233774
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Galetti, M., Guevara, R., Côrtes, M. C., Fadini, R. F., Von Matter, S., Leite, A. D. B., Labecca, F. M., Ribeiro, T., Carvalho, C. D. S., Collevatti, R. G., Pires, M. M., Guimarães, P. R., Brancalion, P. H. S., Ribeiro, M. C. and Jordano, P. 2013. Functional Extinction of Birds Drives Rapid Evolutionary Changes in Seed Size. *Science* 340: 1086–1090. <https://doi.org/10.1126/science.1233774>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Science&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1126/science.1233774" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1126/science.1233774" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1126/science.1233774){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2170513943)
+:::
+
+## BibTeX
+
+```bibtex
+@article{galetti2013functional,
+  title     = {Functional Extinction of Birds Drives Rapid Evolutionary Changes in Seed Size},
+  author    = {Galetti, Mauro and Guevara, Roger and Côrtes, Marina Corrêa and Fadini, Rodrigo Ferreira and Matter, Sandro Von and Leite, Abraão de Barros and Labecca, Fábio Martins and Ribeiro, Thiago and Carvalho, Carolina da Silva and Collevatti, Rosane Garcia and Pires, Mathias Mistretta and Guimarães, Paulo R. and Brancalion, Pedro H. S. and Ribeiro, Milton Cézar and Jordano, Pedro},
+  journal   = {Science},
+  year      = {2013},
+  volume    = {340},
+  number    = {6136},
+  pages     = {1086--1090},
+  doi       = {10.1126/science.1233774},
+  url       = {https://doi.org/10.1126/science.1233774},
+  abbr      = {S},
+  selected  = {false}
+}
+```

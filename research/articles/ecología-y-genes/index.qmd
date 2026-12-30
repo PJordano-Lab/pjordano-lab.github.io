@@ -1,0 +1,51 @@
+---
+title: "Ecología y genes"
+authors: "Pedro Jordano"
+date: '2009-02-02'
+pub-journal: "Revista Ecosistemas"
+year: "2009"
+volume: "18"
+pages: "1–2"
+citation-detail: "2009, 18: 1–2"
+volume-pages: "Vol. 18: 1–2"
+authors-full: "Jordano, P."
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 2009. Ecología y genes. *Revista Ecosistemas* 18: 1–2.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Revista Ecosistemas&emsp;&emsp;**Open Access:** Yes
+
+**Citations:** 0
+
+## Links
+
+::: {.paper-links}
+[PDF](https://rua.ua.es/server/api/core/bitstreams/7b55a073-364e-4b19-9a00-64267c5f0497/content)
+[OpenAlex](https://openalex.org/W3134572316)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2009ecologa,
+  title     = {Ecología y genes},
+  author    = {Jordano, Pedro},
+  journal   = {Revista Ecosistemas},
+  year      = {2009},
+  volume    = {18},
+  number    = {1},
+  pages     = {1--2},
+  pdf       = {https://rua.ua.es/server/api/core/bitstreams/7b55a073-364e-4b19-9a00-64267c5f0497/content},
+  abbr      = {RE},
+  selected  = {false}
+}
+```

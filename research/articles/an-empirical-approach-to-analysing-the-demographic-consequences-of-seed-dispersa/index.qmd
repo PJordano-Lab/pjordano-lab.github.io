@@ -1,0 +1,69 @@
+---
+title: "An empirical approach to analysing the demographic consequences of seed dispersal by frugivores."
+authors: "Héctor Octavio Godínez-Alvarez, Pedro Jordano"
+date: '2007-01-01'
+pub-journal: "CABI eBooks"
+year: "2007"
+pages: "391–406"
+citation-detail: "2007, 391–406"
+volume-pages: "pp. 391–406"
+pub-type: "incollection"
+authors-full: "Godínez-Alvarez, H. O. and Jordano, P."
+booktitle: "Seed dispersal: theory and its application in a changing world"
+publisher: "CABI"
+place: "UK"
+isbn: "9781845931650"
+doi: 10.1079/9781845931650.0391
+citation-url: https://doi.org/10.1079/9781845931650.0391
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Godínez-Alvarez, H. O. and Jordano, P. 2007. An empirical approach to analysing the demographic consequences of seed dispersal by frugivores. In: *Seed dispersal: theory and its application in a changing world*, pp. 391–406. CABI, UK. <https://doi.org/10.1079/9781845931650.0391>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Seed dispersal: theory and its application in a changing world&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1079/9781845931650.0391" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1079/9781845931650.0391" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1079/9781845931650.0391){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/38516)
+[OpenAlex](https://openalex.org/W1577901424)
+:::
+
+## BibTeX
+
+```bibtex
+@incollection{godnezalvarez2007empirical,
+  title     = {An empirical approach to analysing the demographic consequences of seed dispersal by frugivores.},
+  author    = {Godínez-Alvarez, Héctor Octavio and Jordano, Pedro},
+  booktitle = {Seed dispersal: theory and its application in a changing world},
+  year      = {2007},
+  pages     = {391--406},
+  publisher = {CABI},
+  address   = {UK},
+  isbn      = {9781845931650},
+  doi       = {10.1079/9781845931650.0391},
+  url       = {https://doi.org/10.1079/9781845931650.0391},
+  pdf       = {http://hdl.handle.net/10261/38516},
+  selected  = {false}
+}
+```

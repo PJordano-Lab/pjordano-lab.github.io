@@ -1,0 +1,64 @@
+---
+title: "Diet and Feeding Behavior of the Horned Guan (Oreophasis derbianus) In Mexico"
+authors: "Fernando González‐García, Eduardo Santana-C., Pedro Jordano et al."
+date: '2017-12-01'
+pub-journal: "The Wilson Journal of Ornithology"
+year: "2017"
+volume: "129"
+pages: "771–782"
+citation-detail: "2017, 129: 771–782"
+volume-pages: "Vol. 129: 771–782"
+authors-full: "González‐García, F., Santana-C., E., Jordano, P., Rico‐Gray, V. and Moliner, V. U."
+publisher: "Wilson Ornithological Society"
+doi: 10.1676/16-041.1
+citation-url: https://doi.org/10.1676/16-041.1
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+González‐García, F., Santana-C., E., Jordano, P., Rico‐Gray, V. and Moliner, V. U. 2017. Diet and Feeding Behavior of the Horned Guan (Oreophasis derbianus) In Mexico. *The Wilson Journal of Ornithology* 129: 771–782. <https://doi.org/10.1676/16-041.1>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** The Wilson Journal of Ornithology&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1676/16-041.1" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1676/16-041.1" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1676/16-041.1){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2782241309)
+:::
+
+## BibTeX
+
+```bibtex
+@article{gonzlezgarca2017diet,
+  title     = {Diet and Feeding Behavior of the Horned Guan (Oreophasis derbianus) In Mexico},
+  author    = {González‐García, Fernando and Santana-C., Eduardo and Jordano, Pedro and Rico‐Gray, Víctor and Moliner, Vicente Urios},
+  journal   = {The Wilson Journal of Ornithology},
+  year      = {2017},
+  volume    = {129},
+  number    = {4},
+  pages     = {771--782},
+  doi       = {10.1676/16-041.1},
+  url       = {https://doi.org/10.1676/16-041.1},
+  abbr      = {WJO},
+  selected  = {false}
+}
+```

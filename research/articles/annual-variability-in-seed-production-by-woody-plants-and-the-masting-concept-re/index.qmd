@@ -1,0 +1,66 @@
+---
+title: "Annual Variability in Seed Production by Woody Plants and the Masting Concept: Reassessment of Principles and Relationship to Pollination and Seed Dispersal"
+authors: "Carlos M. Herrera, Pedro Jordano, Javier A. Guitián et al."
+date: '1998-10-01'
+pub-journal: "The American Naturalist"
+year: "1998"
+volume: "152"
+pages: "576–594"
+citation-detail: "1998, 152: 576–594"
+volume-pages: "Vol. 152: 576–594"
+authors-full: "Herrera, C. M., Jordano, P., Guitián, J. A. and Traveset, A."
+publisher: "University of Chicago Press"
+doi: 10.1086/286191
+citation-url: https://doi.org/10.1086/286191
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Herrera, C. M., Jordano, P., Guitián, J. A. and Traveset, A. 1998. Annual Variability in Seed Production by Woody Plants and the Masting Concept: Reassessment of Principles and Relationship to Pollination and Seed Dispersal. *The American Naturalist* 152: 576–594. <https://doi.org/10.1086/286191>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** The American Naturalist&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1086/286191" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1086/286191" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1086/286191){.paper-link-primary}
+[PDF](https://digital.csic.es/bitstream/10261/42160/1/286191.pdf)
+[OpenAlex](https://openalex.org/W2157735227)
+:::
+
+## BibTeX
+
+```bibtex
+@article{herrera1998annual,
+  title     = {Annual Variability in Seed Production by Woody Plants and the Masting Concept: Reassessment of Principles and Relationship to Pollination and Seed Dispersal},
+  author    = {Herrera, Carlos M. and Jordano, Pedro and Guitián, Javier A. and Traveset, Anna},
+  journal   = {The American Naturalist},
+  year      = {1998},
+  volume    = {152},
+  number    = {4},
+  pages     = {576--594},
+  doi       = {10.1086/286191},
+  url       = {https://doi.org/10.1086/286191},
+  pdf       = {https://digital.csic.es/bitstream/10261/42160/1/286191.pdf},
+  abbr      = {AN},
+  selected  = {false}
+}
+```

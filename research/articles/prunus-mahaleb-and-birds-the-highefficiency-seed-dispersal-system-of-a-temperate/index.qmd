@@ -1,0 +1,66 @@
+---
+title: "Prunus mahaleb and Birds: The High‐Efficiency Seed Dispersal System of a Temperate Fruiting Tree"
+authors: "Carlos M. Herrera, Pedro Jordano"
+date: '1981-06-01'
+pub-journal: "Ecological Monographs"
+year: "1981"
+volume: "51"
+pages: "203–218"
+citation-detail: "1981, 51: 203–218"
+volume-pages: "Vol. 51: 203–218"
+authors-full: "Herrera, C. M. and Jordano, P."
+publisher: "Wiley"
+doi: 10.2307/2937263
+citation-url: https://doi.org/10.2307/2937263
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Herrera, C. M. and Jordano, P. 1981. Prunus mahaleb and Birds: The High‐Efficiency Seed Dispersal System of a Temperate Fruiting Tree. *Ecological Monographs* 51: 203–218. <https://doi.org/10.2307/2937263>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecological Monographs&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.2307/2937263" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.2307/2937263" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.2307/2937263){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/45070)
+[OpenAlex](https://openalex.org/W2030325236)
+:::
+
+## BibTeX
+
+```bibtex
+@article{herrera1981prunus,
+  title     = {Prunus mahaleb and Birds: The High‐Efficiency Seed Dispersal System of a Temperate Fruiting Tree},
+  author    = {Herrera, Carlos M. and Jordano, Pedro},
+  journal   = {Ecological Monographs},
+  year      = {1981},
+  volume    = {51},
+  number    = {2},
+  pages     = {203--218},
+  doi       = {10.2307/2937263},
+  url       = {https://doi.org/10.2307/2937263},
+  pdf       = {http://hdl.handle.net/10261/45070},
+  abbr      = {EM},
+  selected  = {false}
+}
+```

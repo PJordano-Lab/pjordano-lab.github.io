@@ -1,0 +1,44 @@
+---
+title: "Spatial and Temporal Dynamics of Seed Rain and Seedling Emergence in Animal-Dispersed Species: Bridging Dispersal and Establishment"
+authors: "Eugene W. Schupp, Arndt Hampe, Juan Luis García‐Castaño et al."
+date: '2005-01-01'
+pub-journal: "Digital Commons - USU (Utah State University)"
+year: "2005"
+citation-detail: "2005"
+authors-full: "Schupp, E. W., Hampe, A., García‐Castaño, J. L. and Jordano, P."
+publisher: "Utah State University"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Schupp, E. W., Hampe, A., García‐Castaño, J. L. and Jordano, P. 2005. Spatial and Temporal Dynamics of Seed Rain and Seedling Emergence in Animal-Dispersed Species: Bridging Dispersal and Establishment. *Digital Commons - USU (Utah State University)*.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Digital Commons - USU (Utah State University)&emsp;&emsp;**Open Access:** No
+
+**Citations:** 0
+
+## Links
+
+::: {.paper-links}
+[OpenAlex](https://openalex.org/W153752343)
+:::
+
+## BibTeX
+
+```bibtex
+@article{schupp2005spatial,
+  title     = {Spatial and Temporal Dynamics of Seed Rain and Seedling Emergence in Animal-Dispersed Species: Bridging Dispersal and Establishment},
+  author    = {Schupp, Eugene W. and Hampe, Arndt and García‐Castaño, Juan Luis and Jordano, Pedro},
+  journal   = {Digital Commons - USU (Utah State University)},
+  year      = {2005},
+  abbr      = {DCUS},
+  selected  = {false}
+}
+```

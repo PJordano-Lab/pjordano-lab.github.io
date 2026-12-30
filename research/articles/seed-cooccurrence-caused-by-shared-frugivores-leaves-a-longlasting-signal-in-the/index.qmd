@@ -5,8 +5,9 @@ date: '2026-03-04'
 pub-journal: "Oikos"
 year: "2026"
 volume: "2026"
-citation-detail: "2026, 2026"
-volume-pages: "Vol. 2026"
+pages: "e11830"
+citation-detail: "2026, 2026: e11830"
+volume-pages: "Vol. 2026: e11830"
 authors-full: "Perea, A. J., Quintero, E., Isla, J., Acevedo‐Limón, L., Arroyo‐Correa, B., García, G., Homet, P., Wiegand, T. and Jordano, P."
 publisher: "Wiley"
 doi: 10.1002/oik.11830
@@ -18,7 +19,7 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Perea, A. J., Quintero, E., Isla, J., Acevedo‐Limón, L., Arroyo‐Correa, B., García, G., Homet, P., Wiegand, T. and Jordano, P. 2026. Seed co‐occurrence caused by shared frugivores leaves a long‐lasting signal in the spatial co‐occurrence among plants. *Oikos* 2026. <https://doi.org/10.1002/oik.11830>
+Perea, A. J., Quintero, E., Isla, J., Acevedo‐Limón, L., Arroyo‐Correa, B., García, G., Homet, P., Wiegand, T. and Jordano, P. 2026. Seed co‐occurrence caused by shared frugivores leaves a long‐lasting signal in the spatial co‐occurrence among plants. *Oikos* 2026: e11830. <https://doi.org/10.1002/oik.11830>
 :::
 <!-- full-reference:end -->
 
@@ -55,6 +56,7 @@ Perea, A. J., Quintero, E., Isla, J., Acevedo‐Limón, L., Arroyo‐Correa, B.,
   year      = {2026},
   volume    = {2026},
   number    = {9},
+  pages     = {e11830},
   doi       = {10.1002/oik.11830},
   url       = {https://doi.org/10.1002/oik.11830},
   pdf       = {https://doi.org/10.1002/oik.11830},

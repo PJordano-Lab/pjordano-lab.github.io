@@ -1,0 +1,64 @@
+---
+title: "The influence of spatial sampling scales on ant–plant interaction network architecture"
+authors: "Wesley Dáttilo, Jeferson Vizentin‐Bugoni, Vanderlei Júlio Debastiani et al."
+date: '2019-04-01'
+pub-journal: "Journal of Animal Ecology"
+year: "2019"
+volume: "88"
+pages: "903–914"
+citation-detail: "2019, 88: 903–914"
+volume-pages: "Vol. 88: 903–914"
+authors-full: "Dáttilo, W., Vizentin‐Bugoni, J., Debastiani, V. J., Jordano, P. and Izzo, T. J."
+publisher: "Wiley"
+doi: 10.1111/1365-2656.12978
+citation-url: https://doi.org/10.1111/1365-2656.12978
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Dáttilo, W., Vizentin‐Bugoni, J., Debastiani, V. J., Jordano, P. and Izzo, T. J. 2019. The influence of spatial sampling scales on ant–plant interaction network architecture. *Journal of Animal Ecology* 88: 903–914. <https://doi.org/10.1111/1365-2656.12978>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Journal of Animal Ecology&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/1365-2656.12978" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/1365-2656.12978" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/1365-2656.12978){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2921007492)
+:::
+
+## BibTeX
+
+```bibtex
+@article{dttilo2019influence,
+  title     = {The influence of spatial sampling scales on ant–plant interaction network architecture},
+  author    = {Dáttilo, Wesley and Vizentin‐Bugoni, Jeferson and Debastiani, Vanderlei Júlio and Jordano, Pedro and Izzo, Thiago Junqueira},
+  journal   = {Journal of Animal Ecology},
+  year      = {2019},
+  volume    = {88},
+  number    = {6},
+  pages     = {903--914},
+  doi       = {10.1111/1365-2656.12978},
+  url       = {https://doi.org/10.1111/1365-2656.12978},
+  abbr      = {JAE},
+  selected  = {false}
+}
+```

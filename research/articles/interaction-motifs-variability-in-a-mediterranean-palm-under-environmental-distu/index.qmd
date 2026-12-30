@@ -1,0 +1,64 @@
+---
+title: "Interaction motifs variability in a Mediterranean palm under environmental disturbances: the mutualism–antagonism continuum"
+authors: "Miguel E. Jácome‐Flores, Pedro Jordano, Miguel Delibes et al."
+date: '2019-12-19'
+pub-journal: "Oikos"
+year: "2019"
+volume: "129"
+pages: "367–379"
+citation-detail: "2019, 129: 367–379"
+volume-pages: "Vol. 129: 367–379"
+authors-full: "Jácome‐Flores, M. E., Jordano, P., Delibes, M. and Fedriani, J. M."
+publisher: "Wiley"
+doi: 10.1111/oik.06688
+citation-url: https://doi.org/10.1111/oik.06688
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jácome‐Flores, M. E., Jordano, P., Delibes, M. and Fedriani, J. M. 2019. Interaction motifs variability in a Mediterranean palm under environmental disturbances: the mutualism–antagonism continuum. *Oikos* 129: 367–379. <https://doi.org/10.1111/oik.06688>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Oikos&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/oik.06688" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/oik.06688" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/oik.06688){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2990845525)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jcomeflores2019interaction,
+  title     = {Interaction motifs variability in a Mediterranean palm under environmental disturbances: the mutualism–antagonism continuum},
+  author    = {Jácome‐Flores, Miguel E. and Jordano, Pedro and Delibes, Miguel and Fedriani, José María},
+  journal   = {Oikos},
+  year      = {2019},
+  volume    = {129},
+  number    = {3},
+  pages     = {367--379},
+  doi       = {10.1111/oik.06688},
+  url       = {https://doi.org/10.1111/oik.06688},
+  abbr      = {O},
+  selected  = {false}
+}
+```

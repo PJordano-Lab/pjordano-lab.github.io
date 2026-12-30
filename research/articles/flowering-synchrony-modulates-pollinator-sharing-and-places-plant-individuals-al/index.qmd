@@ -5,8 +5,9 @@ date: '2024-02-27'
 pub-journal: "Oikos"
 year: "2024"
 volume: "2024"
-citation-detail: "2024, 2024"
-volume-pages: "Vol. 2024"
+pages: "e10477"
+citation-detail: "2024, 2024: e10477"
+volume-pages: "Vol. 2024: e10477"
 authors-full: "Arroyo‐Correa, B., Bartomeus, Í. and Jordano, P."
 publisher: "Wiley"
 doi: 10.1111/oik.10477
@@ -18,7 +19,7 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Arroyo‐Correa, B., Bartomeus, Í. and Jordano, P. 2024. Flowering synchrony modulates pollinator sharing and places plant individuals along a competition–facilitation continuum. *Oikos* 2024. <https://doi.org/10.1111/oik.10477>
+Arroyo‐Correa, B., Bartomeus, Í. and Jordano, P. 2024. Flowering synchrony modulates pollinator sharing and places plant individuals along a competition–facilitation continuum. *Oikos* 2024: e10477. <https://doi.org/10.1111/oik.10477>
 :::
 <!-- full-reference:end -->
 
@@ -55,6 +56,7 @@ Arroyo‐Correa, B., Bartomeus, Í. and Jordano, P. 2024. Flowering synchrony mo
   year      = {2024},
   volume    = {2024},
   number    = {6},
+  pages     = {e10477},
   doi       = {10.1111/oik.10477},
   url       = {https://doi.org/10.1111/oik.10477},
   pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/oik.10477},

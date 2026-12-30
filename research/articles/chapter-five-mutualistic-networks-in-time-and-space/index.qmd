@@ -1,0 +1,65 @@
+---
+title: "CHAPTER FIVE. Mutualistic Networks in Time and Space"
+authors: "Jordi Bascompte, Pedro Jordano"
+date: '2013-12-08'
+pub-journal: "Princeton University Press eBooks"
+year: "2013"
+pages: "87–106"
+citation-detail: "2013, 87–106"
+volume-pages: "pp. 87–106"
+pub-type: "incollection"
+authors-full: "Bascompte, J. and Jordano, P."
+booktitle: "Mutualistic Networks"
+publisher: "Princeton University Press"
+isbn: "9780691131269"
+doi: 10.23943/princeton/9780691131269.003.0005
+citation-url: https://doi.org/10.23943/princeton/9780691131269.003.0005
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Bascompte, J. and Jordano, P. 2013. CHAPTER FIVE. Mutualistic Networks in Time and Space. In: *Mutualistic Networks*, pp. 87–106. Princeton University Press. <https://doi.org/10.23943/princeton/9780691131269.003.0005>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Mutualistic Networks&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.23943/princeton/9780691131269.003.0005" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.23943/princeton/9780691131269.003.0005" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.23943/princeton/9780691131269.003.0005){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2480103259)
+:::
+
+## BibTeX
+
+```bibtex
+@incollection{bascompte2013chapter,
+  title     = {CHAPTER FIVE. Mutualistic Networks in Time and Space},
+  author    = {Bascompte, Jordi and Jordano, Pedro},
+  booktitle = {Mutualistic Networks},
+  year      = {2013},
+  pages     = {87--106},
+  publisher = {Princeton University Press},
+  isbn      = {9780691131269},
+  doi       = {10.23943/princeton/9780691131269.003.0005},
+  url       = {https://doi.org/10.23943/princeton/9780691131269.003.0005},
+  selected  = {false}
+}
+```

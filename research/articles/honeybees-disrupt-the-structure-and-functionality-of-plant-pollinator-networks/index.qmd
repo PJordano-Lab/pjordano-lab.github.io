@@ -1,0 +1,66 @@
+---
+title: "Honeybees disrupt the structure and functionality of plant-pollinator networks"
+authors: "Alfredo Valido, María C. Rodríguez‐Rodríguez, Pedro Jordano"
+date: '2019-03-18'
+pub-journal: "Scientific Reports"
+year: "2019"
+volume: "9"
+pages: "4711"
+citation-detail: "2019, 9: 4711"
+volume-pages: "Vol. 9: 4711"
+authors-full: "Valido, A., Rodríguez‐Rodríguez, M. C. and Jordano, P."
+publisher: "Nature Portfolio"
+doi: 10.1038/s41598-019-41271-5
+citation-url: https://doi.org/10.1038/s41598-019-41271-5
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Valido, A., Rodríguez‐Rodríguez, M. C. and Jordano, P. 2019. Honeybees disrupt the structure and functionality of plant-pollinator networks. *Scientific Reports* 9: 4711. <https://doi.org/10.1038/s41598-019-41271-5>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Scientific Reports&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1038/s41598-019-41271-5" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1038/s41598-019-41271-5" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1038/s41598-019-41271-5){.paper-link-primary}
+[PDF](https://www.nature.com/articles/s41598-019-41271-5.pdf)
+[OpenAlex](https://openalex.org/W2921962488)
+:::
+
+## BibTeX
+
+```bibtex
+@article{valido2019honeybees,
+  title     = {Honeybees disrupt the structure and functionality of plant-pollinator networks},
+  author    = {Valido, Alfredo and Rodríguez‐Rodríguez, María C. and Jordano, Pedro},
+  journal   = {Scientific Reports},
+  year      = {2019},
+  volume    = {9},
+  number    = {1},
+  pages     = {4711},
+  doi       = {10.1038/s41598-019-41271-5},
+  url       = {https://doi.org/10.1038/s41598-019-41271-5},
+  pdf       = {https://www.nature.com/articles/s41598-019-41271-5.pdf},
+  abbr      = {SR},
+  selected  = {false}
+}
+```

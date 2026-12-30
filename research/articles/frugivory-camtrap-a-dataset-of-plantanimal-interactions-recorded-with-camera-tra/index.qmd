@@ -1,5 +1,5 @@
 ---
-title: "FRUGIVORY CAMTRAP : A dataset of plant–animal interactions recorded with camera traps"
+title: "FRUGIVORY CAMTRAP: A dataset of plant–animal interactions recorded with camera traps"
 authors: "Pablo Villalva, Blanca Arroyo‐Correa, Gemma Calvo et al."
 date: '2024-09-16'
 pub-journal: "Ecology"
@@ -19,7 +19,7 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Villalva, P., Arroyo‐Correa, B., Calvo, G., Homet, P., Isla, J., Mendoza, I., Moracho, E., Quintero, E., Rodríguez‐Sánchez, F. and Jordano, P. 2024. FRUGIVORY CAMTRAP : A dataset of plant–animal interactions recorded with camera traps. *Ecology* 105: e4424. <https://doi.org/10.1002/ecy.4424>
+Villalva, P., Arroyo‐Correa, B., Calvo, G., Homet, P., Isla, J., Mendoza, I., Moracho, E., Quintero, E., Rodríguez‐Sánchez, F. and Jordano, P. 2024. FRUGIVORY CAMTRAP: A dataset of plant–animal interactions recorded with camera traps. *Ecology* 105: e4424. <https://doi.org/10.1002/ecy.4424>
 :::
 <!-- full-reference:end -->
 
@@ -52,7 +52,7 @@ Villalva, P., Arroyo‐Correa, B., Calvo, G., Homet, P., Isla, J., Mendoza, I., 
 
 ```bibtex
 @article{villalva2024frugivory,
-  title     = {FRUGIVORY CAMTRAP : A dataset of plant–animal interactions recorded with camera traps},
+  title     = {FRUGIVORY CAMTRAP: A dataset of plant–animal interactions recorded with camera traps},
   author    = {Villalva, Pablo and Arroyo‐Correa, Blanca and Calvo, Gemma and Homet, Pablo and Isla, Jorge and Mendoza, Irene and Moracho, Eva and Quintero, Elena and Rodríguez‐Sánchez, Francisco and Jordano, Pedro},
   journal   = {Ecology},
   year      = {2024},

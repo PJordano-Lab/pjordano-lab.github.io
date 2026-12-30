@@ -1,0 +1,66 @@
+---
+title: "Natural history matters: how biological constraints shape diversified interactions in pollination networks"
+authors: "Pedro Jordano"
+date: '2016-10-19'
+pub-journal: "Journal of Animal Ecology"
+year: "2016"
+volume: "85"
+pages: "1423–1426"
+citation-detail: "2016, 85: 1423–1426"
+volume-pages: "Vol. 85: 1423–1426"
+authors-full: "Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/1365-2656.12584
+citation-url: https://doi.org/10.1111/1365-2656.12584
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 2016. Natural history matters: how biological constraints shape diversified interactions in pollination networks. *Journal of Animal Ecology* 85: 1423–1426. <https://doi.org/10.1111/1365-2656.12584>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Journal of Animal Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/1365-2656.12584" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/1365-2656.12584" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/1365-2656.12584){.paper-link-primary}
+[PDF](https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2656.12584)
+[OpenAlex](https://openalex.org/W2537805468)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2016natural,
+  title     = {Natural history matters: how biological constraints shape diversified interactions in pollination networks},
+  author    = {Jordano, Pedro},
+  journal   = {Journal of Animal Ecology},
+  year      = {2016},
+  volume    = {85},
+  number    = {6},
+  pages     = {1423--1426},
+  doi       = {10.1111/1365-2656.12584},
+  url       = {https://doi.org/10.1111/1365-2656.12584},
+  pdf       = {https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2656.12584},
+  abbr      = {JAE},
+  selected  = {false}
+}
+```

@@ -1,0 +1,66 @@
+---
+title: "Seed dispersal networks in tropical forest fragments: Area effects, remnant species, and interaction diversity"
+authors: "Carine Emer, Pedro Jordano, Marco Aurélio Pizo et al."
+date: '2019-12-16'
+pub-journal: "Biotropica"
+year: "2019"
+volume: "52"
+pages: "81–89"
+citation-detail: "2019, 52: 81–89"
+volume-pages: "Vol. 52: 81–89"
+authors-full: "Emer, C., Jordano, P., Pizo, M. A., Ribeiro, M. C., da Silva, F. R. and Galetti, M."
+publisher: "Wiley"
+doi: 10.1111/btp.12738
+citation-url: https://doi.org/10.1111/btp.12738
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Emer, C., Jordano, P., Pizo, M. A., Ribeiro, M. C., da Silva, F. R. and Galetti, M. 2019. Seed dispersal networks in tropical forest fragments: Area effects, remnant species, and interaction diversity. *Biotropica* 52: 81–89. <https://doi.org/10.1111/btp.12738>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Biotropica&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/btp.12738" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/btp.12738" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/btp.12738){.paper-link-primary}
+[PDF](https://www.biorxiv.org/content/biorxiv/early/2019/10/24/701730.full.pdf)
+[OpenAlex](https://openalex.org/W2996084291)
+:::
+
+## BibTeX
+
+```bibtex
+@article{emer2019seed,
+  title     = {Seed dispersal networks in tropical forest fragments: Area effects, remnant species, and interaction diversity},
+  author    = {Emer, Carine and Jordano, Pedro and Pizo, Marco Aurélio and Ribeiro, Milton Cézar and Silva, Fernanda Ribeiro da and Galetti, Mauro},
+  journal   = {Biotropica},
+  year      = {2019},
+  volume    = {52},
+  number    = {1},
+  pages     = {81--89},
+  doi       = {10.1111/btp.12738},
+  url       = {https://doi.org/10.1111/btp.12738},
+  pdf       = {https://www.biorxiv.org/content/biorxiv/early/2019/10/24/701730.full.pdf},
+  abbr      = {B},
+  selected  = {false}
+}
+```

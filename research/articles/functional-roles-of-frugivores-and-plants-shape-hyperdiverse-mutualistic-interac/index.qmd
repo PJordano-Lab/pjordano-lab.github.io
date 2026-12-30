@@ -1,0 +1,64 @@
+---
+title: "Functional roles of frugivores and plants shape hyper‐diverse mutualistic interactions under two antagonistic conservation scenarios"
+authors: "Lisieux Franco Fuzessy, Gisela Sobral, Daiane Cristina Carreira et al."
+date: '2022-01-30'
+pub-journal: "Biotropica"
+year: "2022"
+volume: "54"
+pages: "444–454"
+citation-detail: "2022, 54: 444–454"
+volume-pages: "Vol. 54: 444–454"
+authors-full: "Fuzessy, L. F., Sobral, G., Carreira, D. C., Rother, D. C., Barbosa, G. P., Landis, M. B., Galetti, M., Dallas, T. A., Cláudio, V. C., Culot, L. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/btp.13065
+citation-url: https://doi.org/10.1111/btp.13065
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Fuzessy, L. F., Sobral, G., Carreira, D. C., Rother, D. C., Barbosa, G. P., Landis, M. B., Galetti, M., Dallas, T. A., Cláudio, V. C., Culot, L. and Jordano, P. 2022. Functional roles of frugivores and plants shape hyper‐diverse mutualistic interactions under two antagonistic conservation scenarios. *Biotropica* 54: 444–454. <https://doi.org/10.1111/btp.13065>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Biotropica&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/btp.13065" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/btp.13065" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/btp.13065){.paper-link-primary}
+[OpenAlex](https://openalex.org/W4210699131)
+:::
+
+## BibTeX
+
+```bibtex
+@article{fuzessy2022functional,
+  title     = {Functional roles of frugivores and plants shape hyper‐diverse mutualistic interactions under two antagonistic conservation scenarios},
+  author    = {Fuzessy, Lisieux Franco and Sobral, Gisela and Carreira, Daiane Cristina and Rother, Débora Cristina and Barbosa, Gedimar Pereira and Landis, Mariana Bueno and Galetti, Mauro and Dallas, Tad A. and Cláudio, Vinícius Cardoso and Culot, Laurence and Jordano, Pedro},
+  journal   = {Biotropica},
+  year      = {2022},
+  volume    = {54},
+  number    = {2},
+  pages     = {444--454},
+  doi       = {10.1111/btp.13065},
+  url       = {https://doi.org/10.1111/btp.13065},
+  abbr      = {B},
+  selected  = {false}
+}
+```

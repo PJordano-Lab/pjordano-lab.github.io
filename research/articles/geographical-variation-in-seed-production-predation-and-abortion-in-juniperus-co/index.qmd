@@ -1,0 +1,66 @@
+---
+title: "Geographical variation in seed production, predation and abortion in Juniperus communis throughout its range in Europe"
+authors: "Daniel García, Regino Zamora, José María Gómez et al."
+date: '2000-06-01'
+pub-journal: "Journal of Ecology"
+year: "2000"
+volume: "88"
+pages: "435–446"
+citation-detail: "2000, 88: 435–446"
+volume-pages: "Vol. 88: 435–446"
+authors-full: "García, D., Zamora, R., Gómez, J. M., Jordano, P. and Hódar, J. A."
+publisher: "Wiley"
+doi: 10.1046/j.1365-2745.2000.00459.x
+citation-url: https://doi.org/10.1046/j.1365-2745.2000.00459.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+García, D., Zamora, R., Gómez, J. M., Jordano, P. and Hódar, J. A. 2000. Geographical variation in seed production, predation and abortion in Juniperus communis throughout its range in Europe. *Journal of Ecology* 88: 435–446. <https://doi.org/10.1046/j.1365-2745.2000.00459.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Journal of Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1046/j.1365-2745.2000.00459.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1046/j.1365-2745.2000.00459.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1046/j.1365-2745.2000.00459.x){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1046/j.1365-2745.2000.00459.x)
+[OpenAlex](https://openalex.org/W2005890648)
+:::
+
+## BibTeX
+
+```bibtex
+@article{garca2000geographical,
+  title     = {Geographical variation in seed production, predation and abortion in Juniperus communis throughout its range in Europe},
+  author    = {García, Daniel and Zamora, Regino and Gómez, José María and Jordano, Pedro and Hódar, José Antonio},
+  journal   = {Journal of Ecology},
+  year      = {2000},
+  volume    = {88},
+  number    = {3},
+  pages     = {435--446},
+  doi       = {10.1046/j.1365-2745.2000.00459.x},
+  url       = {https://doi.org/10.1046/j.1365-2745.2000.00459.x},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1046/j.1365-2745.2000.00459.x},
+  abbr      = {JE},
+  selected  = {false}
+}
+```

@@ -1,0 +1,66 @@
+---
+title: "Birds see the true colours of fruits to live off the fat of the land"
+authors: "H. Martin Schaefer, Alfredo Valido, Pedro Jordano"
+date: '2014-02-22'
+pub-journal: "Proceedings of the Royal Society B: Biological Sciences"
+year: "2014"
+volume: "281"
+pages: "20132516"
+citation-detail: "2014, 281: 20132516"
+volume-pages: "Vol. 281: 20132516"
+authors-full: "Schaefer, H. M., Valido, A. and Jordano, P."
+publisher: "Royal Society"
+doi: 10.1098/rspb.2013.2516
+citation-url: https://doi.org/10.1098/rspb.2013.2516
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Schaefer, H. M., Valido, A. and Jordano, P. 2014. Birds see the true colours of fruits to live off the fat of the land. *Proceedings of the Royal Society B: Biological Sciences* 281: 20132516. <https://doi.org/10.1098/rspb.2013.2516>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Proceedings of the Royal Society B: Biological Sciences&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1098/rspb.2013.2516" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1098/rspb.2013.2516" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1098/rspb.2013.2516){.paper-link-primary}
+[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC3896014/pdf/rspb20132516.pdf)
+[OpenAlex](https://openalex.org/W2110312377)
+:::
+
+## BibTeX
+
+```bibtex
+@article{schaefer2014birds,
+  title     = {Birds see the true colours of fruits to live off the fat of the land},
+  author    = {Schaefer, H. Martin and Valido, Alfredo and Jordano, Pedro},
+  journal   = {Proceedings of the Royal Society B: Biological Sciences},
+  year      = {2014},
+  volume    = {281},
+  number    = {1777},
+  pages     = {20132516},
+  doi       = {10.1098/rspb.2013.2516},
+  url       = {https://doi.org/10.1098/rspb.2013.2516},
+  pdf       = {https://pmc.ncbi.nlm.nih.gov/articles/PMC3896014/pdf/rspb20132516.pdf},
+  abbr      = {PRSBBS},
+  selected  = {false}
+}
+```

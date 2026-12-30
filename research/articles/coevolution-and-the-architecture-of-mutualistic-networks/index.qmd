@@ -1,0 +1,66 @@
+---
+title: "COEVOLUTION AND THE ARCHITECTURE OF MUTUALISTIC NETWORKS"
+authors: "Scott L. Nuismer, Pedro Jordano, Jordi Bascompte"
+date: '2012-10-05'
+pub-journal: "Evolution"
+year: "2012"
+volume: "67"
+pages: "338–354"
+citation-detail: "2012, 67: 338–354"
+volume-pages: "Vol. 67: 338–354"
+authors-full: "Nuismer, S. L., Jordano, P. and Bascompte, J."
+publisher: "Oxford University Press"
+doi: 10.1111/j.1558-5646.2012.01801.x
+citation-url: https://doi.org/10.1111/j.1558-5646.2012.01801.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Nuismer, S. L., Jordano, P. and Bascompte, J. 2012. COEVOLUTION AND THE ARCHITECTURE OF MUTUALISTIC NETWORKS. *Evolution* 67: 338–354. <https://doi.org/10.1111/j.1558-5646.2012.01801.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Evolution&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1558-5646.2012.01801.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1558-5646.2012.01801.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1558-5646.2012.01801.x){.paper-link-primary}
+[PDF](https://digital.csic.es/bitstream/10261/74146/1/j.1558-5646.2012.01801.x.pdf)
+[OpenAlex](https://openalex.org/W2168577353)
+:::
+
+## BibTeX
+
+```bibtex
+@article{nuismer2012coevolution,
+  title     = {COEVOLUTION AND THE ARCHITECTURE OF MUTUALISTIC NETWORKS},
+  author    = {Nuismer, Scott L. and Jordano, Pedro and Bascompte, Jordi},
+  journal   = {Evolution},
+  year      = {2012},
+  volume    = {67},
+  number    = {2},
+  pages     = {338--354},
+  doi       = {10.1111/j.1558-5646.2012.01801.x},
+  url       = {https://doi.org/10.1111/j.1558-5646.2012.01801.x},
+  pdf       = {https://digital.csic.es/bitstream/10261/74146/1/j.1558-5646.2012.01801.x.pdf},
+  abbr      = {E},
+  selected  = {false}
+}
+```

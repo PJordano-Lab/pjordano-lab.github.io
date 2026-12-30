@@ -1,0 +1,66 @@
+---
+title: "Cleaning associations between birds and herbivorous mammals in Brazil: Structure and complexity"
+authors: "Cristina Sazima, Pedro Jordano, Paulo R. Guimarães et al."
+date: '2012-01-01'
+pub-journal: "The Auk"
+year: "2012"
+volume: "129"
+pages: "36–43"
+citation-detail: "2012, 129: 36–43"
+volume-pages: "Vol. 129: 36–43"
+authors-full: "Sazima, C., Jordano, P., Guimarães, P. R., dos Reis, S. F. and Sazima, I."
+publisher: "Oxford University Press"
+doi: 10.1525/auk.2011.11144
+citation-url: https://doi.org/10.1525/auk.2011.11144
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Sazima, C., Jordano, P., Guimarães, P. R., dos Reis, S. F. and Sazima, I. 2012. Cleaning associations between birds and herbivorous mammals in Brazil: Structure and complexity. *The Auk* 129: 36–43. <https://doi.org/10.1525/auk.2011.11144>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** The Auk&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1525/auk.2011.11144" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1525/auk.2011.11144" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1525/auk.2011.11144){.paper-link-primary}
+[PDF](https://academic.oup.com/auk/article-pdf/129/1/36/26880233/auk0036.pdf)
+[OpenAlex](https://openalex.org/W2161729683)
+:::
+
+## BibTeX
+
+```bibtex
+@article{sazima2012cleaning,
+  title     = {Cleaning associations between birds and herbivorous mammals in Brazil: Structure and complexity},
+  author    = {Sazima, Cristina and Jordano, Pedro and Guimarães, Paulo R. and Reis, Sérgio F. dos and Sazima, Iván},
+  journal   = {The Auk},
+  year      = {2012},
+  volume    = {129},
+  number    = {1},
+  pages     = {36--43},
+  doi       = {10.1525/auk.2011.11144},
+  url       = {https://doi.org/10.1525/auk.2011.11144},
+  pdf       = {https://academic.oup.com/auk/article-pdf/129/1/36/26880233/auk0036.pdf},
+  abbr      = {A},
+  selected  = {false}
+}
+```

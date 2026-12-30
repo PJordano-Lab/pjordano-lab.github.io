@@ -1,0 +1,67 @@
+---
+title: "Seed dispersal by dispersing juvenile animals: a source of functional connectivity in fragmented landscapes"
+authors: "Juan P. González‐Varo, Sarah Díaz-García, Juan Arroyo et al."
+date: '2019-07-10'
+pub-journal: "Biology Letters"
+year: "2019"
+volume: "15"
+pages: "20190264"
+citation-detail: "2019, 15: 20190264"
+volume-pages: "Vol. 15: 20190264"
+authors-full: "González‐Varo, J. P., Díaz-García, S., Arroyo, J. and Jordano, P."
+publisher: "Royal Society"
+doi: 10.1098/rsbl.2019.0264
+citation-url: https://doi.org/10.1098/rsbl.2019.0264
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+González‐Varo, J. P., Díaz-García, S., Arroyo, J. and Jordano, P. 2019. Seed dispersal by dispersing juvenile animals: a source of functional connectivity in fragmented landscapes. *Biology Letters* 15: 20190264. <https://doi.org/10.1098/rsbl.2019.0264>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Biology Letters&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1098/rsbl.2019.0264" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1098/rsbl.2019.0264" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1098/rsbl.2019.0264){.paper-link-primary}
+[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC6684993/pdf/rsbl20190264.pdf)
+[OpenAlex](https://openalex.org/W2959823778)
+[Data](https://doi.org/10.6084/m9.figshare.c.4551821.v1)
+:::
+
+## BibTeX
+
+```bibtex
+@article{gonzlezvaro2019seed,
+  title     = {Seed dispersal by dispersing juvenile animals: a source of functional connectivity in fragmented landscapes},
+  author    = {González‐Varo, Juan P. and Díaz-García, Sarah and Arroyo, Juan and Jordano, Pedro},
+  journal   = {Biology Letters},
+  year      = {2019},
+  volume    = {15},
+  number    = {7},
+  pages     = {20190264},
+  doi       = {10.1098/rsbl.2019.0264},
+  url       = {https://doi.org/10.1098/rsbl.2019.0264},
+  pdf       = {https://pmc.ncbi.nlm.nih.gov/articles/PMC6684993/pdf/rsbl20190264.pdf},
+  abbr      = {BL},
+  selected  = {false}
+}
+```

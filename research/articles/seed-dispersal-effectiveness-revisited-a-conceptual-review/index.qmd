@@ -1,0 +1,66 @@
+---
+title: "Seed dispersal effectiveness revisited: a conceptual review"
+authors: "Eugene W. Schupp, Pedro Jordano, José María Gómez"
+date: '2010-07-28'
+pub-journal: "New Phytologist"
+year: "2010"
+volume: "188"
+pages: "333–353"
+citation-detail: "2010, 188: 333–353"
+volume-pages: "Vol. 188: 333–353"
+authors-full: "Schupp, E. W., Jordano, P. and Gómez, J. M."
+publisher: "Wiley"
+doi: 10.1111/j.1469-8137.2010.03402.x
+citation-url: https://doi.org/10.1111/j.1469-8137.2010.03402.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Schupp, E. W., Jordano, P. and Gómez, J. M. 2010. Seed dispersal effectiveness revisited: a conceptual review. *New Phytologist* 188: 333–353. <https://doi.org/10.1111/j.1469-8137.2010.03402.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** New Phytologist&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1469-8137.2010.03402.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1469-8137.2010.03402.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1469-8137.2010.03402.x){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1469-8137.2010.03402.x)
+[OpenAlex](https://openalex.org/W2157332851)
+:::
+
+## BibTeX
+
+```bibtex
+@article{schupp2010seed,
+  title     = {Seed dispersal effectiveness revisited: a conceptual review},
+  author    = {Schupp, Eugene W. and Jordano, Pedro and Gómez, José María},
+  journal   = {New Phytologist},
+  year      = {2010},
+  volume    = {188},
+  number    = {2},
+  pages     = {333--353},
+  doi       = {10.1111/j.1469-8137.2010.03402.x},
+  url       = {https://doi.org/10.1111/j.1469-8137.2010.03402.x},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1469-8137.2010.03402.x},
+  abbr      = {NP},
+  selected  = {false}
+}
+```

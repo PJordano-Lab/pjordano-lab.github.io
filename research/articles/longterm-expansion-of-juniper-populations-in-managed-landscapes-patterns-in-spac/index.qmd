@@ -1,0 +1,66 @@
+---
+title: "Long‐term expansion of juniper populations in managed landscapes: patterns in space and time"
+authors: "Cristina García, Eva Moracho, Ricardo Díaz-Delgado et al."
+date: '2014-08-20'
+pub-journal: "Journal of Ecology"
+year: "2014"
+volume: "102"
+pages: "1562–1571"
+citation-detail: "2014, 102: 1562–1571"
+volume-pages: "Vol. 102: 1562–1571"
+authors-full: "García, C., Moracho, E., Díaz-Delgado, R. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/1365-2745.12297
+citation-url: https://doi.org/10.1111/1365-2745.12297
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+García, C., Moracho, E., Díaz-Delgado, R. and Jordano, P. 2014. Long‐term expansion of juniper populations in managed landscapes: patterns in space and time. *Journal of Ecology* 102: 1562–1571. <https://doi.org/10.1111/1365-2745.12297>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Journal of Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/1365-2745.12297" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/1365-2745.12297" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/1365-2745.12297){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.12297)
+[OpenAlex](https://openalex.org/W1993519544)
+:::
+
+## BibTeX
+
+```bibtex
+@article{garca2014longterm,
+  title     = {Long‐term expansion of juniper populations in managed landscapes: patterns in space and time},
+  author    = {García, Cristina and Moracho, Eva and Díaz-Delgado, Ricardo and Jordano, Pedro},
+  journal   = {Journal of Ecology},
+  year      = {2014},
+  volume    = {102},
+  number    = {6},
+  pages     = {1562--1571},
+  doi       = {10.1111/1365-2745.12297},
+  url       = {https://doi.org/10.1111/1365-2745.12297},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.12297},
+  abbr      = {JE},
+  selected  = {false}
+}
+```

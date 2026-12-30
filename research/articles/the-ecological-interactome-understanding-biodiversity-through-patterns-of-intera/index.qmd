@@ -2,9 +2,12 @@
 title: "The Ecological Interactome: Understanding Biodiversity Through Patterns of Interactions"
 authors: "Pedro Jordano"
 date: '2026-06-22'
-pub-journal: "Annual Review of Ecology Evolution and Systematics"
+pub-journal: "Annual Review of Ecology, Evolution, and Systematics"
 year: "2026"
-citation-detail: "2026"
+volume: "57"
+pages: "51–76"
+citation-detail: "2026, 57: 51–76"
+volume-pages: "Vol. 57: 51–76"
 authors-full: "Jordano, P."
 publisher: "Annual Reviews"
 doi: 10.1146/annurev-ecolsys-102824-110132
@@ -16,13 +19,13 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Jordano, P. 2026. The Ecological Interactome: Understanding Biodiversity Through Patterns of Interactions. *Annual Review of Ecology Evolution and Systematics*. <https://doi.org/10.1146/annurev-ecolsys-102824-110132>
+Jordano, P. 2026. The Ecological Interactome: Understanding Biodiversity Through Patterns of Interactions. *Annual Review of Ecology, Evolution, and Systematics* 57: 51–76. <https://doi.org/10.1146/annurev-ecolsys-102824-110132>
 :::
 <!-- full-reference:end -->
 
 ## Publication Details
 
-**Published in:** Annual Review of Ecology Evolution and Systematics&emsp;&emsp;**Open Access:** No
+**Published in:** Annual Review of Ecology, Evolution, and Systematics&emsp;&emsp;**Open Access:** Yes
 
 <!-- badges:start -->
 ::: {.article-badges}
@@ -39,6 +42,7 @@ Jordano, P. 2026. The Ecological Interactome: Understanding Biodiversity Through
 
 ::: {.paper-links}
 [DOI Link](https://doi.org/10.1146/annurev-ecolsys-102824-110132){.paper-link-primary}
+[PDF](https://www.annualreviews.org/content/journals/10.1146/annurev-ecolsys-102824-110132?crawler=true&mimetype=application/pdf)
 [OpenAlex](https://openalex.org/W7165569942)
 :::
 
@@ -48,11 +52,15 @@ Jordano, P. 2026. The Ecological Interactome: Understanding Biodiversity Through
 @article{jordano2026ecological,
   title     = {The Ecological Interactome: Understanding Biodiversity Through Patterns of Interactions},
   author    = {Jordano, Pedro},
-  journal   = {Annual Review of Ecology Evolution and Systematics},
+  journal   = {Annual Review of Ecology, Evolution, and Systematics},
   year      = {2026},
+  volume    = {57},
+  number    = {1},
+  pages     = {51--76},
   doi       = {10.1146/annurev-ecolsys-102824-110132},
   url       = {https://doi.org/10.1146/annurev-ecolsys-102824-110132},
-  abbr      = {AREES},
+  pdf       = {https://www.annualreviews.org/content/journals/10.1146/annurev-ecolsys-102824-110132?crawler=true&mimetype=application/pdf},
+  abbr      = {ARS},
   selected  = {false}
 }
 ```

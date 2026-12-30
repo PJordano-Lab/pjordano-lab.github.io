@@ -1,0 +1,66 @@
+---
+title: "Frugivory, external morphology and digestive system in mediterranean sylviid warblers Sylvia spp"
+authors: "Pedro Jordano"
+date: '1987-01-01'
+pub-journal: "Ibis"
+year: "1987"
+volume: "129"
+pages: "175–189"
+citation-detail: "1987, 129: 175–189"
+volume-pages: "Vol. 129: 175–189"
+authors-full: "Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/j.1474-919x.1987.tb03199.x
+citation-url: https://doi.org/10.1111/j.1474-919x.1987.tb03199.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 1987. Frugivory, external morphology and digestive system in mediterranean sylviid warblers Sylvia spp. *Ibis* 129: 175–189. <https://doi.org/10.1111/j.1474-919x.1987.tb03199.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ibis&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1474-919x.1987.tb03199.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1474-919x.1987.tb03199.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1474-919x.1987.tb03199.x){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1474-919X.1987.tb03199.x)
+[OpenAlex](https://openalex.org/W2061943765)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano1987frugivory,
+  title     = {Frugivory, external morphology and digestive system in mediterranean sylviid warblers Sylvia spp},
+  author    = {Jordano, Pedro},
+  journal   = {Ibis},
+  year      = {1987},
+  volume    = {129},
+  number    = {S1},
+  pages     = {175--189},
+  doi       = {10.1111/j.1474-919x.1987.tb03199.x},
+  url       = {https://doi.org/10.1111/j.1474-919x.1987.tb03199.x},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1474-919X.1987.tb03199.x},
+  abbr      = {I},
+  selected  = {false}
+}
+```

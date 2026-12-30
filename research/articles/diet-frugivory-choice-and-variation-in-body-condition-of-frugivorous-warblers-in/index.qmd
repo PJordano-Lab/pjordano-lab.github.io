@@ -1,0 +1,46 @@
+---
+title: "Diet. Frugivory choice and variation in body condition of frugivorous warblers in mediterranea schrubland"
+authors: "Pedro Jordano"
+date: '1988-01-01'
+pub-journal: "DIGITAL.CSIC (Spanish National Research Council (CSIC))"
+year: "1988"
+citation-detail: "1988"
+authors-full: "Jordano, P."
+publisher: "Consejo Superior de Investigaciones Científicas"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 1988. Diet. Frugivory choice and variation in body condition of frugivorous warblers in mediterranea schrubland. *DIGITAL.CSIC (Spanish National Research Council (CSIC))*.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** DIGITAL.CSIC (Spanish National Research Council (CSIC))&emsp;&emsp;**Open Access:** Yes
+
+**Citations:** 68
+
+## Links
+
+::: {.paper-links}
+[PDF](http://hdl.handle.net/10261/42662)
+[OpenAlex](https://openalex.org/W1017876521)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano1988diet,
+  title     = {Diet. Frugivory choice and variation in body condition of frugivorous warblers in mediterranea schrubland},
+  author    = {Jordano, Pedro},
+  journal   = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
+  year      = {1988},
+  pdf       = {http://hdl.handle.net/10261/42662},
+  abbr      = {NRC},
+  selected  = {false}
+}
+```

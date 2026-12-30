@@ -1,0 +1,66 @@
+---
+title: "Rethinking megafauna"
+authors: "Marcos Moleón, José A. Sánchez‐Zapata, José Antonio Donázar et al."
+date: '2020-03-04'
+pub-journal: "Proceedings of the Royal Society B: Biological Sciences"
+year: "2020"
+volume: "287"
+pages: "20192643"
+citation-detail: "2020, 287: 20192643"
+volume-pages: "Vol. 287: 20192643"
+authors-full: "Moleón, M., Sánchez‐Zapata, J. A., Donázar, J. A., Revilla, E., Martín‐López, B., Gutiérrez‐Cánovas, C., Getz, W. M., Morales‐Reyes, Z., Campos‐Arceiz, A., Crowder, L. B., Galetti, M., González‐Suárez, M., He, F., Jordano, P., Lewison, R. L., Naidoo, R., Owen‐Smith, N., Selva, N., Svenning, J., Tella, J. L., Zarfl, C., Jähnig, S. C., Hayward, M. W., Faurby, S., García, N., Barnosky, A. D. and Tockner, K."
+publisher: "Royal Society"
+doi: 10.1098/rspb.2019.2643
+citation-url: https://doi.org/10.1098/rspb.2019.2643
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Moleón, M., Sánchez‐Zapata, J. A., Donázar, J. A., Revilla, E., Martín‐López, B., Gutiérrez‐Cánovas, C., Getz, W. M., Morales‐Reyes, Z., Campos‐Arceiz, A., Crowder, L. B., Galetti, M., González‐Suárez, M., He, F., Jordano, P., Lewison, R. L., Naidoo, R., Owen‐Smith, N., Selva, N., Svenning, J., Tella, J. L., Zarfl, C., Jähnig, S. C., Hayward, M. W., Faurby, S., García, N., Barnosky, A. D. and Tockner, K. 2020. Rethinking megafauna. *Proceedings of the Royal Society B: Biological Sciences* 287: 20192643. <https://doi.org/10.1098/rspb.2019.2643>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Proceedings of the Royal Society B: Biological Sciences&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1098/rspb.2019.2643" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1098/rspb.2019.2643" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1098/rspb.2019.2643){.paper-link-primary}
+[PDF](https://royalsocietypublishing.org/doi/pdf/10.1098/rspb.2019.2643)
+[OpenAlex](https://openalex.org/W4237633503)
+:::
+
+## BibTeX
+
+```bibtex
+@article{molen2020rethinking,
+  title     = {Rethinking megafauna},
+  author    = {Moleón, Marcos and Sánchez‐Zapata, José A. and Donázar, José Antonio and Revilla, Eloy and Martín‐López, Berta and Gutiérrez‐Cánovas, Cayetano and Getz, Wayne Marcus and Morales‐Reyes, Zebensui and Campos‐Arceiz, Ahimsa and Crowder, Larry B. and Galetti, Mauro and González‐Suárez, Manuela and He, Fengzhi and Jordano, Pedro and Lewison, Rebecca L. and Naidoo, Robin and Owen‐Smith, Norman and Selva, Nuria and Svenning, Jens‐Christian and Tella, José Luis and Zarfl, Christiane and Jähnig, Sonja C. and Hayward, Matt W. and Faurby, Søren and García, Nuria and Barnosky, Anthony D. and Tockner, Klement},
+  journal   = {Proceedings of the Royal Society B: Biological Sciences},
+  year      = {2020},
+  volume    = {287},
+  number    = {1922},
+  pages     = {20192643},
+  doi       = {10.1098/rspb.2019.2643},
+  url       = {https://doi.org/10.1098/rspb.2019.2643},
+  pdf       = {https://royalsocietypublishing.org/doi/pdf/10.1098/rspb.2019.2643},
+  abbr      = {PRSBBS},
+  selected  = {false}
+}
+```

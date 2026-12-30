@@ -1,0 +1,44 @@
+---
+title: "Prunus Mahaleb Regeneration: Does the Balance Between Interference and Facilitation Depend on the Environment?"
+authors: "Eugene W. Schupp, Janis L. Boettinger, Pedro Jordano"
+date: '2002-01-01'
+pub-journal: "Digital Commons - USU (Utah State University)"
+year: "2002"
+citation-detail: "2002"
+authors-full: "Schupp, E. W., Boettinger, J. L. and Jordano, P."
+publisher: "Utah State University"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Schupp, E. W., Boettinger, J. L. and Jordano, P. 2002. Prunus Mahaleb Regeneration: Does the Balance Between Interference and Facilitation Depend on the Environment?. *Digital Commons - USU (Utah State University)*.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Digital Commons - USU (Utah State University)&emsp;&emsp;**Open Access:** No
+
+**Citations:** 0
+
+## Links
+
+::: {.paper-links}
+[OpenAlex](https://openalex.org/W569963843)
+:::
+
+## BibTeX
+
+```bibtex
+@article{schupp2002prunus,
+  title     = {Prunus Mahaleb Regeneration: Does the Balance Between Interference and Facilitation Depend on the Environment?},
+  author    = {Schupp, Eugene W. and Boettinger, Janis L. and Jordano, Pedro},
+  journal   = {Digital Commons - USU (Utah State University)},
+  year      = {2002},
+  abbr      = {DCUS},
+  selected  = {false}
+}
+```

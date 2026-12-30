@@ -1,0 +1,66 @@
+---
+title: "Evolution and coevolution in mutualistic networks"
+authors: "Paulo R. Guimarães, Pedro Jordano, John N. Thompson"
+date: '2011-07-12'
+pub-journal: "Ecology Letters"
+year: "2011"
+volume: "14"
+pages: "877–885"
+citation-detail: "2011, 14: 877–885"
+volume-pages: "Vol. 14: 877–885"
+authors-full: "Guimarães, P. R., Jordano, P. and Thompson, J. N."
+publisher: "Wiley"
+doi: 10.1111/j.1461-0248.2011.01649.x
+citation-url: https://doi.org/10.1111/j.1461-0248.2011.01649.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Guimarães, P. R., Jordano, P. and Thompson, J. N. 2011. Evolution and coevolution in mutualistic networks. *Ecology Letters* 14: 877–885. <https://doi.org/10.1111/j.1461-0248.2011.01649.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecology Letters&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1461-0248.2011.01649.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1461-0248.2011.01649.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1461-0248.2011.01649.x){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/40441)
+[OpenAlex](https://openalex.org/W2111661781)
+:::
+
+## BibTeX
+
+```bibtex
+@article{guimares2011evolution,
+  title     = {Evolution and coevolution in mutualistic networks},
+  author    = {Guimarães, Paulo R. and Jordano, Pedro and Thompson, John N.},
+  journal   = {Ecology Letters},
+  year      = {2011},
+  volume    = {14},
+  number    = {9},
+  pages     = {877--885},
+  doi       = {10.1111/j.1461-0248.2011.01649.x},
+  url       = {https://doi.org/10.1111/j.1461-0248.2011.01649.x},
+  pdf       = {http://hdl.handle.net/10261/40441},
+  abbr      = {EL},
+  selected  = {false}
+}
+```

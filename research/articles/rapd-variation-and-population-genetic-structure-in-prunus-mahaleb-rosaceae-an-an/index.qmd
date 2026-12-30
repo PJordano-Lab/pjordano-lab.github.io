@@ -1,0 +1,66 @@
+---
+title: "RAPD variation and population genetic structure in Prunus mahaleb (Rosaceae), an animal‐dispersed tree"
+authors: "Pedro Jordano, José Antonio Godoy"
+date: '2000-09-01'
+pub-journal: "Molecular Ecology"
+year: "2000"
+volume: "9"
+pages: "1293–1305"
+citation-detail: "2000, 9: 1293–1305"
+volume-pages: "Vol. 9: 1293–1305"
+authors-full: "Jordano, P. and Godoy, J. A."
+publisher: "Wiley"
+doi: 10.1046/j.1365-294x.2000.01009.x
+citation-url: https://doi.org/10.1046/j.1365-294x.2000.01009.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. and Godoy, J. A. 2000. RAPD variation and population genetic structure in Prunus mahaleb (Rosaceae), an animal‐dispersed tree. *Molecular Ecology* 9: 1293–1305. <https://doi.org/10.1046/j.1365-294x.2000.01009.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Molecular Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1046/j.1365-294x.2000.01009.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1046/j.1365-294x.2000.01009.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1046/j.1365-294x.2000.01009.x){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/42617)
+[OpenAlex](https://openalex.org/W2170533549)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2000rapd,
+  title     = {RAPD variation and population genetic structure in Prunus mahaleb (Rosaceae), an animal‐dispersed tree},
+  author    = {Jordano, Pedro and Godoy, José Antonio},
+  journal   = {Molecular Ecology},
+  year      = {2000},
+  volume    = {9},
+  number    = {9},
+  pages     = {1293--1305},
+  doi       = {10.1046/j.1365-294x.2000.01009.x},
+  url       = {https://doi.org/10.1046/j.1365-294x.2000.01009.x},
+  pdf       = {http://hdl.handle.net/10261/42617},
+  abbr      = {ME},
+  selected  = {false}
+}
+```

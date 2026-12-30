@@ -1,0 +1,47 @@
+---
+title: "Heterogeneidad ambiental y nicho de regeneración"
+authors: "Teodoro Marañón, J. Julio Camarero, Jorge Castro Gutiérrez et al."
+date: '2004-01-01'
+pub-journal: "DIGITAL.CSIC (Spanish National Research Council (CSIC))"
+year: "2004"
+citation-detail: "2004"
+pub-type: "incollection"
+authors-full: "Marañón, T., Camarero, J. J., Gutiérrez, J. C., Esteban, M. D., Espelta, J. M., Hampe, A., Jordano, P., Ros, F. V., Verdú, M. and Zamora, R."
+publisher: "Consejo Superior de Investigaciones Científicas"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Marañón, T., Camarero, J. J., Gutiérrez, J. C., Esteban, M. D., Espelta, J. M., Hampe, A., Jordano, P., Ros, F. V., Verdú, M. and Zamora, R. 2004. Heterogeneidad ambiental y nicho de regeneración. Consejo Superior de Investigaciones Científicas.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** DIGITAL.CSIC (Spanish National Research Council (CSIC))&emsp;&emsp;**Open Access:** Yes
+
+**Citations:** 19
+
+## Links
+
+::: {.paper-links}
+[PDF](https://digital.csic.es/bitstream/10261/40606/3/Heterogeneidad%20ambiental.pdf)
+[OpenAlex](https://openalex.org/W999138928)
+:::
+
+## BibTeX
+
+```bibtex
+@incollection{maran2004heterogeneidad,
+  title     = {Heterogeneidad ambiental y nicho de regeneración},
+  author    = {Marañón, Teodoro and Camarero, J. Julio and Gutiérrez, Jorge Castro and Esteban, Mario Díaz and Espelta, Josep María and Hampe, Arndt and Jordano, Pedro and Ros, Fernando Valladares and Verdú, Miguel and Zamora, Regino},
+  booktitle = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
+  year      = {2004},
+  publisher = {Consejo Superior de Investigaciones Científicas},
+  pdf       = {https://digital.csic.es/bitstream/10261/40606/3/Heterogeneidad%20ambiental.pdf},
+  selected  = {false}
+}
+```

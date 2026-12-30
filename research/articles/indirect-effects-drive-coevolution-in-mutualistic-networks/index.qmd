@@ -1,0 +1,64 @@
+---
+title: "Indirect effects drive coevolution in mutualistic networks"
+authors: "Paulo R. Guimarães, Mathias Mistretta Pires, Pedro Jordano et al."
+date: '2017-10-18'
+pub-journal: "Nature"
+year: "2017"
+volume: "550"
+pages: "511–514"
+citation-detail: "2017, 550: 511–514"
+volume-pages: "Vol. 550: 511–514"
+authors-full: "Guimarães, P. R., Pires, M. M., Jordano, P., Bascompte, J. and Thompson, J. N."
+publisher: "Nature Portfolio"
+doi: 10.1038/nature24273
+citation-url: https://doi.org/10.1038/nature24273
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Guimarães, P. R., Pires, M. M., Jordano, P., Bascompte, J. and Thompson, J. N. 2017. Indirect effects drive coevolution in mutualistic networks. *Nature* 550: 511–514. <https://doi.org/10.1038/nature24273>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Nature&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1038/nature24273" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1038/nature24273" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1038/nature24273){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2766126935)
+:::
+
+## BibTeX
+
+```bibtex
+@article{guimares2017indirect,
+  title     = {Indirect effects drive coevolution in mutualistic networks},
+  author    = {Guimarães, Paulo R. and Pires, Mathias Mistretta and Jordano, Pedro and Bascompte, Jordi and Thompson, John N.},
+  journal   = {Nature},
+  year      = {2017},
+  volume    = {550},
+  number    = {7677},
+  pages     = {511--514},
+  doi       = {10.1038/nature24273},
+  url       = {https://doi.org/10.1038/nature24273},
+  abbr      = {N},
+  selected  = {false}
+}
+```

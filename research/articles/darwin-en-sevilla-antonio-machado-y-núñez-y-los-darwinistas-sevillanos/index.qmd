@@ -1,0 +1,44 @@
+---
+title: "Darwin en Sevilla: Antonio Machado y Núñez y los darwinistas sevillanos"
+authors: "Encarnación Aguilar Criado, Juan Arroyo Marín, Elena Fierro Enrique et al."
+date: '2010-01-01'
+pub-journal: "Dialnet (Universidad de la Rioja)"
+year: "2010"
+citation-detail: "2010"
+pub-type: "book"
+authors-full: "Criado, E. A., Marín, J. A., Enrique, E. F. and Jordano, P."
+publisher: "Universidad de La Rioja"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Criado, E. A., Marín, J. A., Enrique, E. F. and Jordano, P. 2010. *Darwin en Sevilla: Antonio Machado y Núñez y los darwinistas sevillanos*. Universidad de La Rioja.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Universidad de La Rioja&emsp;&emsp;**Open Access:** No
+
+**Citations:** 2
+
+## Links
+
+::: {.paper-links}
+[OpenAlex](https://openalex.org/W3162976737)
+:::
+
+## BibTeX
+
+```bibtex
+@book{criado2010darwin,
+  title     = {Darwin en Sevilla: Antonio Machado y Núñez y los darwinistas sevillanos},
+  author    = {Criado, Encarnación Aguilar and Marín, Juan Arroyo and Enrique, Elena Fierro and Jordano, Pedro},
+  year      = {2010},
+  publisher = {Universidad de La Rioja},
+  selected  = {false}
+}
+```

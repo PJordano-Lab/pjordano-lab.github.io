@@ -1,0 +1,69 @@
+---
+title: "Fruits and frugivory."
+authors: "Pedro Jordano"
+date: '2000-01-01'
+pub-journal: "CABI Publishing eBooks"
+year: "2000"
+pages: "125–165"
+citation-detail: "2000, 125–165"
+volume-pages: "pp. 125–165"
+pub-type: "incollection"
+authors-full: "Jordano, P."
+booktitle: "Seeds: the ecology of regeneration in plant communities"
+publisher: "CABI Publishing"
+place: "UK"
+isbn: "9780851999470"
+doi: 10.1079/9780851994321.0125
+citation-url: https://doi.org/10.1079/9780851994321.0125
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 2000. Fruits and frugivory. In: *Seeds: the ecology of regeneration in plant communities*, pp. 125–165. CABI Publishing, UK. <https://doi.org/10.1079/9780851994321.0125>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Seeds: the ecology of regeneration in plant communities&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1079/9780851994321.0125" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1079/9780851994321.0125" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1079/9780851994321.0125){.paper-link-primary}
+[PDF](https://digital.csic.es/bitstream/10261/42695/1/Jordano2000_FruFrug.pdf)
+[OpenAlex](https://openalex.org/W1548825349)
+:::
+
+## BibTeX
+
+```bibtex
+@incollection{jordano2000fruits,
+  title     = {Fruits and frugivory.},
+  author    = {Jordano, Pedro},
+  booktitle = {Seeds: the ecology of regeneration in plant communities},
+  year      = {2000},
+  pages     = {125--165},
+  publisher = {CABI Publishing},
+  address   = {UK},
+  isbn      = {9780851999470},
+  doi       = {10.1079/9780851994321.0125},
+  url       = {https://doi.org/10.1079/9780851994321.0125},
+  pdf       = {https://digital.csic.es/bitstream/10261/42695/1/Jordano2000_FruFrug.pdf},
+  selected  = {false}
+}
+```

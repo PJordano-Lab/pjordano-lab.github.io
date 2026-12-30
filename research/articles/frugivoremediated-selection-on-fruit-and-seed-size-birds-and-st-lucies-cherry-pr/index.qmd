@@ -1,0 +1,66 @@
+---
+title: "Frugivore‐Mediated Selection on Fruit and Seed Size: Birds and St. Lucie's Cherry, Prunus Mahaleb"
+authors: "Pedro Jordano"
+date: '1995-12-01'
+pub-journal: "Ecology"
+year: "1995"
+volume: "76"
+pages: "2627–2639"
+citation-detail: "1995, 76: 2627–2639"
+volume-pages: "Vol. 76: 2627–2639"
+authors-full: "Jordano, P."
+publisher: "Wiley"
+doi: 10.2307/2265833
+citation-url: https://doi.org/10.2307/2265833
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 1995. Frugivore‐Mediated Selection on Fruit and Seed Size: Birds and St. Lucie's Cherry, Prunus Mahaleb. *Ecology* 76: 2627–2639. <https://doi.org/10.2307/2265833>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.2307/2265833" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.2307/2265833" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.2307/2265833){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/42642)
+[OpenAlex](https://openalex.org/W2002734223)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano1995frugivoremediated,
+  title     = {Frugivore‐Mediated Selection on Fruit and Seed Size: Birds and St. Lucie's Cherry, Prunus Mahaleb},
+  author    = {Jordano, Pedro},
+  journal   = {Ecology},
+  year      = {1995},
+  volume    = {76},
+  number    = {8},
+  pages     = {2627--2639},
+  doi       = {10.2307/2265833},
+  url       = {https://doi.org/10.2307/2265833},
+  pdf       = {http://hdl.handle.net/10261/42642},
+  abbr      = {E},
+  selected  = {false}
+}
+```

@@ -1,0 +1,68 @@
+---
+title: "Species-area and network-area relationships in host–helminth interactions"
+authors: "Tad A. Dallas, Pedro Jordano"
+date: '2021-03-24'
+pub-journal: "Proceedings of the Royal Society B: Biological Sciences"
+year: "2021"
+volume: "288"
+pages: "20203143"
+citation-detail: "2021, 288: 20203143"
+volume-pages: "Vol. 288: 20203143"
+authors-full: "Dallas, T. A. and Jordano, P."
+publisher: "Royal Society"
+doi: 10.1098/rspb.2020.3143
+citation-url: https://doi.org/10.1098/rspb.2020.3143
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Dallas, T. A. and Jordano, P. 2021. Species-area and network-area relationships in host–helminth interactions. *Proceedings of the Royal Society B: Biological Sciences* 288: 20203143. <https://doi.org/10.1098/rspb.2020.3143>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Proceedings of the Royal Society B: Biological Sciences&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1098/rspb.2020.3143" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1098/rspb.2020.3143" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1098/rspb.2020.3143){.paper-link-primary}
+[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC8059662/pdf/rspb.2020.3143.pdf)
+[OpenAlex](https://openalex.org/W3137520524)
+[Code](https://doi.org/10.6084/m9.figshare.14248075)
+[Data](https://doi.org/10.6084/m9.figshare.c.5345000.v2)
+:::
+
+## BibTeX
+
+```bibtex
+@article{dallas2021speciesarea,
+  title     = {Species-area and network-area relationships in host–helminth interactions},
+  author    = {Dallas, Tad A. and Jordano, Pedro},
+  journal   = {Proceedings of the Royal Society B: Biological Sciences},
+  year      = {2021},
+  volume    = {288},
+  number    = {1947},
+  pages     = {20203143},
+  doi       = {10.1098/rspb.2020.3143},
+  url       = {https://doi.org/10.1098/rspb.2020.3143},
+  pdf       = {https://pmc.ncbi.nlm.nih.gov/articles/PMC8059662/pdf/rspb.2020.3143.pdf},
+  abbr      = {PRSBBS},
+  selected  = {false}
+}
+```

@@ -7,7 +7,7 @@ year: "2026"
 citation-detail: "2026"
 pub-type: "misc"
 authors-full: "Jordano, P., Quintero, E. and Isla, J."
-publisher: "Cold Spring Harbor Laboratory"
+publisher: "openRxiv"
 doi: 10.64898/2026.03.20.712853
 citation-url: https://doi.org/10.64898/2026.03.20.712853
 format:

@@ -1,0 +1,64 @@
+---
+title: 'Response to Comment on "Asymmetric Coevolutionary Networks Facilitate Biodiversity Maintenance"'
+authors: "Jordi Bascompte, Pedro Jordano, Jens Mogens Olesen"
+date: '2006-09-28'
+pub-journal: "Science"
+year: "2006"
+volume: "313"
+pages: "1887"
+citation-detail: "2006, 313: 1887"
+volume-pages: "Vol. 313: 1887"
+authors-full: "Bascompte, J., Jordano, P. and Olesen, J. M."
+publisher: "American Association for the Advancement of Science"
+doi: 10.1126/science.1129628
+citation-url: https://doi.org/10.1126/science.1129628
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Bascompte, J., Jordano, P. and Olesen, J. M. 2006. Response to Comment on "Asymmetric Coevolutionary Networks Facilitate Biodiversity Maintenance". *Science* 313: 1887. <https://doi.org/10.1126/science.1129628>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Science&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1126/science.1129628" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1126/science.1129628" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1126/science.1129628){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2115760600)
+:::
+
+## BibTeX
+
+```bibtex
+@article{bascompte2006response,
+  title     = {Response to Comment on "Asymmetric Coevolutionary Networks Facilitate Biodiversity Maintenance"},
+  author    = {Bascompte, Jordi and Jordano, Pedro and Olesen, Jens Mogens},
+  journal   = {Science},
+  year      = {2006},
+  volume    = {313},
+  number    = {5795},
+  pages     = {1887},
+  doi       = {10.1126/science.1129628},
+  url       = {https://doi.org/10.1126/science.1129628},
+  abbr      = {S},
+  selected  = {false}
+}
+```

@@ -25,7 +25,7 @@ Moracho, E., Klein, E. K., Oddou‐Muratorio, S., Hampe, A. and Jordano, P. 2024
 
 ## Publication Details
 
-**Published in:** Molecular Ecology&emsp;&emsp;**Open Access:** Yes
+**Published in:** Molecular Ecology&emsp;&emsp;**Open Access:** No
 
 <!-- badges:start -->
 ::: {.article-badges}
@@ -42,7 +42,6 @@ Moracho, E., Klein, E. K., Oddou‐Muratorio, S., Hampe, A. and Jordano, P. 2024
 
 ::: {.paper-links}
 [DOI Link](https://doi.org/10.1111/mec.17285){.paper-link-primary}
-[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.17285)
 [OpenAlex](https://openalex.org/W4391353431)
 :::
 
@@ -59,7 +58,6 @@ Moracho, E., Klein, E. K., Oddou‐Muratorio, S., Hampe, A. and Jordano, P. 2024
   pages     = {e17285},
   doi       = {10.1111/mec.17285},
   url       = {https://doi.org/10.1111/mec.17285},
-  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.17285},
   abbr      = {ME},
   selected  = {false}
 }

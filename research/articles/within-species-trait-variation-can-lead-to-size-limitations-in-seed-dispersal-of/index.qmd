@@ -1,0 +1,65 @@
+---
+title: "Within-Species Trait Variation Can Lead to Size Limitations in Seed Dispersal of Small-Fruited Plants"
+authors: "Finn Rehling, Bogdan Jaroszewicz, Leonie Victoria Braasch et al."
+date: '2021-08-16'
+pub-journal: "Frontiers in Ecology and Evolution"
+year: "2021"
+volume: "9"
+pages: "698885"
+citation-detail: "2021, 9: 698885"
+volume-pages: "Vol. 9: 698885"
+authors-full: "Rehling, F., Jaroszewicz, B., Braasch, L. V., Albrecht, J., Jordano, P., Schlautmann, J., Farwig, N. and Schabo, D. G."
+publisher: "Frontiers Media"
+doi: 10.3389/fevo.2021.698885
+citation-url: https://doi.org/10.3389/fevo.2021.698885
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Rehling, F., Jaroszewicz, B., Braasch, L. V., Albrecht, J., Jordano, P., Schlautmann, J., Farwig, N. and Schabo, D. G. 2021. Within-Species Trait Variation Can Lead to Size Limitations in Seed Dispersal of Small-Fruited Plants. *Frontiers in Ecology and Evolution* 9: 698885. <https://doi.org/10.3389/fevo.2021.698885>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Frontiers in Ecology and Evolution&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.3389/fevo.2021.698885" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.3389/fevo.2021.698885" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.3389/fevo.2021.698885){.paper-link-primary}
+[PDF](https://www.frontiersin.org/articles/10.3389/fevo.2021.698885/pdf)
+[OpenAlex](https://openalex.org/W3196220087)
+:::
+
+## BibTeX
+
+```bibtex
+@article{rehling2021withinspecies,
+  title     = {Within-Species Trait Variation Can Lead to Size Limitations in Seed Dispersal of Small-Fruited Plants},
+  author    = {Rehling, Finn and Jaroszewicz, Bogdan and Braasch, Leonie Victoria and Albrecht, Jörg and Jordano, Pedro and Schlautmann, Jan and Farwig, Nina and Schabo, Dana G.},
+  journal   = {Frontiers in Ecology and Evolution},
+  year      = {2021},
+  volume    = {9},
+  pages     = {698885},
+  doi       = {10.3389/fevo.2021.698885},
+  url       = {https://doi.org/10.3389/fevo.2021.698885},
+  pdf       = {https://www.frontiersin.org/articles/10.3389/fevo.2021.698885/pdf},
+  abbr      = {FEE},
+  selected  = {false}
+}
+```

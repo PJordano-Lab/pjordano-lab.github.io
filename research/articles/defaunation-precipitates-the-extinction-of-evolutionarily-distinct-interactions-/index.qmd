@@ -1,0 +1,66 @@
+---
+title: "Defaunation precipitates the extinction of evolutionarily distinct interactions in the Anthropocene"
+authors: "Carine Emer, Mauro Galetti, Marco Aurélio Pizo et al."
+date: '2019-06-01'
+pub-journal: "Science Advances"
+year: "2019"
+volume: "5"
+pages: "eaav6699"
+citation-detail: "2019, 5: eaav6699"
+volume-pages: "Vol. 5: eaav6699"
+authors-full: "Emer, C., Galetti, M., Pizo, M. A., Jordano, P. and Verdú, M."
+publisher: "American Association for the Advancement of Science"
+doi: 10.1126/sciadv.aav6699
+citation-url: https://doi.org/10.1126/sciadv.aav6699
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Emer, C., Galetti, M., Pizo, M. A., Jordano, P. and Verdú, M. 2019. Defaunation precipitates the extinction of evolutionarily distinct interactions in the Anthropocene. *Science Advances* 5: eaav6699. <https://doi.org/10.1126/sciadv.aav6699>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Science Advances&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1126/sciadv.aav6699" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1126/sciadv.aav6699" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1126/sciadv.aav6699){.paper-link-primary}
+[PDF](https://advances.sciencemag.org/content/advances/5/6/eaav6699.full.pdf)
+[OpenAlex](https://openalex.org/W2952917773)
+:::
+
+## BibTeX
+
+```bibtex
+@article{emer2019defaunation,
+  title     = {Defaunation precipitates the extinction of evolutionarily distinct interactions in the Anthropocene},
+  author    = {Emer, Carine and Galetti, Mauro and Pizo, Marco Aurélio and Jordano, Pedro and Verdú, Miguel},
+  journal   = {Science Advances},
+  year      = {2019},
+  volume    = {5},
+  number    = {6},
+  pages     = {eaav6699},
+  doi       = {10.1126/sciadv.aav6699},
+  url       = {https://doi.org/10.1126/sciadv.aav6699},
+  pdf       = {https://advances.sciencemag.org/content/advances/5/6/eaav6699.full.pdf},
+  abbr      = {SA},
+  selected  = {false}
+}
+```

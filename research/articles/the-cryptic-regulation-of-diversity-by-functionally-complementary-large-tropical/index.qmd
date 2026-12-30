@@ -1,0 +1,66 @@
+---
+title: "The cryptic regulation of diversity by functionally complementary large tropical forest herbivores"
+authors: "Nacho Villar, Tadeu Siqueira, Valesca Bononi Zipparro et al."
+date: '2019-08-14'
+pub-journal: "Journal of Ecology"
+year: "2019"
+volume: "108"
+pages: "279–290"
+citation-detail: "2019, 108: 279–290"
+volume-pages: "Vol. 108: 279–290"
+authors-full: "Villar, N., Siqueira, T., Zipparro, V. B., Farah, F. T., Schmaedecke, G., Hortenci, L., Brocardo, C. R., Jordano, P. and Galetti, M."
+publisher: "Wiley"
+doi: 10.1111/1365-2745.13257
+citation-url: https://doi.org/10.1111/1365-2745.13257
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Villar, N., Siqueira, T., Zipparro, V. B., Farah, F. T., Schmaedecke, G., Hortenci, L., Brocardo, C. R., Jordano, P. and Galetti, M. 2019. The cryptic regulation of diversity by functionally complementary large tropical forest herbivores. *Journal of Ecology* 108: 279–290. <https://doi.org/10.1111/1365-2745.13257>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Journal of Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/1365-2745.13257" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/1365-2745.13257" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/1365-2745.13257){.paper-link-primary}
+[PDF](https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.13257)
+[OpenAlex](https://openalex.org/W2967377455)
+:::
+
+## BibTeX
+
+```bibtex
+@article{villar2019cryptic,
+  title     = {The cryptic regulation of diversity by functionally complementary large tropical forest herbivores},
+  author    = {Villar, Nacho and Siqueira, Tadeu and Zipparro, Valesca Bononi and Farah, Fabiano Turini and Schmaedecke, Gabriela and Hortenci, Luana and Brocardo, Carlos Rodrigo and Jordano, Pedro and Galetti, Mauro},
+  journal   = {Journal of Ecology},
+  year      = {2019},
+  volume    = {108},
+  number    = {1},
+  pages     = {279--290},
+  doi       = {10.1111/1365-2745.13257},
+  url       = {https://doi.org/10.1111/1365-2745.13257},
+  pdf       = {https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.13257},
+  abbr      = {JE},
+  selected  = {false}
+}
+```

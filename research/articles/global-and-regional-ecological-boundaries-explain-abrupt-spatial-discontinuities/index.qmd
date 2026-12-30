@@ -1,6 +1,6 @@
 ---
 title: "Global and regional ecological boundaries explain abrupt spatial discontinuities in avian frugivory interactions"
-authors: "Lucas Pereira Martins, Daniel B. Stouffer, Pedro G. Blendinger et al."
+authors: "Lucas Pereira Martins, Daniel B. Stouffer, Pedro Gerardo Blendinger et al."
 date: '2022-11-14'
 pub-journal: "Nature Communications"
 year: "2022"
@@ -8,7 +8,7 @@ volume: "13"
 pages: "6943"
 citation-detail: "2022, 13: 6943"
 volume-pages: "Vol. 13: 6943"
-authors-full: "Martins, L. P., Stouffer, D. B., Blendinger, P. G., Böhning‐Gaese, K., Buitrón‐Jurado, G., Correia, M., Costa, J. M., Dehling, D. M., Donatti, C. I., Emer, C., Galetti, M., Heleno, R., Jordano, P., Menezes, Í., Morante‐Filho, J. C., Muñoz, M. C., Neuschulz, E. L., Pizo, M. A., Quitián, M., Ruggera, R. A., Saavedra, F., Santillán, V. E., Sanz, V., Schleuning, M., da Silva, L. P., da Silva, F. R., Timóteo, S., Traveset, A., Vollstädt, M. G. R. and Tylianakis, J. M."
+authors-full: "Martins, L. P., Stouffer, D. B., Blendinger, P. G., Böhning‐Gaese, K., Buitrón‐Jurado, G., Correia, M., Costa, J. M., Dehling, D. M., Donatti, C. I., Emer, C., Galetti, M., Heleno, R. H., Jordano, P., Menezes, Í., Morante‐Filho, J. C., Muñoz, M. C., Neuschulz, E. L., Pizo, M. A., Quitián, M., Ruggera, R. A., Saavedra, F., Santillán, V. E., Sanz, V., Schleuning, M., da Silva, L. P., da Silva, F. R., Timóteo, S., Traveset, A., Vollstädt, M. G. R. and Tylianakis, J. M."
 publisher: "Nature Portfolio"
 doi: 10.1038/s41467-022-34355-w
 citation-url: https://doi.org/10.1038/s41467-022-34355-w
@@ -19,7 +19,7 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Martins, L. P., Stouffer, D. B., Blendinger, P. G., Böhning‐Gaese, K., Buitrón‐Jurado, G., Correia, M., Costa, J. M., Dehling, D. M., Donatti, C. I., Emer, C., Galetti, M., Heleno, R., Jordano, P., Menezes, Í., Morante‐Filho, J. C., Muñoz, M. C., Neuschulz, E. L., Pizo, M. A., Quitián, M., Ruggera, R. A., Saavedra, F., Santillán, V. E., Sanz, V., Schleuning, M., da Silva, L. P., da Silva, F. R., Timóteo, S., Traveset, A., Vollstädt, M. G. R. and Tylianakis, J. M. 2022. Global and regional ecological boundaries explain abrupt spatial discontinuities in avian frugivory interactions. *Nature Communications* 13: 6943. <https://doi.org/10.1038/s41467-022-34355-w>
+Martins, L. P., Stouffer, D. B., Blendinger, P. G., Böhning‐Gaese, K., Buitrón‐Jurado, G., Correia, M., Costa, J. M., Dehling, D. M., Donatti, C. I., Emer, C., Galetti, M., Heleno, R. H., Jordano, P., Menezes, Í., Morante‐Filho, J. C., Muñoz, M. C., Neuschulz, E. L., Pizo, M. A., Quitián, M., Ruggera, R. A., Saavedra, F., Santillán, V. E., Sanz, V., Schleuning, M., da Silva, L. P., da Silva, F. R., Timóteo, S., Traveset, A., Vollstädt, M. G. R. and Tylianakis, J. M. 2022. Global and regional ecological boundaries explain abrupt spatial discontinuities in avian frugivory interactions. *Nature Communications* 13: 6943. <https://doi.org/10.1038/s41467-022-34355-w>
 :::
 <!-- full-reference:end -->
 
@@ -51,7 +51,7 @@ Martins, L. P., Stouffer, D. B., Blendinger, P. G., Böhning‐Gaese, K., Buitr�
 ```bibtex
 @article{martins2022global,
   title     = {Global and regional ecological boundaries explain abrupt spatial discontinuities in avian frugivory interactions},
-  author    = {Martins, Lucas Pereira and Stouffer, Daniel B. and Blendinger, Pedro G. and Böhning‐Gaese, Katrin and Buitrón‐Jurado, Galo and Correia, Marta and Costa, José Miguel and Dehling, D. Matthias and Donatti, Camila I. and Emer, Carine and Galetti, Mauro and Heleno, Rúben and Jordano, Pedro and Menezes, Ícaro and Morante‐Filho, José Carlos and Muñoz, Marcia Carolina and Neuschulz, Eike Lena and Pizo, Marco Aurélio and Quitián, Marta and Ruggera, Román A. and Saavedra, Francisco and Santillán, Vinicio E. and Sanz, Virginia and Schleuning, Matthias and Silva, Luís P. da and Silva, Fernanda Ribeiro da and Timóteo, Sérgio and Traveset, Anna and Vollstädt, Maximilian G. R. and Tylianakis, Jason M.},
+  author    = {Martins, Lucas Pereira and Stouffer, Daniel B. and Blendinger, Pedro Gerardo and Böhning‐Gaese, Katrin and Buitrón‐Jurado, Galo and Correia, Marta and Costa, José Miguel and Dehling, D. Matthias and Donatti, Camila I. and Emer, Carine and Galetti, Mauro and Heleno, Ruben Huttel and Jordano, Pedro and Menezes, Ícaro and Morante‐Filho, José Carlos and Muñoz, Marcia Carolina and Neuschulz, Eike Lena and Pizo, Marco Aurélio and Quitián, Marta and Ruggera, Román A. and Saavedra, Francisco and Santillán, Vinicio E. and Sanz, Virginia and Schleuning, Matthias and Silva, Luís P. da and Silva, Fernanda Ribeiro da and Timóteo, Sérgio and Traveset, Anna and Vollstädt, Maximilian G. R. and Tylianakis, Jason M.},
   journal   = {Nature Communications},
   year      = {2022},
   volume    = {13},

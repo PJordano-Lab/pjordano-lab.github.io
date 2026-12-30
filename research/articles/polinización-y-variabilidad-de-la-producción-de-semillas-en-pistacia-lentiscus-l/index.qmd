@@ -1,0 +1,52 @@
+---
+title: "Polinización y variabilidad de la producción de semillas en Pistacia lentiscus L. (Anacardiaceae)"
+authors: "Pedro Jordano"
+date: '1988-04-27'
+pub-journal: "Anales del Jardín Botánico de Madrid"
+year: "1988"
+volume: "45"
+pages: "213–231"
+citation-detail: "1988, 45: 213–231"
+volume-pages: "Vol. 45: 213–231"
+authors-full: "Jordano, P."
+publisher: "Spanish National Research Council"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 1988. Polinización y variabilidad de la producción de semillas en Pistacia lentiscus L. (Anacardiaceae). *Anales del Jardín Botánico de Madrid* 45: 213–231.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Anales del Jardín Botánico de Madrid&emsp;&emsp;**Open Access:** Yes
+
+**Citations:** 48
+
+## Links
+
+::: {.paper-links}
+[PDF](https://dialnet.unirioja.es/descarga/articulo/2958463.pdf)
+[OpenAlex](https://openalex.org/W2212179132)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano1988polinizacin,
+  title     = {Polinización y variabilidad de la producción de semillas en Pistacia lentiscus L. (Anacardiaceae)},
+  author    = {Jordano, Pedro},
+  journal   = {Anales del Jardín Botánico de Madrid},
+  year      = {1988},
+  volume    = {45},
+  number    = {1},
+  pages     = {213--231},
+  pdf       = {https://dialnet.unirioja.es/descarga/articulo/2958463.pdf},
+  abbr      = {ADJBDM},
+  selected  = {false}
+}
+```

@@ -1,0 +1,66 @@
+---
+title: "Persisting in defaunated landscapes: Reduced plant population connectivity after seed dispersal collapse"
+authors: "Néstor Pérez‐Méndez, Pedro Jordano, Alfredo Valido"
+date: '2017-09-12'
+pub-journal: "Journal of Ecology"
+year: "2017"
+volume: "106"
+pages: "936–947"
+citation-detail: "2017, 106: 936–947"
+volume-pages: "Vol. 106: 936–947"
+authors-full: "Pérez‐Méndez, N., Jordano, P. and Valido, A."
+publisher: "Wiley"
+doi: 10.1111/1365-2745.12848
+citation-url: https://doi.org/10.1111/1365-2745.12848
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Pérez‐Méndez, N., Jordano, P. and Valido, A. 2017. Persisting in defaunated landscapes: Reduced plant population connectivity after seed dispersal collapse. *Journal of Ecology* 106: 936–947. <https://doi.org/10.1111/1365-2745.12848>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Journal of Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/1365-2745.12848" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/1365-2745.12848" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/1365-2745.12848){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.12848)
+[OpenAlex](https://openalex.org/W2744231854)
+:::
+
+## BibTeX
+
+```bibtex
+@article{prezmndez2017persisting,
+  title     = {Persisting in defaunated landscapes: Reduced plant population connectivity after seed dispersal collapse},
+  author    = {Pérez‐Méndez, Néstor and Jordano, Pedro and Valido, Alfredo},
+  journal   = {Journal of Ecology},
+  year      = {2017},
+  volume    = {106},
+  number    = {3},
+  pages     = {936--947},
+  doi       = {10.1111/1365-2745.12848},
+  url       = {https://doi.org/10.1111/1365-2745.12848},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.12848},
+  abbr      = {JE},
+  selected  = {false}
+}
+```

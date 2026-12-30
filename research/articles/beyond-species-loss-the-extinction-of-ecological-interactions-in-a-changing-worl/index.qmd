@@ -1,0 +1,66 @@
+---
+title: "Beyond species loss: the extinction of ecological interactions in a changing world"
+authors: "Alfonso Valiente‐Banuet, Marcelo Adrián Aizen, Julio M. Alcántara et al."
+date: '2014-11-28'
+pub-journal: "Functional Ecology"
+year: "2014"
+volume: "29"
+pages: "299–307"
+citation-detail: "2014, 29: 299–307"
+volume-pages: "Vol. 29: 299–307"
+authors-full: "Valiente‐Banuet, A., Aizen, M. A., Alcántara, J. M., Arroyo, J., Cocucci, A. A., Galetti, M., Garcia, M. B., García, D., Gómez, J. M., Jordano, P., Medel, R. G., Navarro, L., Obeso, J. R., Oviedo, R., Ramírez, N., Rey, P. J., Traveset, A., Verdú, M. and Zamora, R."
+publisher: "Wiley"
+doi: 10.1111/1365-2435.12356
+citation-url: https://doi.org/10.1111/1365-2435.12356
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Valiente‐Banuet, A., Aizen, M. A., Alcántara, J. M., Arroyo, J., Cocucci, A. A., Galetti, M., Garcia, M. B., García, D., Gómez, J. M., Jordano, P., Medel, R. G., Navarro, L., Obeso, J. R., Oviedo, R., Ramírez, N., Rey, P. J., Traveset, A., Verdú, M. and Zamora, R. 2014. Beyond species loss: the extinction of ecological interactions in a changing world. *Functional Ecology* 29: 299–307. <https://doi.org/10.1111/1365-2435.12356>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Functional Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/1365-2435.12356" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/1365-2435.12356" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/1365-2435.12356){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2435.12356)
+[OpenAlex](https://openalex.org/W2155430569)
+:::
+
+## BibTeX
+
+```bibtex
+@article{valientebanuet2014beyond,
+  title     = {Beyond species loss: the extinction of ecological interactions in a changing world},
+  author    = {Valiente‐Banuet, Alfonso and Aizen, Marcelo Adrián and Alcántara, Julio M. and Arroyo, Juan and Cocucci, Andrea Aristides and Galetti, Mauro and Garcia, Maria Begoña and García, Daniel and Gómez, José María and Jordano, Pedro and Medel, Rodrigo G. and Navarro, Luis and Obeso, José Ramón and Oviedo, Ramona and Ramírez, Nelson and Rey, Pedro J. and Traveset, Anna and Verdú, Miguel and Zamora, Regino},
+  journal   = {Functional Ecology},
+  year      = {2014},
+  volume    = {29},
+  number    = {3},
+  pages     = {299--307},
+  doi       = {10.1111/1365-2435.12356},
+  url       = {https://doi.org/10.1111/1365-2435.12356},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2435.12356},
+  abbr      = {FE},
+  selected  = {false}
+}
+```

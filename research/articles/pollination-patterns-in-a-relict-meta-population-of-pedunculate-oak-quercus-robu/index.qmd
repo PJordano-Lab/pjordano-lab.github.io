@@ -1,0 +1,44 @@
+---
+title: "Pollination patterns in a relict meta-population of Pedunculate oak (Quercus robur) in Central Spain"
+authors: "Eva Moracho, Cristina Rigueiro, Angela Sanchez Miranda-Moreno et al."
+date: '2012-01-01'
+pub-journal: "HAL"
+year: "2012"
+citation-detail: "2012"
+authors-full: "Moracho, E., Rigueiro, C., Miranda-Moreno, A. S., Moreno, G., Jordano, P. and Hampe, A."
+publisher: "Centre pour la Communication Scientifique Directe"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Moracho, E., Rigueiro, C., Miranda-Moreno, A. S., Moreno, G., Jordano, P. and Hampe, A. 2012. Pollination patterns in a relict meta-population of Pedunculate oak (Quercus robur) in Central Spain. *HAL*.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** HAL&emsp;&emsp;**Open Access:** No
+
+**Citations:** 0
+
+## Links
+
+::: {.paper-links}
+[OpenAlex](https://openalex.org/W4206849126)
+:::
+
+## BibTeX
+
+```bibtex
+@article{moracho2012pollination,
+  title     = {Pollination patterns in a relict meta-population of Pedunculate oak (Quercus robur) in Central Spain},
+  author    = {Moracho, Eva and Rigueiro, Cristina and Miranda-Moreno, Angela Sanchez and Moreno, Gerardo and Jordano, Pedro and Hampe, Arndt},
+  journal   = {HAL},
+  year      = {2012},
+  abbr      = {H},
+  selected  = {false}
+}
+```

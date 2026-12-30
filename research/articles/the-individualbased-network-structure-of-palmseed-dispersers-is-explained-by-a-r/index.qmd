@@ -1,0 +1,64 @@
+---
+title: "The individual‐based network structure of palm‐seed dispersers is explained by a rainforest gradient"
+authors: "Pâmela Vanessa Friedemann Tavares, Marina Corrêa Côrtes, Everaldo Rodrigo de Castro et al."
+date: '2021-12-22'
+pub-journal: "Oikos"
+year: "2021"
+volume: "2022"
+citation-detail: "2021, 2022"
+volume-pages: "Vol. 2022"
+authors-full: "Tavares, P. V. F., Côrtes, M. C., de Castro, E. R., Galetti, M., Jordano, P. and Guimarães, P. R."
+publisher: "Wiley"
+doi: 10.1111/oik.08384
+citation-url: https://doi.org/10.1111/oik.08384
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Tavares, P. V. F., Côrtes, M. C., de Castro, E. R., Galetti, M., Jordano, P. and Guimarães, P. R. 2021. The individual‐based network structure of palm‐seed dispersers is explained by a rainforest gradient. *Oikos* 2022. <https://doi.org/10.1111/oik.08384>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Oikos&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/oik.08384" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/oik.08384" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/oik.08384){.paper-link-primary}
+[PDF](http://hdl.handle.net/11449/233921)
+[OpenAlex](https://openalex.org/W4200614509)
+:::
+
+## BibTeX
+
+```bibtex
+@article{tavares2021individualbased,
+  title     = {The individual‐based network structure of palm‐seed dispersers is explained by a rainforest gradient},
+  author    = {Tavares, Pâmela Vanessa Friedemann and Côrtes, Marina Corrêa and Castro, Everaldo Rodrigo de and Galetti, Mauro and Jordano, Pedro and Guimarães, Paulo R.},
+  journal   = {Oikos},
+  year      = {2021},
+  volume    = {2022},
+  number    = {2},
+  doi       = {10.1111/oik.08384},
+  url       = {https://doi.org/10.1111/oik.08384},
+  pdf       = {http://hdl.handle.net/11449/233921},
+  abbr      = {O},
+  selected  = {false}
+}
+```

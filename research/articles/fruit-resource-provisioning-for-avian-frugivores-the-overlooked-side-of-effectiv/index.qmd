@@ -1,0 +1,66 @@
+---
+title: "Fruit resource provisioning for avian frugivores: The overlooked side of effectiveness in seed dispersal mutualisms"
+authors: "Elena Quintero, Marco Aurélio Pizo, Pedro Jordano"
+date: '2020-03-06'
+pub-journal: "Journal of Ecology"
+year: "2020"
+volume: "108"
+pages: "1358–1372"
+citation-detail: "2020, 108: 1358–1372"
+volume-pages: "Vol. 108: 1358–1372"
+authors-full: "Quintero, E., Pizo, M. A. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/1365-2745.13352
+citation-url: https://doi.org/10.1111/1365-2745.13352
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Quintero, E., Pizo, M. A. and Jordano, P. 2020. Fruit resource provisioning for avian frugivores: The overlooked side of effectiveness in seed dispersal mutualisms. *Journal of Ecology* 108: 1358–1372. <https://doi.org/10.1111/1365-2745.13352>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Journal of Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/1365-2745.13352" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/1365-2745.13352" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/1365-2745.13352){.paper-link-primary}
+[PDF](http://hdl.handle.net/11449/196990)
+[OpenAlex](https://openalex.org/W2998892355)
+:::
+
+## BibTeX
+
+```bibtex
+@article{quintero2020fruit,
+  title     = {Fruit resource provisioning for avian frugivores: The overlooked side of effectiveness in seed dispersal mutualisms},
+  author    = {Quintero, Elena and Pizo, Marco Aurélio and Jordano, Pedro},
+  journal   = {Journal of Ecology},
+  year      = {2020},
+  volume    = {108},
+  number    = {4},
+  pages     = {1358--1372},
+  doi       = {10.1111/1365-2745.13352},
+  url       = {https://doi.org/10.1111/1365-2745.13352},
+  pdf       = {http://hdl.handle.net/11449/196990},
+  abbr      = {JE},
+  selected  = {false}
+}
+```

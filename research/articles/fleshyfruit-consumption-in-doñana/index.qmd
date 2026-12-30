@@ -5,8 +5,9 @@ date: '2024-11-25'
 pub-journal: "Bulletin of the Ecological Society of America"
 year: "2024"
 volume: "106"
-citation-detail: "2024, 106"
-volume-pages: "Vol. 106"
+pages: "e02197"
+citation-detail: "2024, 106: e02197"
+volume-pages: "Vol. 106: e02197"
 authors-full: "Villalva, P., Quintero, E., Isla, J. and Jordano, P."
 publisher: "Ecological Society of America"
 doi: 10.1002/bes2.2197
@@ -18,7 +19,7 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Villalva, P., Quintero, E., Isla, J. and Jordano, P. 2024. Fleshy‐Fruit Consumption in Doñana. *Bulletin of the Ecological Society of America* 106. <https://doi.org/10.1002/bes2.2197>
+Villalva, P., Quintero, E., Isla, J. and Jordano, P. 2024. Fleshy‐Fruit Consumption in Doñana. *Bulletin of the Ecological Society of America* 106: e02197. <https://doi.org/10.1002/bes2.2197>
 :::
 <!-- full-reference:end -->
 
@@ -55,6 +56,7 @@ Villalva, P., Quintero, E., Isla, J. and Jordano, P. 2024. Fleshy‐Fruit Consum
   year      = {2024},
   volume    = {106},
   number    = {1},
+  pages     = {e02197},
   doi       = {10.1002/bes2.2197},
   url       = {https://doi.org/10.1002/bes2.2197},
   pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/bes2.2197},

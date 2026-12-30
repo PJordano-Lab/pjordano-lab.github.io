@@ -1,0 +1,49 @@
+---
+title: "Sesión necrológica en honor del Ilmo. Sr. D. Diego Jordano Barea: Intervención de D. Pedro Jordano Barbudo"
+authors: "Pedro Jordano"
+date: '2002-01-01'
+pub-journal: "Boletín de la Real Academia de Córdoba de Ciencias, Bellas Letras y Nobles Artes"
+year: "2002"
+volume: "81"
+pages: "156–157"
+citation-detail: "2002, 81: 156–157"
+volume-pages: "Vol. 81: 156–157"
+authors-full: "Jordano, P."
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 2002. Sesión necrológica en honor del Ilmo. Sr. D. Diego Jordano Barea: Intervención de D. Pedro Jordano Barbudo. *Boletín de la Real Academia de Córdoba de Ciencias, Bellas Letras y Nobles Artes* 81: 156–157.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Boletín de la Real Academia de Córdoba de Ciencias, Bellas Letras y Nobles Artes&emsp;&emsp;**Open Access:** No
+
+**Citations:** 0
+
+## Links
+
+::: {.paper-links}
+[OpenAlex](https://openalex.org/W3165254375)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2002sesin,
+  title     = {Sesión necrológica en honor del Ilmo. Sr. D. Diego Jordano Barea: Intervención de D. Pedro Jordano Barbudo},
+  author    = {Jordano, Pedro},
+  journal   = {Boletín de la Real Academia de Córdoba de Ciencias, Bellas Letras y Nobles Artes},
+  year      = {2002},
+  volume    = {81},
+  number    = {143},
+  pages     = {156--157},
+  abbr      = {BDLRADCDBLYNA},
+  selected  = {false}
+}
+```

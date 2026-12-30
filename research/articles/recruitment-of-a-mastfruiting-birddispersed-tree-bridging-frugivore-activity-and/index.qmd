@@ -1,0 +1,64 @@
+---
+title: "Recruitment of a Mast‐Fruiting, Bird‐Dispersed Tree: Bridging Frugivore Activity and Seedling Establishment"
+authors: "Carlos M. Herrera, Pedro Jordano, Luis López‐Soria et al."
+date: '1994-08-01'
+pub-journal: "Ecological Monographs"
+year: "1994"
+volume: "64"
+pages: "315–344"
+citation-detail: "1994, 64: 315–344"
+volume-pages: "Vol. 64: 315–344"
+authors-full: "Herrera, C. M., Jordano, P., López‐Soria, L. and Amat, J. A."
+publisher: "Wiley"
+doi: 10.2307/2937165
+citation-url: https://doi.org/10.2307/2937165
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Herrera, C. M., Jordano, P., López‐Soria, L. and Amat, J. A. 1994. Recruitment of a Mast‐Fruiting, Bird‐Dispersed Tree: Bridging Frugivore Activity and Seedling Establishment. *Ecological Monographs* 64: 315–344. <https://doi.org/10.2307/2937165>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecological Monographs&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.2307/2937165" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.2307/2937165" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.2307/2937165){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2105480206)
+:::
+
+## BibTeX
+
+```bibtex
+@article{herrera1994recruitment,
+  title     = {Recruitment of a Mast‐Fruiting, Bird‐Dispersed Tree: Bridging Frugivore Activity and Seedling Establishment},
+  author    = {Herrera, Carlos M. and Jordano, Pedro and López‐Soria, Luis and Amat, Juan A.},
+  journal   = {Ecological Monographs},
+  year      = {1994},
+  volume    = {64},
+  number    = {3},
+  pages     = {315--344},
+  doi       = {10.2307/2937165},
+  url       = {https://doi.org/10.2307/2937165},
+  abbr      = {EM},
+  selected  = {false}
+}
+```

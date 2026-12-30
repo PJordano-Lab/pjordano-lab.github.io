@@ -5,8 +5,9 @@ date: '2026-07-31'
 pub-journal: "Journal of Applied Ecology"
 year: "2026"
 volume: "63"
-citation-detail: "2026, 63"
-volume-pages: "Vol. 63"
+pages: "e70519"
+citation-detail: "2026, 63: e70519"
+volume-pages: "Vol. 63: e70519"
 authors-full: "Ballarin, C. S., Quintero, E., Isla, J., Jordano, P. and Amorim, F. W."
 publisher: "Wiley"
 doi: 10.1111/1365-2664.70519
@@ -18,7 +19,7 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Ballarin, C. S., Quintero, E., Isla, J., Jordano, P. and Amorim, F. W. 2026. Reorganization without disruption: How fire‐driven spatiotemporal changes in floral resource landscapes influence plant–bee interaction networks. *Journal of Applied Ecology* 63. <https://doi.org/10.1111/1365-2664.70519>
+Ballarin, C. S., Quintero, E., Isla, J., Jordano, P. and Amorim, F. W. 2026. Reorganization without disruption: How fire‐driven spatiotemporal changes in floral resource landscapes influence plant–bee interaction networks. *Journal of Applied Ecology* 63: e70519. <https://doi.org/10.1111/1365-2664.70519>
 :::
 <!-- full-reference:end -->
 
@@ -55,6 +56,7 @@ Ballarin, C. S., Quintero, E., Isla, J., Jordano, P. and Amorim, F. W. 2026. Reo
   year      = {2026},
   volume    = {63},
   number    = {8},
+  pages     = {e70519},
   doi       = {10.1111/1365-2664.70519},
   url       = {https://doi.org/10.1111/1365-2664.70519},
   pdf       = {https://doi.org/10.1111/1365-2664.70519},

@@ -1,0 +1,47 @@
+---
+title: "Doñana. Acta vertebrata. vol 5 (1/2)"
+authors: "Alfredo Salvador, Luis Felipe López‐Jurado, Pedro Jordano et al."
+date: '1978-01-01'
+pub-journal: "DIGITAL.CSIC (Spanish National Research Council (CSIC))"
+year: "1978"
+volume: "5"
+citation-detail: "1978, 5"
+volume-pages: "Vol. 5"
+authors-full: "Salvador, A., López‐Jurado, L. F., Jordano, P., Ruiz, M. F., Delibes, M., Herrera, C. M., Cónsul, C., Álvarez, F., Luis, L., Castroviejo, J., Carbajo, F., de Lope, F., Pérez, J. L., Franco, A., Parreño, F. F., Cabot, J. T., Olea, S., Soriguer, R. C., Carballo, C., Gisbert, J. P. and Melendro, J."
+publisher: "Consejo Superior de Investigaciones Científicas"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Salvador, A., López‐Jurado, L. F., Jordano, P., Ruiz, M. F., Delibes, M., Herrera, C. M., Cónsul, C., Álvarez, F., Luis, L., Castroviejo, J., Carbajo, F., de Lope, F., Pérez, J. L., Franco, A., Parreño, F. F., Cabot, J. T., Olea, S., Soriguer, R. C., Carballo, C., Gisbert, J. P. and Melendro, J. 1978. Doñana. Acta vertebrata. vol 5 (1/2). *DIGITAL.CSIC (Spanish National Research Council (CSIC))* 5.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** DIGITAL.CSIC (Spanish National Research Council (CSIC))&emsp;&emsp;**Open Access:** No
+
+**Citations:** 0
+
+## Links
+
+::: {.paper-links}
+[OpenAlex](https://openalex.org/W2469545589)
+:::
+
+## BibTeX
+
+```bibtex
+@article{salvador1978doana,
+  title     = {Doñana. Acta vertebrata. vol 5 (1/2)},
+  author    = {Salvador, Alfredo and López‐Jurado, Luis Felipe and Jordano, Pedro and Ruiz, Miguel Fernández and Delibes, M. and Herrera, Carlos M. and Cónsul, Carmen and Álvarez, Fernando and Luis, León. and Castroviejo, Javier and Carbajo, F and Lope, Florentino de and Pérez, J.L. and Franco, Antonio and Parreño, Francisco F. and Cabot, José Tomás and Olea, Santiago and Soriguer, Ramón C. and Carballo, Celso and Gisbert, Javier P. and Melendro, J.},
+  journal   = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
+  year      = {1978},
+  volume    = {5},
+  abbr      = {NRC},
+  selected  = {false}
+}
+```

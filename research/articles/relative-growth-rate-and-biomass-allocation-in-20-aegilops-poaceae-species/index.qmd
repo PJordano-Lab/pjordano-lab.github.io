@@ -1,0 +1,66 @@
+---
+title: "Relative growth rate and biomass allocation in 20 Aegilops (Poaceae) species"
+authors: "Rafael Villar, Erik J. Veneklaas, Pedro Jordano et al."
+date: '1998-11-01'
+pub-journal: "New Phytologist"
+year: "1998"
+volume: "140"
+pages: "425–437"
+citation-detail: "1998, 140: 425–437"
+volume-pages: "Vol. 140: 425–437"
+authors-full: "Villar, R., Veneklaas, E. J., Jordano, P. and Lambers, H."
+publisher: "Wiley"
+doi: 10.1111/j.1469-8137.1998.00286.x
+citation-url: https://doi.org/10.1111/j.1469-8137.1998.00286.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Villar, R., Veneklaas, E. J., Jordano, P. and Lambers, H. 1998. Relative growth rate and biomass allocation in 20 Aegilops (Poaceae) species. *New Phytologist* 140: 425–437. <https://doi.org/10.1111/j.1469-8137.1998.00286.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** New Phytologist&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1469-8137.1998.00286.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1469-8137.1998.00286.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1469-8137.1998.00286.x){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1469-8137.1998.00286.x)
+[OpenAlex](https://openalex.org/W2081745218)
+:::
+
+## BibTeX
+
+```bibtex
+@article{villar1998relative,
+  title     = {Relative growth rate and biomass allocation in 20 Aegilops (Poaceae) species},
+  author    = {Villar, Rafael and Veneklaas, Erik J. and Jordano, Pedro and Lambers, Hans},
+  journal   = {New Phytologist},
+  year      = {1998},
+  volume    = {140},
+  number    = {3},
+  pages     = {425--437},
+  doi       = {10.1111/j.1469-8137.1998.00286.x},
+  url       = {https://doi.org/10.1111/j.1469-8137.1998.00286.x},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1469-8137.1998.00286.x},
+  abbr      = {NP},
+  selected  = {false}
+}
+```

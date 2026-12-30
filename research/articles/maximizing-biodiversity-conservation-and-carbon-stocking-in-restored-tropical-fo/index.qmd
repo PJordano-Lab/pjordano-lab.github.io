@@ -1,0 +1,66 @@
+---
+title: "Maximizing biodiversity conservation and carbon stocking in restored tropical forests"
+authors: "Pedro H. S. Brancalion, Carolina Bello, Robin L. Chazdon et al."
+date: '2018-04-16'
+pub-journal: "Conservation Letters"
+year: "2018"
+volume: "11"
+pages: "e12454"
+citation-detail: "2018, 11: e12454"
+volume-pages: "Vol. 11: e12454"
+authors-full: "Brancalion, P. H. S., Bello, C., Chazdon, R. L., Galetti, M., Jordano, P., de Lima, R. A. F., Medina, A., Pizo, M. A. and Reid, J. L."
+publisher: "Wiley"
+doi: 10.1111/conl.12454
+citation-url: https://doi.org/10.1111/conl.12454
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Brancalion, P. H. S., Bello, C., Chazdon, R. L., Galetti, M., Jordano, P., de Lima, R. A. F., Medina, A., Pizo, M. A. and Reid, J. L. 2018. Maximizing biodiversity conservation and carbon stocking in restored tropical forests. *Conservation Letters* 11: e12454. <https://doi.org/10.1111/conl.12454>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Conservation Letters&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/conl.12454" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/conl.12454" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/conl.12454){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/conl.12454)
+[OpenAlex](https://openalex.org/W2800445892)
+:::
+
+## BibTeX
+
+```bibtex
+@article{brancalion2018maximizing,
+  title     = {Maximizing biodiversity conservation and carbon stocking in restored tropical forests},
+  author    = {Brancalion, Pedro H. S. and Bello, Carolina and Chazdon, Robin L. and Galetti, Mauro and Jordano, Pedro and Lima, Renato A. Ferreira de and Medina, Aretha and Pizo, Marco Aurélio and Reid, John Leighton},
+  journal   = {Conservation Letters},
+  year      = {2018},
+  volume    = {11},
+  number    = {4},
+  pages     = {e12454},
+  doi       = {10.1111/conl.12454},
+  url       = {https://doi.org/10.1111/conl.12454},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/conl.12454},
+  abbr      = {CL},
+  selected  = {false}
+}
+```

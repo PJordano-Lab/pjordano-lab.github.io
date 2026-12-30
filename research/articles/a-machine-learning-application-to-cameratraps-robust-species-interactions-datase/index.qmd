@@ -1,7 +1,7 @@
 ---
 title: "A Machine Learning Application to Camera‐Traps: Robust Species Interactions Datasets for Analysis of Mutualistic Networks"
 authors: "Pablo Villalva, Pedro Jordano"
-date: '2026-01-01'
+date: '2026-01-21'
 pub-journal: "Ecology and Evolution"
 year: "2026"
 volume: "16"

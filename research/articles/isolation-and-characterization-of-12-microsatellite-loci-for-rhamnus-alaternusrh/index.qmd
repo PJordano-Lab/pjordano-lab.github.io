@@ -1,0 +1,66 @@
+---
+title: "Isolation and characterization of 12 microsatellite loci for Rhamnus alaternus(Rhamnaceae)"
+authors: "Juan Arroyo, R. RODRÍGUEZ, Cristina Rigueiro et al."
+date: '2009-06-22'
+pub-journal: "Molecular Ecology Resources"
+year: "2009"
+volume: "9"
+pages: "1216–1218"
+citation-detail: "2009, 9: 1216–1218"
+volume-pages: "Vol. 9: 1216–1218"
+authors-full: "Arroyo, J., RODRÍGUEZ, R., Rigueiro, C., Hampe, A. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/j.1755-0998.2009.02657.x
+citation-url: https://doi.org/10.1111/j.1755-0998.2009.02657.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Arroyo, J., RODRÍGUEZ, R., Rigueiro, C., Hampe, A. and Jordano, P. 2009. Isolation and characterization of 12 microsatellite loci for Rhamnus alaternus(Rhamnaceae). *Molecular Ecology Resources* 9: 1216–1218. <https://doi.org/10.1111/j.1755-0998.2009.02657.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Molecular Ecology Resources&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1755-0998.2009.02657.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1755-0998.2009.02657.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1755-0998.2009.02657.x){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/38386)
+[OpenAlex](https://openalex.org/W2018815662)
+:::
+
+## BibTeX
+
+```bibtex
+@article{arroyo2009isolation,
+  title     = {Isolation and characterization of 12 microsatellite loci for Rhamnus alaternus(Rhamnaceae)},
+  author    = {Arroyo, Juan and RODRÍGUEZ, R. and Rigueiro, Cristina and Hampe, Arndt and Jordano, Pedro},
+  journal   = {Molecular Ecology Resources},
+  year      = {2009},
+  volume    = {9},
+  number    = {4},
+  pages     = {1216--1218},
+  doi       = {10.1111/j.1755-0998.2009.02657.x},
+  url       = {https://doi.org/10.1111/j.1755-0998.2009.02657.x},
+  pdf       = {http://hdl.handle.net/10261/38386},
+  abbr      = {MER},
+  selected  = {false}
+}
+```

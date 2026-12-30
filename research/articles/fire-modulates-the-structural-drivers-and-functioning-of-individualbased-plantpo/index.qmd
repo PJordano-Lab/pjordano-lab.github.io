@@ -1,12 +1,13 @@
 ---
 title: "Fire modulates the structural drivers and functioning of individual‐based plant‐pollinator networks"
 authors: "Larissa Alves-de-Lima, Diego Vinicius Anjos, Blanca Arroyo‐Correa et al."
-date: '2026-05-01'
+date: '2026-05-15'
 pub-journal: "Journal of Ecology"
 year: "2026"
 volume: "114"
-citation-detail: "2026, 114"
-volume-pages: "Vol. 114"
+pages: "e70348"
+citation-detail: "2026, 114: e70348"
+volume-pages: "Vol. 114: e70348"
 authors-full: "Alves-de-Lima, L., Anjos, D. V., Arroyo‐Correa, B., Novaes, L. R., Jordano, P. and Torezan‐Silingardi, H. M."
 publisher: "Wiley"
 doi: 10.1111/1365-2745.70348
@@ -18,7 +19,7 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Alves-de-Lima, L., Anjos, D. V., Arroyo‐Correa, B., Novaes, L. R., Jordano, P. and Torezan‐Silingardi, H. M. 2026. Fire modulates the structural drivers and functioning of individual‐based plant‐pollinator networks. *Journal of Ecology* 114. <https://doi.org/10.1111/1365-2745.70348>
+Alves-de-Lima, L., Anjos, D. V., Arroyo‐Correa, B., Novaes, L. R., Jordano, P. and Torezan‐Silingardi, H. M. 2026. Fire modulates the structural drivers and functioning of individual‐based plant‐pollinator networks. *Journal of Ecology* 114: e70348. <https://doi.org/10.1111/1365-2745.70348>
 :::
 <!-- full-reference:end -->
 
@@ -55,6 +56,7 @@ Alves-de-Lima, L., Anjos, D. V., Arroyo‐Correa, B., Novaes, L. R., Jordano, P.
   year      = {2026},
   volume    = {114},
   number    = {5},
+  pages     = {e70348},
   doi       = {10.1111/1365-2745.70348},
   url       = {https://doi.org/10.1111/1365-2745.70348},
   pdf       = {https://doi.org/10.1111/1365-2745.70348},

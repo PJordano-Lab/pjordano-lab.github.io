@@ -1,0 +1,66 @@
+---
+title: "Mating patterns, pollen dispersal, and the ecological maternal neighbourhood in a Prunus mahaleb L. population"
+authors: "Cristina García, J. M. ARROY, José Antonio Godoy et al."
+date: '2005-04-12'
+pub-journal: "Molecular Ecology"
+year: "2005"
+volume: "14"
+pages: "1821–1830"
+citation-detail: "2005, 14: 1821–1830"
+volume-pages: "Vol. 14: 1821–1830"
+authors-full: "García, C., ARROY, J. M., Godoy, J. A. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/j.1365-294x.2005.02542.x
+citation-url: https://doi.org/10.1111/j.1365-294x.2005.02542.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+García, C., ARROY, J. M., Godoy, J. A. and Jordano, P. 2005. Mating patterns, pollen dispersal, and the ecological maternal neighbourhood in a Prunus mahaleb L. population. *Molecular Ecology* 14: 1821–1830. <https://doi.org/10.1111/j.1365-294x.2005.02542.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Molecular Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1365-294x.2005.02542.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1365-294x.2005.02542.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1365-294x.2005.02542.x){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/40569)
+[OpenAlex](https://openalex.org/W2161215580)
+:::
+
+## BibTeX
+
+```bibtex
+@article{garca2005mating,
+  title     = {Mating patterns, pollen dispersal, and the ecological maternal neighbourhood in a Prunus mahaleb L. population},
+  author    = {García, Cristina and ARROY, J. M. and Godoy, José Antonio and Jordano, Pedro},
+  journal   = {Molecular Ecology},
+  year      = {2005},
+  volume    = {14},
+  number    = {6},
+  pages     = {1821--1830},
+  doi       = {10.1111/j.1365-294x.2005.02542.x},
+  url       = {https://doi.org/10.1111/j.1365-294x.2005.02542.x},
+  pdf       = {http://hdl.handle.net/10261/40569},
+  abbr      = {ME},
+  selected  = {false}
+}
+```

@@ -1,0 +1,49 @@
+---
+title: "Variación de la dieta frugívora otoño-invernal del Petirrojo (Erithacus rubecula): efectos sobre la condición corporal"
+authors: "Pedro Jordano"
+date: '1989-12-01'
+pub-journal: "DIGITAL.CSIC (Spanish National Research Council (CSIC))"
+year: "1989"
+volume: "36"
+citation-detail: "1989, 36"
+volume-pages: "Vol. 36"
+authors-full: "Jordano, P."
+publisher: "Consejo Superior de Investigaciones Científicas"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 1989. Variación de la dieta frugívora otoño-invernal del Petirrojo (Erithacus rubecula): efectos sobre la condición corporal. *DIGITAL.CSIC (Spanish National Research Council (CSIC))* 36.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** DIGITAL.CSIC (Spanish National Research Council (CSIC))&emsp;&emsp;**Open Access:** Yes
+
+**Citations:** 15
+
+## Links
+
+::: {.paper-links}
+[PDF](https://digital.csic.es/bitstream/10261/42689/1/157.pdf)
+[OpenAlex](https://openalex.org/W969903211)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano1989variacin,
+  title     = {Variación de la dieta frugívora otoño-invernal del Petirrojo (Erithacus rubecula): efectos sobre la condición corporal},
+  author    = {Jordano, Pedro},
+  journal   = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
+  year      = {1989},
+  volume    = {36},
+  pdf       = {https://digital.csic.es/bitstream/10261/42689/1/157.pdf},
+  abbr      = {NRC},
+  selected  = {false}
+}
+```

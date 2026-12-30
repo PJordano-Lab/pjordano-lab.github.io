@@ -1,0 +1,64 @@
+---
+title: "Unusually limited pollen dispersal and connectivity of Pedunculate oak (Quercus robur) refugial populations at the species' southern range margin"
+authors: "Eva Moracho, Gerardo Moreno, Pedro Jordano et al."
+date: '2016-07-14'
+pub-journal: "Molecular Ecology"
+year: "2016"
+volume: "25"
+pages: "3319–3331"
+citation-detail: "2016, 25: 3319–3331"
+volume-pages: "Vol. 25: 3319–3331"
+authors-full: "Moracho, E., Moreno, G., Jordano, P. and Hampe, A."
+publisher: "Wiley"
+doi: 10.1111/mec.13692
+citation-url: https://doi.org/10.1111/mec.13692
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Moracho, E., Moreno, G., Jordano, P. and Hampe, A. 2016. Unusually limited pollen dispersal and connectivity of Pedunculate oak (Quercus robur) refugial populations at the species' southern range margin. *Molecular Ecology* 25: 3319–3331. <https://doi.org/10.1111/mec.13692>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Molecular Ecology&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/mec.13692" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/mec.13692" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/mec.13692){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2396469239)
+:::
+
+## BibTeX
+
+```bibtex
+@article{moracho2016unusually,
+  title     = {Unusually limited pollen dispersal and connectivity of Pedunculate oak (Quercus robur) refugial populations at the species' southern range margin},
+  author    = {Moracho, Eva and Moreno, Gerardo and Jordano, Pedro and Hampe, Arndt},
+  journal   = {Molecular Ecology},
+  year      = {2016},
+  volume    = {25},
+  number    = {14},
+  pages     = {3319--3331},
+  doi       = {10.1111/mec.13692},
+  url       = {https://doi.org/10.1111/mec.13692},
+  abbr      = {ME},
+  selected  = {false}
+}
+```

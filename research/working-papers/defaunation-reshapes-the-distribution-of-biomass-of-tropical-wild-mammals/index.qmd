@@ -7,7 +7,6 @@ year: "2026"
 citation-detail: "2026"
 pub-type: "misc"
 authors-full: "Ferreiro‐Arias, I., Philippe‐Lesaffre, M., Santini, L., Peres, C. A., Haugaasen, T., Jordano, P., Revilla, E. and Benítez‐López, A."
-publisher: "Springer Science and Business Media LLC"
 doi: 10.21203/rs.3.rs-9644263/v1
 citation-url: https://doi.org/10.21203/rs.3.rs-9644263/v1
 format:
@@ -45,7 +44,7 @@ This is a preprint and has not undergone peer review. Interpret findings with ca
 
 ::: {.paper-links}
 [DOI Link](https://doi.org/10.21203/rs.3.rs-9644263/v1){.paper-link-primary}
-[PDF](https://doi.org/10.21203/rs.3.rs-9644263/v1)
+[PDF](https://www.researchsquare.com/article/rs-9644263/latest.pdf)
 [OpenAlex](https://openalex.org/W7164051013)
 :::
 
@@ -59,7 +58,7 @@ This is a preprint and has not undergone peer review. Interpret findings with ca
   year      = {2026},
   doi       = {10.21203/rs.3.rs-9644263/v1},
   url       = {https://doi.org/10.21203/rs.3.rs-9644263/v1},
-  pdf       = {https://doi.org/10.21203/rs.3.rs-9644263/v1},
+  pdf       = {https://www.researchsquare.com/article/rs-9644263/latest.pdf},
   abbr      = {RS},
   selected  = {false}
 }

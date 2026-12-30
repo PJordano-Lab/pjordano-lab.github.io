@@ -1,0 +1,66 @@
+---
+title: "Seeing the forest for the trees: Putting multilayer networks to work for community ecology"
+authors: "Matthew C. Hutchinson, Bernat Bramon Mora, Shai Pilosof et al."
+date: '2018-11-26'
+pub-journal: "Functional Ecology"
+year: "2018"
+volume: "33"
+pages: "206–217"
+citation-detail: "2018, 33: 206–217"
+volume-pages: "Vol. 33: 206–217"
+authors-full: "Hutchinson, M. C., Mora, B. B., Pilosof, S., Barner, A. K., Kéfi, S., Thébault, É., Jordano, P. and Stouffer, D. B."
+publisher: "Wiley"
+doi: 10.1111/1365-2435.13237
+citation-url: https://doi.org/10.1111/1365-2435.13237
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Hutchinson, M. C., Mora, B. B., Pilosof, S., Barner, A. K., Kéfi, S., Thébault, É., Jordano, P. and Stouffer, D. B. 2018. Seeing the forest for the trees: Putting multilayer networks to work for community ecology. *Functional Ecology* 33: 206–217. <https://doi.org/10.1111/1365-2435.13237>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Functional Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/1365-2435.13237" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/1365-2435.13237" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/1365-2435.13237){.paper-link-primary}
+[PDF](https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2435.13237)
+[OpenAlex](https://openalex.org/W2900374344)
+:::
+
+## BibTeX
+
+```bibtex
+@article{hutchinson2018seeing,
+  title     = {Seeing the forest for the trees: Putting multilayer networks to work for community ecology},
+  author    = {Hutchinson, Matthew C. and Mora, Bernat Bramon and Pilosof, Shai and Barner, Allison K. and Kéfi, Sonia and Thébault, Élisa and Jordano, Pedro and Stouffer, Daniel B.},
+  journal   = {Functional Ecology},
+  year      = {2018},
+  volume    = {33},
+  number    = {2},
+  pages     = {206--217},
+  doi       = {10.1111/1365-2435.13237},
+  url       = {https://doi.org/10.1111/1365-2435.13237},
+  pdf       = {https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2435.13237},
+  abbr      = {FE},
+  selected  = {false}
+}
+```

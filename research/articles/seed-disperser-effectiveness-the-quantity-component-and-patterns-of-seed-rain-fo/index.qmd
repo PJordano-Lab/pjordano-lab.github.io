@@ -1,0 +1,66 @@
+---
+title: "SEED DISPERSER EFFECTIVENESS: THE QUANTITY COMPONENT AND PATTERNS OF SEED RAIN FOR PRUNUS MAHALEB"
+authors: "Pedro Jordano, Eugene W. Schupp"
+date: '2000-11-01'
+pub-journal: "Ecological Monographs"
+year: "2000"
+volume: "70"
+pages: "591–615"
+citation-detail: "2000, 70: 591–615"
+volume-pages: "Vol. 70: 591–615"
+authors-full: "Jordano, P. and Schupp, E. W."
+publisher: "Wiley"
+doi: 10.1890/0012-9615(2000)070[0591:sdetqc]2.0.co;2
+citation-url: https://doi.org/10.1890/0012-9615(2000)070[0591:sdetqc]2.0.co;2
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. and Schupp, E. W. 2000. SEED DISPERSER EFFECTIVENESS: THE QUANTITY COMPONENT AND PATTERNS OF SEED RAIN FOR PRUNUS MAHALEB. *Ecological Monographs* 70: 591–615. <https://doi.org/10.1890/0012-9615(2000)070[0591:sdetqc]2.0.co;2>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecological Monographs&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1890/0012-9615(2000)070[0591:sdetqc]2.0.co;2" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1890/0012-9615(2000)070[0591:sdetqc]2.0.co;2" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1890/0012-9615(2000)070[0591:sdetqc]2.0.co;2){.paper-link-primary}
+[PDF](https://digital.csic.es/bitstream/10261/42613/1/JordSchu_2000EcolMonogr.pdf)
+[OpenAlex](https://openalex.org/W1987187051)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2000seed,
+  title     = {SEED DISPERSER EFFECTIVENESS: THE QUANTITY COMPONENT AND PATTERNS OF SEED RAIN FOR PRUNUS MAHALEB},
+  author    = {Jordano, Pedro and Schupp, Eugene W.},
+  journal   = {Ecological Monographs},
+  year      = {2000},
+  volume    = {70},
+  number    = {4},
+  pages     = {591--615},
+  doi       = {10.1890/0012-9615(2000)070[0591:sdetqc]2.0.co;2},
+  url       = {https://doi.org/10.1890/0012-9615(2000)070[0591:sdetqc]2.0.co;2},
+  pdf       = {https://digital.csic.es/bitstream/10261/42613/1/JordSchu_2000EcolMonogr.pdf},
+  abbr      = {EM},
+  selected  = {false}
+}
+```

@@ -1,0 +1,64 @@
+---
+title: "Functional relationships beyond species richness patterns: trait matching in plant–bird mutualisms across scales"
+authors: "D. Matthias Dehling, Till Töpfer, H. Martin Schaefer et al."
+date: '2014-05-26'
+pub-journal: "Global Ecology and Biogeography"
+year: "2014"
+volume: "23"
+pages: "1085–1093"
+citation-detail: "2014, 23: 1085–1093"
+volume-pages: "Vol. 23: 1085–1093"
+authors-full: "Dehling, D. M., Töpfer, T., Schaefer, H. M., Jordano, P., Böhning‐Gaese, K. and Schleuning, M."
+publisher: "Wiley"
+doi: 10.1111/geb.12193
+citation-url: https://doi.org/10.1111/geb.12193
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Dehling, D. M., Töpfer, T., Schaefer, H. M., Jordano, P., Böhning‐Gaese, K. and Schleuning, M. 2014. Functional relationships beyond species richness patterns: trait matching in plant–bird mutualisms across scales. *Global Ecology and Biogeography* 23: 1085–1093. <https://doi.org/10.1111/geb.12193>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Global Ecology and Biogeography&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/geb.12193" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/geb.12193" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/geb.12193){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2106277789)
+:::
+
+## BibTeX
+
+```bibtex
+@article{dehling2014functional,
+  title     = {Functional relationships beyond species richness patterns: trait matching in plant–bird mutualisms across scales},
+  author    = {Dehling, D. Matthias and Töpfer, Till and Schaefer, H. Martin and Jordano, Pedro and Böhning‐Gaese, Katrin and Schleuning, Matthias},
+  journal   = {Global Ecology and Biogeography},
+  year      = {2014},
+  volume    = {23},
+  number    = {10},
+  pages     = {1085--1093},
+  doi       = {10.1111/geb.12193},
+  url       = {https://doi.org/10.1111/geb.12193},
+  abbr      = {GEB},
+  selected  = {false}
+}
+```

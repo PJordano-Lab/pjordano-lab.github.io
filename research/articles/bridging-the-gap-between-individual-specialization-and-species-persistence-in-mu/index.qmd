@@ -5,8 +5,9 @@ date: '2025-08-01'
 pub-journal: "Ecological Monographs"
 year: "2025"
 volume: "95"
-citation-detail: "2025, 95"
-volume-pages: "Vol. 95"
+pages: "e70031"
+citation-detail: "2025, 95: e70031"
+volume-pages: "Vol. 95: e70031"
 authors-full: "Arroyo‐Correa, B., Bartomeus, Í., Jordano, P., Cagua, E. F. and Stouffer, D. B."
 publisher: "Wiley"
 doi: 10.1002/ecm.70031
@@ -18,7 +19,7 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Arroyo‐Correa, B., Bartomeus, Í., Jordano, P., Cagua, E. F. and Stouffer, D. B. 2025. Bridging the gap between individual specialization and species persistence in mutualistic communities. *Ecological Monographs* 95. <https://doi.org/10.1002/ecm.70031>
+Arroyo‐Correa, B., Bartomeus, Í., Jordano, P., Cagua, E. F. and Stouffer, D. B. 2025. Bridging the gap between individual specialization and species persistence in mutualistic communities. *Ecological Monographs* 95: e70031. <https://doi.org/10.1002/ecm.70031>
 :::
 <!-- full-reference:end -->
 
@@ -50,11 +51,12 @@ Arroyo‐Correa, B., Bartomeus, Í., Jordano, P., Cagua, E. F. and Stouffer, D. 
 ```bibtex
 @article{arroyocorrea2025bridging,
   title     = {Bridging the gap between individual specialization and species persistence in mutualistic communities},
-  author    = {Arroyo‐Correa, Blanca and Bartomeus, Ígnasi and Jordano, Pedro and Cagua, E. Fernando and Stouffer, Daniel B.},
+  author    = {Arroyo‐Correa, Blanca and Bartomeus, Ígnasi and Jordano, Pedro and Cagua, Edgar Fernando and Stouffer, Daniel B.},
   journal   = {Ecological Monographs},
   year      = {2025},
   volume    = {95},
   number    = {3},
+  pages     = {e70031},
   doi       = {10.1002/ecm.70031},
   url       = {https://doi.org/10.1002/ecm.70031},
   pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ecm.70031},

@@ -1,0 +1,66 @@
+---
+title: "TEMPORAL DYNAMICS IN A POLLINATION NETWORK"
+authors: "Jens Mogens Olesen, Jordi Bascompte, Heidi Elberling et al."
+date: '2008-05-30'
+pub-journal: "Ecology"
+year: "2008"
+volume: "89"
+pages: "1573–1582"
+citation-detail: "2008, 89: 1573–1582"
+volume-pages: "Vol. 89: 1573–1582"
+authors-full: "Olesen, J. M., Bascompte, J., Elberling, H. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1890/07-0451.1
+citation-url: https://doi.org/10.1890/07-0451.1
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Olesen, J. M., Bascompte, J., Elberling, H. and Jordano, P. 2008. TEMPORAL DYNAMICS IN A POLLINATION NETWORK. *Ecology* 89: 1573–1582. <https://doi.org/10.1890/07-0451.1>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1890/07-0451.1" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1890/07-0451.1" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1890/07-0451.1){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/38399)
+[OpenAlex](https://openalex.org/W2102196187)
+:::
+
+## BibTeX
+
+```bibtex
+@article{olesen2008temporal,
+  title     = {TEMPORAL DYNAMICS IN A POLLINATION NETWORK},
+  author    = {Olesen, Jens Mogens and Bascompte, Jordi and Elberling, Heidi and Jordano, Pedro},
+  journal   = {Ecology},
+  year      = {2008},
+  volume    = {89},
+  number    = {6},
+  pages     = {1573--1582},
+  doi       = {10.1890/07-0451.1},
+  url       = {https://doi.org/10.1890/07-0451.1},
+  pdf       = {http://hdl.handle.net/10261/38399},
+  abbr      = {E},
+  selected  = {false}
+}
+```

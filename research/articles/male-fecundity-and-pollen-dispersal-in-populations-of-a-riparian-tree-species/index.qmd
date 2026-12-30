@@ -1,0 +1,47 @@
+---
+title: "Male fecundity and pollen dispersal in populations of a riparian tree species"
+authors: "Sylvie Oddou‐Muratorio, Etienne K. Klein, Arndt Hampe et al."
+date: '2011-01-01'
+pub-journal: "HAL"
+year: "2011"
+pages: "np"
+citation-detail: "2011, np"
+volume-pages: "pp. np"
+authors-full: "Oddou‐Muratorio, S., Klein, E. K., Hampe, A., Jordano, P. and Rodríguez, Rocio"
+publisher: "Centre pour la Communication Scientifique Directe"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Oddou‐Muratorio, S., Klein, E. K., Hampe, A., Jordano, P. and Rodríguez, Rocio 2011. Male fecundity and pollen dispersal in populations of a riparian tree species. *HAL* np.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** HAL&emsp;&emsp;**Open Access:** No
+
+**Citations:** 1
+
+## Links
+
+::: {.paper-links}
+[OpenAlex](https://openalex.org/W3119055963)
+:::
+
+## BibTeX
+
+```bibtex
+@article{oddoumuratorio2011male,
+  title     = {Male fecundity and pollen dispersal in populations of a riparian tree species},
+  author    = {Oddou‐Muratorio, Sylvie and Klein, Etienne K. and Hampe, Arndt and Jordano, Pedro and Rocio, Rodríguez,},
+  journal   = {HAL},
+  year      = {2011},
+  pages     = {np},
+  abbr      = {H},
+  selected  = {false}
+}
+```

@@ -5,8 +5,9 @@ date: '2026-01-27'
 pub-journal: "Oikos"
 year: "2026"
 volume: "2026"
-citation-detail: "2026, 2026"
-volume-pages: "Vol. 2026"
+pages: "e11730"
+citation-detail: "2026, 2026: e11730"
+volume-pages: "Vol. 2026: e11730"
 authors-full: "Ballarin, C. S., Amorim, F. W., Arroyo‐Correa, B. and Jordano, P."
 publisher: "Wiley"
 doi: 10.1002/oik.11730
@@ -18,7 +19,7 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Ballarin, C. S., Amorim, F. W., Arroyo‐Correa, B. and Jordano, P. 2026. Floral resource diversity drives spatiotemporal variation in plant–pollinator network structure. *Oikos* 2026. <https://doi.org/10.1002/oik.11730>
+Ballarin, C. S., Amorim, F. W., Arroyo‐Correa, B. and Jordano, P. 2026. Floral resource diversity drives spatiotemporal variation in plant–pollinator network structure. *Oikos* 2026: e11730. <https://doi.org/10.1002/oik.11730>
 :::
 <!-- full-reference:end -->
 
@@ -55,6 +56,7 @@ Ballarin, C. S., Amorim, F. W., Arroyo‐Correa, B. and Jordano, P. 2026. Floral
   year      = {2026},
   volume    = {2026},
   number    = {6},
+  pages     = {e11730},
   doi       = {10.1002/oik.11730},
   url       = {https://doi.org/10.1002/oik.11730},
   pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/oik.11730},

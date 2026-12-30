@@ -1,0 +1,66 @@
+---
+title: "Geographical variation in mutualistic networks: similarity, turnover and partner fidelity"
+authors: "Kristian Trøjelsgaard, Pedro Jordano, Daniel Wisbech Carstensen et al."
+date: '2015-03-07'
+pub-journal: "Proceedings of the Royal Society B: Biological Sciences"
+year: "2015"
+volume: "282"
+pages: "20142925"
+citation-detail: "2015, 282: 20142925"
+volume-pages: "Vol. 282: 20142925"
+authors-full: "Trøjelsgaard, K., Jordano, P., Carstensen, D. W. and Olesen, J. M."
+publisher: "Royal Society"
+doi: 10.1098/rspb.2014.2925
+citation-url: https://doi.org/10.1098/rspb.2014.2925
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Trøjelsgaard, K., Jordano, P., Carstensen, D. W. and Olesen, J. M. 2015. Geographical variation in mutualistic networks: similarity, turnover and partner fidelity. *Proceedings of the Royal Society B: Biological Sciences* 282: 20142925. <https://doi.org/10.1098/rspb.2014.2925>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Proceedings of the Royal Society B: Biological Sciences&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1098/rspb.2014.2925" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1098/rspb.2014.2925" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1098/rspb.2014.2925){.paper-link-primary}
+[PDF](https://royalsocietypublishing.org/doi/pdf/10.1098/rspb.2014.2925)
+[OpenAlex](https://openalex.org/W2146446325)
+:::
+
+## BibTeX
+
+```bibtex
+@article{trjelsgaard2015geographical,
+  title     = {Geographical variation in mutualistic networks: similarity, turnover and partner fidelity},
+  author    = {Trøjelsgaard, Kristian and Jordano, Pedro and Carstensen, Daniel Wisbech and Olesen, Jens Mogens},
+  journal   = {Proceedings of the Royal Society B: Biological Sciences},
+  year      = {2015},
+  volume    = {282},
+  number    = {1802},
+  pages     = {20142925},
+  doi       = {10.1098/rspb.2014.2925},
+  url       = {https://doi.org/10.1098/rspb.2014.2925},
+  pdf       = {https://royalsocietypublishing.org/doi/pdf/10.1098/rspb.2014.2925},
+  abbr      = {PRSBBS},
+  selected  = {false}
+}
+```

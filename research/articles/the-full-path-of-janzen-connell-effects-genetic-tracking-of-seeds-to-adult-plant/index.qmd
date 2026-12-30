@@ -1,0 +1,66 @@
+---
+title: "The full path of Janzen-Connell effects: genetic tracking of seeds to adult plant recruitment"
+authors: "Eugene W. Schupp, Pedro Jordano"
+date: '2011-09-26'
+pub-journal: "Molecular Ecology"
+year: "2011"
+volume: "20"
+pages: "3953–3955"
+citation-detail: "2011, 20: 3953–3955"
+volume-pages: "Vol. 20: 3953–3955"
+authors-full: "Schupp, E. W. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/j.1365-294x.2011.05202.x
+citation-url: https://doi.org/10.1111/j.1365-294x.2011.05202.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Schupp, E. W. and Jordano, P. 2011. The full path of Janzen-Connell effects: genetic tracking of seeds to adult plant recruitment. *Molecular Ecology* 20: 3953–3955. <https://doi.org/10.1111/j.1365-294x.2011.05202.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Molecular Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1365-294x.2011.05202.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1365-294x.2011.05202.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1365-294x.2011.05202.x){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/42693)
+[OpenAlex](https://openalex.org/W2157438799)
+:::
+
+## BibTeX
+
+```bibtex
+@article{schupp2011full,
+  title     = {The full path of Janzen-Connell effects: genetic tracking of seeds to adult plant recruitment},
+  author    = {Schupp, Eugene W. and Jordano, Pedro},
+  journal   = {Molecular Ecology},
+  year      = {2011},
+  volume    = {20},
+  number    = {19},
+  pages     = {3953--3955},
+  doi       = {10.1111/j.1365-294x.2011.05202.x},
+  url       = {https://doi.org/10.1111/j.1365-294x.2011.05202.x},
+  pdf       = {http://hdl.handle.net/10261/42693},
+  abbr      = {ME},
+  selected  = {false}
+}
+```

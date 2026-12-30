@@ -1,0 +1,66 @@
+---
+title: "Biogeographic constraints structure ecological interaction outcomes across island ecosystems"
+authors: "Mauro Galetti, Andrés Felipe Ramírez-Mejía, Daiane Cristina Carreira et al."
+date: '2026-12-16'
+pub-journal: "Science Advances"
+year: "2026"
+volume: "12"
+pages: "eaej1957"
+citation-detail: "2026, 12: eaej1957"
+volume-pages: "Vol. 12: eaej1957"
+authors-full: "Galetti, M., Ramírez-Mejía, A. F., Carreira, D. C., Gonçalves, F., Beltrão, M. G., Vizentin‐Bugoni, J., Ando, H., Andriantsaralaza, S., Baider, C., Ball, J., Brodie, J. F., Bueno, R. D. S., Guerrero‐Campos, M., Cordeiro, J., Dalsgaard, B., Saging, S., Donoso, I., Drake, D. R., Fadzly, N., Ferreira, P. D. S., Matías‐Ferrer, N., Florens, F. B. V., Fontúrbel, F. E., Gabrielson, S. M. E., Martínez‐Gómez, J. E., da Silva, L. G., Guedes, P., Kaiser‐Bunbury, C. N., Kim, S., Lautenschlager, L., Leroux, S., Costa, A., Madden, H., Martins, L. P., McConkey, K. R., Medina, F. M., Mohd‐Azlan, J., Muñoz‐Gallego, R., Nóbrega, E. K., Nogales, M., Onstein, R. E., Orellana, J. I., Palmeirim, A. F., Pizo, M. A., Resendes, R., Rivas‐Torres, G. F., Rocha, R., Sam, K., Saralamba, C., Sivault, E., Sritongchuay, T., Tarazona‐Tubens, F. L., Ventura, M. A., Vollstädt, M. G. R., Watanabe, K., Xiao, X., Jordano, P. and Traveset, A."
+publisher: "American Association for the Advancement of Science"
+doi: 10.1126/sciadv.aej1957
+citation-url: https://doi.org/10.1126/sciadv.aej1957
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Galetti, M., Ramírez-Mejía, A. F., Carreira, D. C., Gonçalves, F., Beltrão, M. G., Vizentin‐Bugoni, J., Ando, H., Andriantsaralaza, S., Baider, C., Ball, J., Brodie, J. F., Bueno, R. D. S., Guerrero‐Campos, M., Cordeiro, J., Dalsgaard, B., Saging, S., Donoso, I., Drake, D. R., Fadzly, N., Ferreira, P. D. S., Matías‐Ferrer, N., Florens, F. B. V., Fontúrbel, F. E., Gabrielson, S. M. E., Martínez‐Gómez, J. E., da Silva, L. G., Guedes, P., Kaiser‐Bunbury, C. N., Kim, S., Lautenschlager, L., Leroux, S., Costa, A., Madden, H., Martins, L. P., McConkey, K. R., Medina, F. M., Mohd‐Azlan, J., Muñoz‐Gallego, R., Nóbrega, E. K., Nogales, M., Onstein, R. E., Orellana, J. I., Palmeirim, A. F., Pizo, M. A., Resendes, R., Rivas‐Torres, G. F., Rocha, R., Sam, K., Saralamba, C., Sivault, E., Sritongchuay, T., Tarazona‐Tubens, F. L., Ventura, M. A., Vollstädt, M. G. R., Watanabe, K., Xiao, X., Jordano, P. and Traveset, A. 2026. Biogeographic constraints structure ecological interaction outcomes across island ecosystems. *Science Advances* 12: eaej1957. <https://doi.org/10.1126/sciadv.aej1957>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Science Advances&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1126/sciadv.aej1957" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1126/sciadv.aej1957" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1126/sciadv.aej1957){.paper-link-primary}
+[PDF](https://www.science.org/doi/pdf/10.1126/sciadv.aej1957?download=true)
+[OpenAlex](https://openalex.org/W7252553431)
+:::
+
+## BibTeX
+
+```bibtex
+@article{galetti2026biogeographic,
+  title     = {Biogeographic constraints structure ecological interaction outcomes across island ecosystems},
+  author    = {Galetti, Mauro and Ramírez-Mejía, Andrés Felipe and Carreira, Daiane Cristina and Gonçalves, Fernando and Beltrão, Mayara Guimarães and Vizentin‐Bugoni, Jeferson and Ando, Haruko and Andriantsaralaza, Seheno and Baider, Cláudia and Ball, Julia and Brodie, Jedediah F. and Bueno, Rafael da Silveira and Guerrero‐Campos, María and Cordeiro, Juliana and Dalsgaard, Bo and Saging, Sara and Donoso, Isabel and Drake, Donald R. and Fadzly, Nik and Ferreira, Patrícia dos Santos and Matías‐Ferrer, Noemí and Florens, F. B. Vincent and Fontúrbel, Francisco E. and Gabrielson, Sara M. E. and Martínez‐Gómez, Juan E. and Silva, Lucas Gonçalves da and Guedes, Patrícia and Kaiser‐Bunbury, Christopher N. and Kim, Seokmin and Lautenschlager, Laís and Leroux, Shawn and Costa, Alba and Madden, Hannah and Martins, Lucas Pereira and McConkey, Kim R. and Medina, Félix Manuel and Mohd‐Azlan, Jayasilan and Muñoz‐Gallego, Raquel and Nóbrega, Eva K. and Nogales, Manuel and Onstein, Renske E. and Orellana, José I. and Palmeirim, Ana Filipa and Pizo, Marco Aurélio and Resendes, Roberto and Rivas‐Torres, Gonzalo Francisco and Rocha, Ricardo and Sam, Kateřina and Saralamba, Chanpen and Sivault, Elise and Sritongchuay, Tuanjit and Tarazona‐Tubens, Fabio L. and Ventura, Maria A. and Vollstädt, Maximilian G. R. and Watanabe, Kenta and Xiao, Xue and Jordano, Pedro and Traveset, Anna},
+  journal   = {Science Advances},
+  year      = {2026},
+  volume    = {12},
+  number    = {51},
+  pages     = {eaej1957},
+  doi       = {10.1126/sciadv.aej1957},
+  url       = {https://doi.org/10.1126/sciadv.aej1957},
+  pdf       = {https://www.science.org/doi/pdf/10.1126/sciadv.aej1957?download=true},
+  abbr      = {SA},
+  selected  = {false}
+}
+```

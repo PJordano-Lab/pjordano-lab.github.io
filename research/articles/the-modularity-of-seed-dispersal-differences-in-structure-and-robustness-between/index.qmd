@@ -1,0 +1,66 @@
+---
+title: "The modularity of seed dispersal: differences in structure and robustness between bat– and bird–fruit networks"
+authors: "Marco A. R. Mello, Flávia Maria Darcie Marquitti, Paulo R. Guimarães et al."
+date: '2011-04-09'
+pub-journal: "Oecologia"
+year: "2011"
+volume: "167"
+pages: "131–140"
+citation-detail: "2011, 167: 131–140"
+volume-pages: "Vol. 167: 131–140"
+authors-full: "Mello, M. A. R., Marquitti, F. M. D., Guimarães, P. R., Kalko, E. K. V., Jordano, P. and de Aguiar, M. A. M."
+publisher: "Springer Science+Business Media"
+doi: 10.1007/s00442-011-1984-2
+citation-url: https://doi.org/10.1007/s00442-011-1984-2
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Mello, M. A. R., Marquitti, F. M. D., Guimarães, P. R., Kalko, E. K. V., Jordano, P. and de Aguiar, M. A. M. 2011. The modularity of seed dispersal: differences in structure and robustness between bat– and bird–fruit networks. *Oecologia* 167: 131–140. <https://doi.org/10.1007/s00442-011-1984-2>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Oecologia&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1007/s00442-011-1984-2" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1007/s00442-011-1984-2" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1007/s00442-011-1984-2){.paper-link-primary}
+[PDF](https://hdl.handle.net/20.500.12733/1659002)
+[OpenAlex](https://openalex.org/W2079512690)
+:::
+
+## BibTeX
+
+```bibtex
+@article{mello2011modularity,
+  title     = {The modularity of seed dispersal: differences in structure and robustness between bat– and bird–fruit networks},
+  author    = {Mello, Marco A. R. and Marquitti, Flávia Maria Darcie and Guimarães, Paulo R. and Kalko, Elisabeth K. V. and Jordano, Pedro and Aguiar, Marcus A. M. de},
+  journal   = {Oecologia},
+  year      = {2011},
+  volume    = {167},
+  number    = {1},
+  pages     = {131--140},
+  doi       = {10.1007/s00442-011-1984-2},
+  url       = {https://doi.org/10.1007/s00442-011-1984-2},
+  pdf       = {https://hdl.handle.net/20.500.12733/1659002},
+  abbr      = {O},
+  selected  = {false}
+}
+```

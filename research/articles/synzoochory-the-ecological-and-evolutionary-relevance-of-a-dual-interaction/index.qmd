@@ -1,0 +1,64 @@
+---
+title: "Synzoochory: the ecological and evolutionary relevance of a dual interaction"
+authors: "José María Gómez, Eugene W. Schupp, Pedro Jordano"
+date: '2018-11-22'
+pub-journal: "Biological Reviews"
+year: "2018"
+volume: "94"
+pages: "874–902"
+citation-detail: "2018, 94: 874–902"
+volume-pages: "Vol. 94: 874–902"
+authors-full: "Gómez, J. M., Schupp, E. W. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/brv.12481
+citation-url: https://doi.org/10.1111/brv.12481
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Gómez, J. M., Schupp, E. W. and Jordano, P. 2018. Synzoochory: the ecological and evolutionary relevance of a dual interaction. *Biological Reviews* 94: 874–902. <https://doi.org/10.1111/brv.12481>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Biological Reviews&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/brv.12481" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/brv.12481" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/brv.12481){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2901785918)
+:::
+
+## BibTeX
+
+```bibtex
+@article{gmez2018synzoochory,
+  title     = {Synzoochory: the ecological and evolutionary relevance of a dual interaction},
+  author    = {Gómez, José María and Schupp, Eugene W. and Jordano, Pedro},
+  journal   = {Biological Reviews},
+  year      = {2018},
+  volume    = {94},
+  number    = {3},
+  pages     = {874--902},
+  doi       = {10.1111/brv.12481},
+  url       = {https://doi.org/10.1111/brv.12481},
+  abbr      = {BR},
+  selected  = {false}
+}
+```

@@ -50,7 +50,7 @@ Miguel, M. F., Jordano, P., Burkle, L. A., Emer, C. and Vázquez, D. P. 2026. Sp
 ```bibtex
 @article{miguel2026species,
   title     = {Species loss alters the mesoscale structure of mutualistic networks},
-  author    = {Miguel, M. Florencia and Jordano, Pedro and Burkle, Laura A. and Emer, Carine and Vázquez, Diego P.},
+  author    = {Miguel, M. Florencia and Jordano, Pedro and Burkle, Laura A. and Emer, Carine and Vázquez, Diego Pedro},
   journal   = {Journal of Animal Ecology},
   year      = {2026},
   volume    = {95},

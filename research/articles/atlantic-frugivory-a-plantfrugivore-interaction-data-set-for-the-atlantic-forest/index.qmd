@@ -1,0 +1,66 @@
+---
+title: "Atlantic frugivory: a plant–frugivore interaction data set for the Atlantic Forest"
+authors: "Carolina Bello, Mauro Galetti, Denise Montan et al."
+date: '2017-05-02'
+pub-journal: "Ecology"
+year: "2017"
+volume: "98"
+pages: "1729"
+citation-detail: "2017, 98: 1729"
+volume-pages: "Vol. 98: 1729"
+authors-full: "Bello, C., Galetti, M., Montan, D., Pizo, M. A., Mariguela, T. C., Culot, L., Bufalo, F. S., Labecca, F. M., Pedrosa, F., Constantini, R. V., Emer, C., Silva, W. R., da Silva, F. R., Ovaskainen, O. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1002/ecy.1818
+citation-url: https://doi.org/10.1002/ecy.1818
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Bello, C., Galetti, M., Montan, D., Pizo, M. A., Mariguela, T. C., Culot, L., Bufalo, F. S., Labecca, F. M., Pedrosa, F., Constantini, R. V., Emer, C., Silva, W. R., da Silva, F. R., Ovaskainen, O. and Jordano, P. 2017. Atlantic frugivory: a plant–frugivore interaction data set for the Atlantic Forest. *Ecology* 98: 1729. <https://doi.org/10.1002/ecy.1818>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1002/ecy.1818" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1002/ecy.1818" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1002/ecy.1818){.paper-link-primary}
+[PDF](https://esajournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ecy.1818)
+[OpenAlex](https://openalex.org/W2597377573)
+:::
+
+## BibTeX
+
+```bibtex
+@article{bello2017atlantic,
+  title     = {Atlantic frugivory: a plant–frugivore interaction data set for the Atlantic Forest},
+  author    = {Bello, Carolina and Galetti, Mauro and Montan, Denise and Pizo, Marco Aurélio and Mariguela, Tatiane Casagrande and Culot, Laurence and Bufalo, Felipe Soares and Labecca, Fábio Martins and Pedrosa, Felipe and Constantini, Rafaela Vilar and Emer, Carine and Silva, Wesley Rodrigues and Silva, Fernanda Ribeiro da and Ovaskainen, Otso and Jordano, Pedro},
+  journal   = {Ecology},
+  year      = {2017},
+  volume    = {98},
+  number    = {6},
+  pages     = {1729},
+  doi       = {10.1002/ecy.1818},
+  url       = {https://doi.org/10.1002/ecy.1818},
+  pdf       = {https://esajournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ecy.1818},
+  abbr      = {E},
+  selected  = {false}
+}
+```

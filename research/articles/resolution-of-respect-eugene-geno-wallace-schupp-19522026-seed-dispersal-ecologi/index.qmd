@@ -5,8 +5,9 @@ date: '2026-08-25'
 pub-journal: "Bulletin of the Ecological Society of America"
 year: "2026"
 volume: "107"
-citation-detail: "2026, 107"
-volume-pages: "Vol. 107"
+pages: "e70097"
+citation-detail: "2026, 107: e70097"
+volume-pages: "Vol. 107: e70097"
 authors-full: "Jordano, P. and mez, J. M. G."
 publisher: "Ecological Society of America"
 doi: 10.1002/bes2.70097
@@ -18,7 +19,7 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Jordano, P. and mez, J. M. G. 2026. Resolution of Respect Eugene “Geno” Wallace Schupp (1952–2026) Seed dispersal ecologist, restoration scientist, mentor. *Bulletin of the Ecological Society of America* 107. <https://doi.org/10.1002/bes2.70097>
+Jordano, P. and mez, J. M. G. 2026. Resolution of Respect Eugene “Geno” Wallace Schupp (1952–2026) Seed dispersal ecologist, restoration scientist, mentor. *Bulletin of the Ecological Society of America* 107: e70097. <https://doi.org/10.1002/bes2.70097>
 :::
 <!-- full-reference:end -->
 
@@ -55,6 +56,7 @@ Jordano, P. and mez, J. M. G. 2026. Resolution of Respect Eugene “Geno” Wall
   year      = {2026},
   volume    = {107},
   number    = {4},
+  pages     = {e70097},
   doi       = {10.1002/bes2.70097},
   url       = {https://doi.org/10.1002/bes2.70097},
   pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/bes2.70097},

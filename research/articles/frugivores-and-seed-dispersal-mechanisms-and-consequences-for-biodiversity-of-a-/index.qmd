@@ -1,0 +1,66 @@
+---
+title: "Frugivores and seed dispersal: mechanisms and consequences for biodiversity of a key ecological interaction"
+authors: "Pedro Jordano, Pierre‐Michel Forget, Joanna E. Lambert et al."
+date: '2010-11-17'
+pub-journal: "Biology Letters"
+year: "2010"
+volume: "7"
+pages: "321–323"
+citation-detail: "2010, 7: 321–323"
+volume-pages: "Vol. 7: 321–323"
+authors-full: "Jordano, P., Forget, P., Lambert, J. E., Böhning‐Gaese, K., Traveset, A. and Wright, S. J."
+publisher: "Royal Society"
+doi: 10.1098/rsbl.2010.0986
+citation-url: https://doi.org/10.1098/rsbl.2010.0986
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P., Forget, P., Lambert, J. E., Böhning‐Gaese, K., Traveset, A. and Wright, S. J. 2010. Frugivores and seed dispersal: mechanisms and consequences for biodiversity of a key ecological interaction. *Biology Letters* 7: 321–323. <https://doi.org/10.1098/rsbl.2010.0986>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Biology Letters&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1098/rsbl.2010.0986" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1098/rsbl.2010.0986" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1098/rsbl.2010.0986){.paper-link-primary}
+[PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC3097856/pdf/rsbl20100986.pdf)
+[OpenAlex](https://openalex.org/W2165187074)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2010frugivores,
+  title     = {Frugivores and seed dispersal: mechanisms and consequences for biodiversity of a key ecological interaction},
+  author    = {Jordano, Pedro and Forget, Pierre‐Michel and Lambert, Joanna E. and Böhning‐Gaese, Katrin and Traveset, Anna and Wright, Stuart Joseph},
+  journal   = {Biology Letters},
+  year      = {2010},
+  volume    = {7},
+  number    = {3},
+  pages     = {321--323},
+  doi       = {10.1098/rsbl.2010.0986},
+  url       = {https://doi.org/10.1098/rsbl.2010.0986},
+  pdf       = {https://pmc.ncbi.nlm.nih.gov/articles/PMC3097856/pdf/rsbl20100986.pdf},
+  abbr      = {BL},
+  selected  = {false}
+}
+```

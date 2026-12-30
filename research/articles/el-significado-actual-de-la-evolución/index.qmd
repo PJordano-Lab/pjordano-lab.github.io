@@ -1,0 +1,48 @@
+---
+title: "El significado actual de la evolución"
+authors: "Pedro Jordano"
+date: '2010-01-01'
+pub-journal: "Dialnet (Universidad de la Rioja)"
+year: "2010"
+pages: "33–38"
+citation-detail: "2010, 33–38"
+volume-pages: "pp. 33–38"
+pub-type: "incollection"
+authors-full: "Jordano, P."
+publisher: "Universidad de La Rioja"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 2010. El significado actual de la evolución. pp. 33–38. Universidad de La Rioja.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Dialnet (Universidad de la Rioja)&emsp;&emsp;**Open Access:** No
+
+**Citations:** 0
+
+## Links
+
+::: {.paper-links}
+[OpenAlex](https://openalex.org/W3091347236)
+:::
+
+## BibTeX
+
+```bibtex
+@incollection{jordano2010el,
+  title     = {El significado actual de la evolución},
+  author    = {Jordano, Pedro},
+  booktitle = {Dialnet (Universidad de la Rioja)},
+  year      = {2010},
+  pages     = {33--38},
+  publisher = {Universidad de La Rioja},
+  selected  = {false}
+}
+```

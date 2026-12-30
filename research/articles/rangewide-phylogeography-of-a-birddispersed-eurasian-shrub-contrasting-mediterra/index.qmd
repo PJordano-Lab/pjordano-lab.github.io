@@ -1,0 +1,66 @@
+---
+title: "Rangewide phylogeography of a bird‐dispersed Eurasian shrub: contrasting Mediterranean and temperate glacial refugia"
+authors: "Arndt Hampe, Juan Arroyo, Pedro Jordano et al."
+date: '2003-10-28'
+pub-journal: "Molecular Ecology"
+year: "2003"
+volume: "12"
+pages: "3415–3426"
+citation-detail: "2003, 12: 3415–3426"
+volume-pages: "Vol. 12: 3415–3426"
+authors-full: "Hampe, A., Arroyo, J., Jordano, P. and Petit, R. J."
+publisher: "Wiley"
+doi: 10.1046/j.1365-294x.2003.02006.x
+citation-url: https://doi.org/10.1046/j.1365-294x.2003.02006.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Hampe, A., Arroyo, J., Jordano, P. and Petit, R. J. 2003. Rangewide phylogeography of a bird‐dispersed Eurasian shrub: contrasting Mediterranean and temperate glacial refugia. *Molecular Ecology* 12: 3415–3426. <https://doi.org/10.1046/j.1365-294x.2003.02006.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Molecular Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1046/j.1365-294x.2003.02006.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1046/j.1365-294x.2003.02006.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1046/j.1365-294x.2003.02006.x){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/42355)
+[OpenAlex](https://openalex.org/W2096296309)
+:::
+
+## BibTeX
+
+```bibtex
+@article{hampe2003rangewide,
+  title     = {Rangewide phylogeography of a bird‐dispersed Eurasian shrub: contrasting Mediterranean and temperate glacial refugia},
+  author    = {Hampe, Arndt and Arroyo, Juan and Jordano, Pedro and Petit, Rémy J.},
+  journal   = {Molecular Ecology},
+  year      = {2003},
+  volume    = {12},
+  number    = {12},
+  pages     = {3415--3426},
+  doi       = {10.1046/j.1365-294x.2003.02006.x},
+  url       = {https://doi.org/10.1046/j.1365-294x.2003.02006.x},
+  pdf       = {http://hdl.handle.net/10261/42355},
+  abbr      = {ME},
+  selected  = {false}
+}
+```

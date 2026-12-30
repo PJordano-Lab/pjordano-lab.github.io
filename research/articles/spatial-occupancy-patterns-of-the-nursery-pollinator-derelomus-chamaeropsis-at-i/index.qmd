@@ -51,7 +51,7 @@ Moreno, M., Jácome‐Flores, M. E., Jordano, P., García, G. and Fedriani, J. M
 ```bibtex
 @article{moreno2025spatial,
   title     = {Spatial occupancy patterns of the nursery pollinator Derelomus chamaeropsis at its host plant, Chamaerops humilis (Arecaceae)},
-  author    = {Moreno, Miguel and Jácome‐Flores, Miguel E. and Jordano, Pedro and García, G. and Fedriani, José M.},
+  author    = {Moreno, Miguel and Jácome‐Flores, Miguel E. and Jordano, Pedro and García, G. and Fedriani, José María},
   journal   = {Journal of Pollination Ecology},
   year      = {2025},
   volume    = {38},

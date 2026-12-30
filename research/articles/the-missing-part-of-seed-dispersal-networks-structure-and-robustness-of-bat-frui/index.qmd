@@ -1,0 +1,66 @@
+---
+title: "The Missing Part of Seed Dispersal Networks: Structure and Robustness of Bat-Fruit Interactions"
+authors: "Marco A. R. Mello, Flávia Maria Darcie Marquitti, Paulo R. Guimarães et al."
+date: '2011-02-28'
+pub-journal: "PLoS ONE"
+year: "2011"
+volume: "6"
+pages: "e17395"
+citation-detail: "2011, 6: e17395"
+volume-pages: "Vol. 6: e17395"
+authors-full: "Mello, M. A. R., Marquitti, F. M. D., Guimarães, P. R., Kalko, E. K. V., Jordano, P. and de Aguiar, M. A. M."
+publisher: "Public Library of Science"
+doi: 10.1371/journal.pone.0017395
+citation-url: https://doi.org/10.1371/journal.pone.0017395
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Mello, M. A. R., Marquitti, F. M. D., Guimarães, P. R., Kalko, E. K. V., Jordano, P. and de Aguiar, M. A. M. 2011. The Missing Part of Seed Dispersal Networks: Structure and Robustness of Bat-Fruit Interactions. *PLoS ONE* 6: e17395. <https://doi.org/10.1371/journal.pone.0017395>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** PLoS ONE&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1371/journal.pone.0017395" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1371/journal.pone.0017395" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1371/journal.pone.0017395){.paper-link-primary}
+[PDF](https://doi.org/10.1371/journal.pone.0017395)
+[OpenAlex](https://openalex.org/W1993494645)
+:::
+
+## BibTeX
+
+```bibtex
+@article{mello2011missing,
+  title     = {The Missing Part of Seed Dispersal Networks: Structure and Robustness of Bat-Fruit Interactions},
+  author    = {Mello, Marco A. R. and Marquitti, Flávia Maria Darcie and Guimarães, Paulo R. and Kalko, Elisabeth K. V. and Jordano, Pedro and Aguiar, Marcus A. M. de},
+  journal   = {PLoS ONE},
+  year      = {2011},
+  volume    = {6},
+  number    = {2},
+  pages     = {e17395},
+  doi       = {10.1371/journal.pone.0017395},
+  url       = {https://doi.org/10.1371/journal.pone.0017395},
+  pdf       = {https://doi.org/10.1371/journal.pone.0017395},
+  abbr      = {PO},
+  selected  = {false}
+}
+```

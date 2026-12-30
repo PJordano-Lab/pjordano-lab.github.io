@@ -1,0 +1,66 @@
+---
+title: "The smallest of all worlds: Pollination networks"
+authors: "Jens Mogens Olesen, Jordi Bascompte, Yoko Luise Dupont et al."
+date: '2005-11-08'
+pub-journal: "Journal of Theoretical Biology"
+year: "2005"
+volume: "240"
+pages: "270–276"
+citation-detail: "2005, 240: 270–276"
+volume-pages: "Vol. 240: 270–276"
+authors-full: "Olesen, J. M., Bascompte, J., Dupont, Y. L. and Jordano, P."
+publisher: "Elsevier BV"
+doi: 10.1016/j.jtbi.2005.09.014
+citation-url: https://doi.org/10.1016/j.jtbi.2005.09.014
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Olesen, J. M., Bascompte, J., Dupont, Y. L. and Jordano, P. 2005. The smallest of all worlds: Pollination networks. *Journal of Theoretical Biology* 240: 270–276. <https://doi.org/10.1016/j.jtbi.2005.09.014>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Journal of Theoretical Biology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1016/j.jtbi.2005.09.014" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1016/j.jtbi.2005.09.014" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1016/j.jtbi.2005.09.014){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/40459)
+[OpenAlex](https://openalex.org/W2023799137)
+:::
+
+## BibTeX
+
+```bibtex
+@article{olesen2005smallest,
+  title     = {The smallest of all worlds: Pollination networks},
+  author    = {Olesen, Jens Mogens and Bascompte, Jordi and Dupont, Yoko Luise and Jordano, Pedro},
+  journal   = {Journal of Theoretical Biology},
+  year      = {2005},
+  volume    = {240},
+  number    = {2},
+  pages     = {270--276},
+  doi       = {10.1016/j.jtbi.2005.09.014},
+  url       = {https://doi.org/10.1016/j.jtbi.2005.09.014},
+  pdf       = {http://hdl.handle.net/10261/40459},
+  abbr      = {JTB},
+  selected  = {false}
+}
+```

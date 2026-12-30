@@ -1,0 +1,41 @@
+---
+title: "General methods for seed dispersal analysis and lab protocols for DNA extraction and genotyping of SSR microsatellites for Prunus mahaleb (Rosaceae)"
+authors: "Pedro Jordano, José Antonio Godoy"
+date: '2010-01-01'
+pub-journal: ""
+year: "2010"
+citation-detail: "2010"
+authors-full: "Jordano, P. and Godoy, J. A."
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. and Godoy, J. A. 2010. General methods for seed dispersal analysis and lab protocols for DNA extraction and genotyping of SSR microsatellites for Prunus mahaleb (Rosaceae).
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Open Access:** No
+
+**Citations:** 1
+
+## Links
+
+::: {.paper-links}
+[OpenAlex](https://openalex.org/W2550971777)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2010general,
+  title     = {General methods for seed dispersal analysis and lab protocols for DNA extraction and genotyping of SSR microsatellites for Prunus mahaleb (Rosaceae)},
+  author    = {Jordano, Pedro and Godoy, José Antonio},
+  year      = {2010},
+  selected  = {false}
+}
+```

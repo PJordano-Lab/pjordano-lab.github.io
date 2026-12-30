@@ -1,0 +1,66 @@
+---
+title: "Functional consequences of plant‐animal interactions along the mutualism‐antagonism gradient"
+authors: "María C. Rodríguez‐Rodríguez, Pedro Jordano, Alfredo Valido"
+date: '2017-04-07'
+pub-journal: "Ecology"
+year: "2017"
+volume: "98"
+pages: "1266–1276"
+citation-detail: "2017, 98: 1266–1276"
+volume-pages: "Vol. 98: 1266–1276"
+authors-full: "Rodríguez‐Rodríguez, M. C., Jordano, P. and Valido, A."
+publisher: "Wiley"
+doi: 10.1002/ecy.1756
+citation-url: https://doi.org/10.1002/ecy.1756
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Rodríguez‐Rodríguez, M. C., Jordano, P. and Valido, A. 2017. Functional consequences of plant‐animal interactions along the mutualism‐antagonism gradient. *Ecology* 98: 1266–1276. <https://doi.org/10.1002/ecy.1756>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1002/ecy.1756" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1002/ecy.1756" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1002/ecy.1756){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ecy.1756)
+[OpenAlex](https://openalex.org/W2581996291)
+:::
+
+## BibTeX
+
+```bibtex
+@article{rodrguezrodrguez2017functional,
+  title     = {Functional consequences of plant‐animal interactions along the mutualism‐antagonism gradient},
+  author    = {Rodríguez‐Rodríguez, María C. and Jordano, Pedro and Valido, Alfredo},
+  journal   = {Ecology},
+  year      = {2017},
+  volume    = {98},
+  number    = {5},
+  pages     = {1266--1276},
+  doi       = {10.1002/ecy.1756},
+  url       = {https://doi.org/10.1002/ecy.1756},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ecy.1756},
+  abbr      = {E},
+  selected  = {false}
+}
+```

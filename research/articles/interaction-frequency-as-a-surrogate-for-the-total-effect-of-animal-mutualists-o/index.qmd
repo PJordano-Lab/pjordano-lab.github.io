@@ -1,0 +1,66 @@
+---
+title: "Interaction frequency as a surrogate for the total effect of animal mutualists on plants"
+authors: "Diego Pedro Vázquez, William F. Morris, Pedro Jordano"
+date: '2005-09-08'
+pub-journal: "Ecology Letters"
+year: "2005"
+volume: "8"
+pages: "1088–1094"
+citation-detail: "2005, 8: 1088–1094"
+volume-pages: "Vol. 8: 1088–1094"
+authors-full: "Vázquez, D. P., Morris, W. F. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/j.1461-0248.2005.00810.x
+citation-url: https://doi.org/10.1111/j.1461-0248.2005.00810.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Vázquez, D. P., Morris, W. F. and Jordano, P. 2005. Interaction frequency as a surrogate for the total effect of animal mutualists on plants. *Ecology Letters* 8: 1088–1094. <https://doi.org/10.1111/j.1461-0248.2005.00810.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecology Letters&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1461-0248.2005.00810.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1461-0248.2005.00810.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1461-0248.2005.00810.x){.paper-link-primary}
+[PDF](http://hdl.handle.net/11336/101999)
+[OpenAlex](https://openalex.org/W2097282068)
+:::
+
+## BibTeX
+
+```bibtex
+@article{vzquez2005interaction,
+  title     = {Interaction frequency as a surrogate for the total effect of animal mutualists on plants},
+  author    = {Vázquez, Diego Pedro and Morris, William F. and Jordano, Pedro},
+  journal   = {Ecology Letters},
+  year      = {2005},
+  volume    = {8},
+  number    = {10},
+  pages     = {1088--1094},
+  doi       = {10.1111/j.1461-0248.2005.00810.x},
+  url       = {https://doi.org/10.1111/j.1461-0248.2005.00810.x},
+  pdf       = {http://hdl.handle.net/11336/101999},
+  abbr      = {EL},
+  selected  = {false}
+}
+```

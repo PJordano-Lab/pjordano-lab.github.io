@@ -1,0 +1,66 @@
+---
+title: "Colour, design and reward: phenotypic integration of fleshy fruit displays"
+authors: "Alfredo Valido, H. Martin Schaefer, Pedro Jordano"
+date: '2011-01-24'
+pub-journal: "Journal of Evolutionary Biology"
+year: "2011"
+volume: "24"
+pages: "751–760"
+citation-detail: "2011, 24: 751–760"
+volume-pages: "Vol. 24: 751–760"
+authors-full: "Valido, A., Schaefer, H. M. and Jordano, P."
+publisher: "Oxford University Press"
+doi: 10.1111/j.1420-9101.2010.02206.x
+citation-url: https://doi.org/10.1111/j.1420-9101.2010.02206.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Valido, A., Schaefer, H. M. and Jordano, P. 2011. Colour, design and reward: phenotypic integration of fleshy fruit displays. *Journal of Evolutionary Biology* 24: 751–760. <https://doi.org/10.1111/j.1420-9101.2010.02206.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Journal of Evolutionary Biology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1420-9101.2010.02206.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1420-9101.2010.02206.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1420-9101.2010.02206.x){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1420-9101.2010.02206.x)
+[OpenAlex](https://openalex.org/W1590249142)
+:::
+
+## BibTeX
+
+```bibtex
+@article{valido2011colour,
+  title     = {Colour, design and reward: phenotypic integration of fleshy fruit displays},
+  author    = {Valido, Alfredo and Schaefer, H. Martin and Jordano, Pedro},
+  journal   = {Journal of Evolutionary Biology},
+  year      = {2011},
+  volume    = {24},
+  number    = {4},
+  pages     = {751--760},
+  doi       = {10.1111/j.1420-9101.2010.02206.x},
+  url       = {https://doi.org/10.1111/j.1420-9101.2010.02206.x},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1420-9101.2010.02206.x},
+  abbr      = {JEB},
+  selected  = {false}
+}
+```

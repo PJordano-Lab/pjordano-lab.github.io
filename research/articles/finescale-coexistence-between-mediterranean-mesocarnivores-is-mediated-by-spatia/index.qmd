@@ -1,0 +1,66 @@
+---
+title: "Fine‐scale coexistence between Mediterranean mesocarnivores is mediated by spatial, temporal, and trophic resource partitioning"
+authors: "Iago Ferreiro‐Arias, Jorge Isla, Pedro Jordano et al."
+date: '2021-11-09'
+pub-journal: "Ecology and Evolution"
+year: "2021"
+volume: "11"
+pages: "15520–15533"
+citation-detail: "2021, 11: 15520–15533"
+volume-pages: "Vol. 11: 15520–15533"
+authors-full: "Ferreiro‐Arias, I., Isla, J., Jordano, P. and Benítez‐López, A."
+publisher: "Wiley"
+doi: 10.1002/ece3.8077
+citation-url: https://doi.org/10.1002/ece3.8077
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Ferreiro‐Arias, I., Isla, J., Jordano, P. and Benítez‐López, A. 2021. Fine‐scale coexistence between Mediterranean mesocarnivores is mediated by spatial, temporal, and trophic resource partitioning. *Ecology and Evolution* 11: 15520–15533. <https://doi.org/10.1002/ece3.8077>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecology and Evolution&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1002/ece3.8077" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1002/ece3.8077" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1002/ece3.8077){.paper-link-primary}
+[PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.8077)
+[OpenAlex](https://openalex.org/W3213172641)
+:::
+
+## BibTeX
+
+```bibtex
+@article{ferreiroarias2021finescale,
+  title     = {Fine‐scale coexistence between Mediterranean mesocarnivores is mediated by spatial, temporal, and trophic resource partitioning},
+  author    = {Ferreiro‐Arias, Iago and Isla, Jorge and Jordano, Pedro and Benítez‐López, Ana},
+  journal   = {Ecology and Evolution},
+  year      = {2021},
+  volume    = {11},
+  number    = {22},
+  pages     = {15520--15533},
+  doi       = {10.1002/ece3.8077},
+  url       = {https://doi.org/10.1002/ece3.8077},
+  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.8077},
+  abbr      = {EE},
+  selected  = {false}
+}
+```

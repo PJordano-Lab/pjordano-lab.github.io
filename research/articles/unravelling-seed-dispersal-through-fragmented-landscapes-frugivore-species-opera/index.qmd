@@ -1,0 +1,66 @@
+---
+title: "Unravelling seed dispersal through fragmented landscapes: Frugivore species operate unevenly as mobile links"
+authors: "Juan P. González‐Varo, Carolina da Silva Carvalho, Juan Arroyo et al."
+date: '2017-06-09'
+pub-journal: "Molecular Ecology"
+year: "2017"
+volume: "26"
+pages: "4309–4321"
+citation-detail: "2017, 26: 4309–4321"
+volume-pages: "Vol. 26: 4309–4321"
+authors-full: "González‐Varo, J. P., Carvalho, C. D. S., Arroyo, J. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/mec.14181
+citation-url: https://doi.org/10.1111/mec.14181
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+González‐Varo, J. P., Carvalho, C. D. S., Arroyo, J. and Jordano, P. 2017. Unravelling seed dispersal through fragmented landscapes: Frugivore species operate unevenly as mobile links. *Molecular Ecology* 26: 4309–4321. <https://doi.org/10.1111/mec.14181>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Molecular Ecology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/mec.14181" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/mec.14181" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/mec.14181){.paper-link-primary}
+[PDF](https://rodin.uca.es/bitstream/handle/10498/34836/Gonzalez-Varo_etal_2017_Mol_Ecol.pdf;jsessionid=34A83F6F3B72808DFE73F48B2759996C?sequence=1)
+[OpenAlex](https://openalex.org/W2613192855)
+:::
+
+## BibTeX
+
+```bibtex
+@article{gonzlezvaro2017unravelling,
+  title     = {Unravelling seed dispersal through fragmented landscapes: Frugivore species operate unevenly as mobile links},
+  author    = {González‐Varo, Juan P. and Carvalho, Carolina da Silva and Arroyo, Juan and Jordano, Pedro},
+  journal   = {Molecular Ecology},
+  year      = {2017},
+  volume    = {26},
+  number    = {16},
+  pages     = {4309--4321},
+  doi       = {10.1111/mec.14181},
+  url       = {https://doi.org/10.1111/mec.14181},
+  pdf       = {https://rodin.uca.es/bitstream/handle/10498/34836/Gonzalez-Varo_etal_2017_Mol_Ecol.pdf;jsessionid=34A83F6F3B72808DFE73F48B2759996C?sequence=1},
+  abbr      = {ME},
+  selected  = {false}
+}
+```

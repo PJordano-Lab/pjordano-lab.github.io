@@ -1,0 +1,46 @@
+---
+title: "Synthesizing the scientific evidence to inform the development of the post-2020 Global Framework on Biodiversity"
+authors: "Sandra M. Díaz, Fabrice A.J. DeClerck, Susanna Dobrota et al."
+date: '2020-05-08'
+pub-journal: "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)"
+year: "2020"
+citation-detail: "2020"
+authors-full: "Díaz, S. M., DeClerck, F. A. J., Dobrota, S., Krug, C. B., Moersberg, H., Obura, D. O., Spehn, E. M., Tewksbury, J. J., Verburg, P. H., Zafra‐Calvo, N., Bellon, M. R., Cariño, J., Alvarez, N. C., Chaplin‐Kramer, R., De Meester, L., Dulloo, E., Fernández‐Palacios, J. M., Garibaldi, L. A., Hill, S. L. L., Isbell, F., Leadley, P. W., Liu, J., Mace, G. M., Maron, M., Martín‐López, B., McGowan, P. J. K., Pereira, H. M., Purvis, A., Reyes‐García, V., Rocha, J., Rondinini, C., Shannon, L. J., Shaw, R., Shin, Y., Snelgrove, P. V. R., Strassburg, B. B. N., Subramanian, S. M., Visconti, P., Watson, J. E. M., Zanne, A. E., Bruford, M. W., Colli, L., de Dornelas, M. A., Bascompte, J., Forest, F., Hoban, S., Jones, S. K., Jordano, P., Kassen, R., Khoury, C. K., Laikre, L., Maxted, N., Miloslavich, P., Moreno‐Mateos, D., Ogden, R., Segelbacher, G., Souffreau, C., Svenning, J. and Vázquez, E."
+publisher: "LA Referencia"
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Díaz, S. M., DeClerck, F. A. J., Dobrota, S., Krug, C. B., Moersberg, H., Obura, D. O., Spehn, E. M., Tewksbury, J. J., Verburg, P. H., Zafra‐Calvo, N., Bellon, M. R., Cariño, J., Alvarez, N. C., Chaplin‐Kramer, R., De Meester, L., Dulloo, E., Fernández‐Palacios, J. M., Garibaldi, L. A., Hill, S. L. L., Isbell, F., Leadley, P. W., Liu, J., Mace, G. M., Maron, M., Martín‐López, B., McGowan, P. J. K., Pereira, H. M., Purvis, A., Reyes‐García, V., Rocha, J., Rondinini, C., Shannon, L. J., Shaw, R., Shin, Y., Snelgrove, P. V. R., Strassburg, B. B. N., Subramanian, S. M., Visconti, P., Watson, J. E. M., Zanne, A. E., Bruford, M. W., Colli, L., de Dornelas, M. A., Bascompte, J., Forest, F., Hoban, S., Jones, S. K., Jordano, P., Kassen, R., Khoury, C. K., Laikre, L., Maxted, N., Miloslavich, P., Moreno‐Mateos, D., Ogden, R., Segelbacher, G., Souffreau, C., Svenning, J. and Vázquez, E. 2020. Synthesizing the scientific evidence to inform the development of the post-2020 Global Framework on Biodiversity. *LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)*.
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)&emsp;&emsp;**Open Access:** Yes
+
+**Citations:** 4
+
+## Links
+
+::: {.paper-links}
+[PDF](http://rid.unrn.edu.ar/handle/20.500.12049/5718)
+[OpenAlex](https://openalex.org/W3083837953)
+:::
+
+## BibTeX
+
+```bibtex
+@article{daz2020synthesizing,
+  title     = {Synthesizing the scientific evidence to inform the development of the post-2020 Global Framework on Biodiversity},
+  author    = {Díaz, Sandra M. and DeClerck, Fabrice A.J. and Dobrota, Susanna and Krug, Cornelia B. and Moersberg, Hannah and Obura, David O. and Spehn, Eva M. and Tewksbury, Joshua J. and Verburg, Peter H. and Zafra‐Calvo, Noelia and Bellon, M.R. and Cariño, Joji and Alvarez, Nora Castañeda and Chaplin‐Kramer, Rebecca and Meester, Luc De and Dulloo, Ehsan and Fernández‐Palacios, José María and Garibaldi, Lucas Alejandro and Hill, Samantha L. L. and Isbell, Forest and Leadley, Paul W. and Liu, Jianguo and Mace, Georgina M. and Maron, Martine and Martín‐López, Berta and McGowan, Philip J.K. and Pereira, Henrique M. and Purvis, Andy and Reyes‐García, Victoria and Rocha, Juan and Rondinini, Carlo and Shannon, Lynne Jane and Shaw, Rebecca and Shin, Yunne‐Jai and Snelgrove, Paul V. R. and Strassburg, Bernardo B. N. and Subramanian, Suneetha M. and Visconti, Piero and Watson, James E. M. and Zanne, Amy E. and Bruford, Michael William and Colli, Licia and Dornelas, Maria Azeredo de and Bascompte, Jordi and Forest, Félix and Hoban, Sean and Jones, Sarah K. and Jordano, Pedro and Kassen, Rees and Khoury, Colin K. and Laikre, Linda and Maxted, Nigel and Miloslavich, Patricia and Moreno‐Mateos, David and Ogden, Rob and Segelbacher, Gernot and Souffreau, Caroline and Svenning, Jens‐Christian and Vázquez, Ella},
+  journal   = {LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)},
+  year      = {2020},
+  pdf       = {http://rid.unrn.edu.ar/handle/20.500.12049/5718},
+  abbr      = {LRFDRIDP},
+  selected  = {false}
+}
+```

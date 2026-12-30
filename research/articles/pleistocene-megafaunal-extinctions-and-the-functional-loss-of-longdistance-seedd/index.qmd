@@ -1,0 +1,64 @@
+---
+title: "Pleistocene megafaunal extinctions and the functional loss of long‐distance seed‐dispersal services"
+authors: "Mathias Mistretta Pires, Paulo R. Guimarães, Mauro Galetti et al."
+date: '2017-08-21'
+pub-journal: "Ecography"
+year: "2017"
+volume: "41"
+pages: "153–163"
+citation-detail: "2017, 41: 153–163"
+volume-pages: "Vol. 41: 153–163"
+authors-full: "Pires, M. M., Guimarães, P. R., Galetti, M. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/ecog.03163
+citation-url: https://doi.org/10.1111/ecog.03163
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Pires, M. M., Guimarães, P. R., Galetti, M. and Jordano, P. 2017. Pleistocene megafaunal extinctions and the functional loss of long‐distance seed‐dispersal services. *Ecography* 41: 153–163. <https://doi.org/10.1111/ecog.03163>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Ecography&emsp;&emsp;**Open Access:** No
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/ecog.03163" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/ecog.03163" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/ecog.03163){.paper-link-primary}
+[OpenAlex](https://openalex.org/W2725236051)
+:::
+
+## BibTeX
+
+```bibtex
+@article{pires2017pleistocene,
+  title     = {Pleistocene megafaunal extinctions and the functional loss of long‐distance seed‐dispersal services},
+  author    = {Pires, Mathias Mistretta and Guimarães, Paulo R. and Galetti, Mauro and Jordano, Pedro},
+  journal   = {Ecography},
+  year      = {2017},
+  volume    = {41},
+  number    = {1},
+  pages     = {153--163},
+  doi       = {10.1111/ecog.03163},
+  url       = {https://doi.org/10.1111/ecog.03163},
+  abbr      = {E},
+  selected  = {false}
+}
+```

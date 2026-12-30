@@ -1,0 +1,66 @@
+---
+title: "Build-up mechanisms determining the topology of mutualistic networks"
+authors: "Paulo R. Guimarães, Glauco Machado, Marcus A. M. de Aguiar et al."
+date: '2007-08-20'
+pub-journal: "Journal of Theoretical Biology"
+year: "2007"
+volume: "249"
+pages: "181–189"
+citation-detail: "2007, 249: 181–189"
+volume-pages: "Vol. 249: 181–189"
+authors-full: "Guimarães, P. R., Machado, G., de Aguiar, M. A. M., Jordano, P., Bascompte, J., Pinheiro, A. and dos Reis, S. F."
+publisher: "Elsevier BV"
+doi: 10.1016/j.jtbi.2007.08.004
+citation-url: https://doi.org/10.1016/j.jtbi.2007.08.004
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Guimarães, P. R., Machado, G., de Aguiar, M. A. M., Jordano, P., Bascompte, J., Pinheiro, A. and dos Reis, S. F. 2007. Build-up mechanisms determining the topology of mutualistic networks. *Journal of Theoretical Biology* 249: 181–189. <https://doi.org/10.1016/j.jtbi.2007.08.004>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Journal of Theoretical Biology&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1016/j.jtbi.2007.08.004" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1016/j.jtbi.2007.08.004" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1016/j.jtbi.2007.08.004){.paper-link-primary}
+[PDF](https://hdl.handle.net/20.500.12733/1666268)
+[OpenAlex](https://openalex.org/W1969063420)
+:::
+
+## BibTeX
+
+```bibtex
+@article{guimares2007buildup,
+  title     = {Build-up mechanisms determining the topology of mutualistic networks},
+  author    = {Guimarães, Paulo R. and Machado, Glauco and Aguiar, Marcus A. M. de and Jordano, Pedro and Bascompte, Jordi and Pinheiro, Aluísio and Reis, Sérgio F. dos},
+  journal   = {Journal of Theoretical Biology},
+  year      = {2007},
+  volume    = {249},
+  number    = {2},
+  pages     = {181--189},
+  doi       = {10.1016/j.jtbi.2007.08.004},
+  url       = {https://doi.org/10.1016/j.jtbi.2007.08.004},
+  pdf       = {https://hdl.handle.net/20.500.12733/1666268},
+  abbr      = {JTB},
+  selected  = {false}
+}
+```

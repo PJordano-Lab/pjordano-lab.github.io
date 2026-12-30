@@ -1,0 +1,66 @@
+---
+title: "Seed Dispersal Anachronisms: Rethinking the Fruits Extinct Megafauna Ate"
+authors: "Paulo R. Guimarães, Mauro Galetti, Pedro Jordano"
+date: '2008-03-05'
+pub-journal: "PLoS ONE"
+year: "2008"
+volume: "3"
+pages: "e1745"
+citation-detail: "2008, 3: e1745"
+volume-pages: "Vol. 3: e1745"
+authors-full: "Guimarães, P. R., Galetti, M. and Jordano, P."
+publisher: "Public Library of Science"
+doi: 10.1371/journal.pone.0001745
+citation-url: https://doi.org/10.1371/journal.pone.0001745
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Guimarães, P. R., Galetti, M. and Jordano, P. 2008. Seed Dispersal Anachronisms: Rethinking the Fruits Extinct Megafauna Ate. *PLoS ONE* 3: e1745. <https://doi.org/10.1371/journal.pone.0001745>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** PLoS ONE&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1371/journal.pone.0001745" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1371/journal.pone.0001745" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1371/journal.pone.0001745){.paper-link-primary}
+[PDF](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0001745&type=printable)
+[OpenAlex](https://openalex.org/W2014322534)
+:::
+
+## BibTeX
+
+```bibtex
+@article{guimares2008seed,
+  title     = {Seed Dispersal Anachronisms: Rethinking the Fruits Extinct Megafauna Ate},
+  author    = {Guimarães, Paulo R. and Galetti, Mauro and Jordano, Pedro},
+  journal   = {PLoS ONE},
+  year      = {2008},
+  volume    = {3},
+  number    = {3},
+  pages     = {e1745},
+  doi       = {10.1371/journal.pone.0001745},
+  url       = {https://doi.org/10.1371/journal.pone.0001745},
+  pdf       = {https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0001745&type=printable},
+  abbr      = {PO},
+  selected  = {false}
+}
+```

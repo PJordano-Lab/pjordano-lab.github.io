@@ -2,7 +2,7 @@
 title: 'Author response for "Fire modulates the structural drivers and functioning of individual-based plant-pollinator networks"'
 authors: "Larissa Alves-de-Lima, Diego Vinicius Anjos, Blanca Arroyo‐Correa et al."
 date: '2026-03-02'
-pub-journal: ""
+pub-journal: "Publons reviews and discussion"
 year: "2026"
 citation-detail: "2026"
 authors-full: "Alves-de-Lima, L., Anjos, D. V., Arroyo‐Correa, B., Novaes, L. R., Jordano, P. and Torezan‐Silingardi, H. M."
@@ -16,13 +16,13 @@ format:
 
 <!-- full-reference:start -->
 ::: {.full-reference}
-Alves-de-Lima, L., Anjos, D. V., Arroyo‐Correa, B., Novaes, L. R., Jordano, P. and Torezan‐Silingardi, H. M. 2026. Author response for "Fire modulates the structural drivers and functioning of individual-based plant-pollinator networks". <https://doi.org/10.1111/1365-2745.70348/v2/response1>
+Alves-de-Lima, L., Anjos, D. V., Arroyo‐Correa, B., Novaes, L. R., Jordano, P. and Torezan‐Silingardi, H. M. 2026. Author response for "Fire modulates the structural drivers and functioning of individual-based plant-pollinator networks". *Publons reviews and discussion*. <https://doi.org/10.1111/1365-2745.70348/v2/response1>
 :::
 <!-- full-reference:end -->
 
 ## Publication Details
 
-**Open Access:** No
+**Published in:** Publons reviews and discussion&emsp;&emsp;**Open Access:** No
 
 <!-- badges:start -->
 ::: {.article-badges}
@@ -48,9 +48,11 @@ Alves-de-Lima, L., Anjos, D. V., Arroyo‐Correa, B., Novaes, L. R., Jordano, P.
 @article{alvesdelima2026author,
   title     = {Author response for "Fire modulates the structural drivers and functioning of individual-based plant-pollinator networks"},
   author    = {Alves-de-Lima, Larissa and Anjos, Diego Vinicius and Arroyo‐Correa, Blanca and Novaes, Letícia Rodrigues and Jordano, Pedro and Torezan‐Silingardi, Helena Maura},
+  journal   = {Publons reviews and discussion},
   year      = {2026},
   doi       = {10.1111/1365-2745.70348/v2/response1},
   url       = {https://doi.org/10.1111/1365-2745.70348/v2/response1},
+  abbr      = {PRD},
   selected  = {false}
 }
 ```

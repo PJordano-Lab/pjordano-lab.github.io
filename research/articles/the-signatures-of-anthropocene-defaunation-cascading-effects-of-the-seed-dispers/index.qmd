@@ -1,0 +1,66 @@
+---
+title: "The signatures of Anthropocene defaunation: cascading effects of the seed dispersal collapse"
+authors: "Néstor Pérez‐Méndez, Pedro Jordano, Cristina García et al."
+date: '2016-04-19'
+pub-journal: "Scientific Reports"
+year: "2016"
+volume: "6"
+pages: "24820"
+citation-detail: "2016, 6: 24820"
+volume-pages: "Vol. 6: 24820"
+authors-full: "Pérez‐Méndez, N., Jordano, P., García, C. and Valido, A."
+publisher: "Nature Portfolio"
+doi: 10.1038/srep24820
+citation-url: https://doi.org/10.1038/srep24820
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Pérez‐Méndez, N., Jordano, P., García, C. and Valido, A. 2016. The signatures of Anthropocene defaunation: cascading effects of the seed dispersal collapse. *Scientific Reports* 6: 24820. <https://doi.org/10.1038/srep24820>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Scientific Reports&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1038/srep24820" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1038/srep24820" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1038/srep24820){.paper-link-primary}
+[PDF](https://www.nature.com/articles/srep24820.pdf)
+[OpenAlex](https://openalex.org/W2339905758)
+:::
+
+## BibTeX
+
+```bibtex
+@article{prezmndez2016signatures,
+  title     = {The signatures of Anthropocene defaunation: cascading effects of the seed dispersal collapse},
+  author    = {Pérez‐Méndez, Néstor and Jordano, Pedro and García, Cristina and Valido, Alfredo},
+  journal   = {Scientific Reports},
+  year      = {2016},
+  volume    = {6},
+  number    = {1},
+  pages     = {24820},
+  doi       = {10.1038/srep24820},
+  url       = {https://doi.org/10.1038/srep24820},
+  pdf       = {https://www.nature.com/articles/srep24820.pdf},
+  abbr      = {SR},
+  selected  = {false}
+}
+```

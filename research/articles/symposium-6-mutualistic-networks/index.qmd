@@ -1,0 +1,66 @@
+---
+title: "Symposium 6: Mutualistic Networks"
+authors: "Jordi Bascompte, Marcelo Adrián Aizen, Colin Fontaine et al."
+date: '2010-07-01'
+pub-journal: "Bulletin of the Ecological Society of America"
+year: "2010"
+volume: "91"
+pages: "367–370"
+citation-detail: "2010, 91: 367–370"
+volume-pages: "Vol. 91: 367–370"
+authors-full: "Bascompte, J., Aizen, M. A., Fontaine, C., Fortuna, M. A., Jordano, P., Lewinsohn, T. M., Memmott, J., Olesen, J. M., Petanidou, T., Rico‐Gray, V. and Thompson, J. N."
+publisher: "Ecological Society of America"
+doi: 10.1890/0012-9623-91.3.367
+citation-url: https://doi.org/10.1890/0012-9623-91.3.367
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Bascompte, J., Aizen, M. A., Fontaine, C., Fortuna, M. A., Jordano, P., Lewinsohn, T. M., Memmott, J., Olesen, J. M., Petanidou, T., Rico‐Gray, V. and Thompson, J. N. 2010. Symposium 6: Mutualistic Networks. *Bulletin of the Ecological Society of America* 91: 367–370. <https://doi.org/10.1890/0012-9623-91.3.367>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Bulletin of the Ecological Society of America&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1890/0012-9623-91.3.367" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1890/0012-9623-91.3.367" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1890/0012-9623-91.3.367){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/36431)
+[OpenAlex](https://openalex.org/W1983437890)
+:::
+
+## BibTeX
+
+```bibtex
+@article{bascompte2010symposium,
+  title     = {Symposium 6: Mutualistic Networks},
+  author    = {Bascompte, Jordi and Aizen, Marcelo Adrián and Fontaine, Colin and Fortuna, Miguel A. and Jordano, Pedro and Lewinsohn, Thomas Michael and Memmott, Jane and Olesen, Jens Mogens and Petanidou, Theodora and Rico‐Gray, Víctor and Thompson, John N.},
+  journal   = {Bulletin of the Ecological Society of America},
+  year      = {2010},
+  volume    = {91},
+  number    = {3},
+  pages     = {367--370},
+  doi       = {10.1890/0012-9623-91.3.367},
+  url       = {https://doi.org/10.1890/0012-9623-91.3.367},
+  pdf       = {http://hdl.handle.net/10261/36431},
+  abbr      = {BESA},
+  selected  = {false}
+}
+```

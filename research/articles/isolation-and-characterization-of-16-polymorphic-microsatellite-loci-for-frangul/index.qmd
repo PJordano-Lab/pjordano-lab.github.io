@@ -1,0 +1,66 @@
+---
+title: "Isolation and characterization of 16 polymorphic microsatellite loci for Frangula alnus (Rhamnaceae)"
+authors: "Cristina Rigueiro, Juan Arroyo, R. RODRÍGUEZ et al."
+date: '2009-04-20'
+pub-journal: "Molecular Ecology Resources"
+year: "2009"
+volume: "9"
+pages: "986–989"
+citation-detail: "2009, 9: 986–989"
+volume-pages: "Vol. 9: 986–989"
+authors-full: "Rigueiro, C., Arroyo, J., RODRÍGUEZ, R., Hampe, A. and Jordano, P."
+publisher: "Wiley"
+doi: 10.1111/j.1755-0998.2009.02527.x
+citation-url: https://doi.org/10.1111/j.1755-0998.2009.02527.x
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Rigueiro, C., Arroyo, J., RODRÍGUEZ, R., Hampe, A. and Jordano, P. 2009. Isolation and characterization of 16 polymorphic microsatellite loci for Frangula alnus (Rhamnaceae). *Molecular Ecology Resources* 9: 986–989. <https://doi.org/10.1111/j.1755-0998.2009.02527.x>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Molecular Ecology Resources&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/j.1755-0998.2009.02527.x" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/j.1755-0998.2009.02527.x" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/j.1755-0998.2009.02527.x){.paper-link-primary}
+[PDF](http://hdl.handle.net/10261/38390)
+[OpenAlex](https://openalex.org/W2028251924)
+:::
+
+## BibTeX
+
+```bibtex
+@article{rigueiro2009isolation,
+  title     = {Isolation and characterization of 16 polymorphic microsatellite loci for Frangula alnus (Rhamnaceae)},
+  author    = {Rigueiro, Cristina and Arroyo, Juan and RODRÍGUEZ, R. and Hampe, Arndt and Jordano, Pedro},
+  journal   = {Molecular Ecology Resources},
+  year      = {2009},
+  volume    = {9},
+  number    = {3},
+  pages     = {986--989},
+  doi       = {10.1111/j.1755-0998.2009.02527.x},
+  url       = {https://doi.org/10.1111/j.1755-0998.2009.02527.x},
+  pdf       = {http://hdl.handle.net/10261/38390},
+  abbr      = {MER},
+  selected  = {false}
+}
+```

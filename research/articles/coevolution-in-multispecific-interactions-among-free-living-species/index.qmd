@@ -1,0 +1,66 @@
+---
+title: "Coevolution in Multispecific Interactions among Free-Living Species"
+authors: "Pedro Jordano"
+date: '2009-12-29'
+pub-journal: "Evolution: Education and Outreach"
+year: "2009"
+volume: "3"
+pages: "40–46"
+citation-detail: "2009, 3: 40–46"
+volume-pages: "Vol. 3: 40–46"
+authors-full: "Jordano, P."
+publisher: "BioMed Central"
+doi: 10.1007/s12052-009-0197-1
+citation-url: https://doi.org/10.1007/s12052-009-0197-1
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Jordano, P. 2009. Coevolution in Multispecific Interactions among Free-Living Species. *Evolution: Education and Outreach* 3: 40–46. <https://doi.org/10.1007/s12052-009-0197-1>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Evolution: Education and Outreach&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1007/s12052-009-0197-1" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1007/s12052-009-0197-1" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1007/s12052-009-0197-1){.paper-link-primary}
+[PDF](https://evolution-outreach.biomedcentral.com/counter/pdf/10.1007/s12052-009-0197-1)
+[OpenAlex](https://openalex.org/W2084952252)
+:::
+
+## BibTeX
+
+```bibtex
+@article{jordano2009coevolution,
+  title     = {Coevolution in Multispecific Interactions among Free-Living Species},
+  author    = {Jordano, Pedro},
+  journal   = {Evolution: Education and Outreach},
+  year      = {2009},
+  volume    = {3},
+  number    = {1},
+  pages     = {40--46},
+  doi       = {10.1007/s12052-009-0197-1},
+  url       = {https://doi.org/10.1007/s12052-009-0197-1},
+  pdf       = {https://evolution-outreach.biomedcentral.com/counter/pdf/10.1007/s12052-009-0197-1},
+  abbr      = {EEO},
+  selected  = {false}
+}
+```

@@ -1,0 +1,66 @@
+---
+title: "Ecological and evolutionary legacy of megafauna extinctions"
+authors: "Mauro Galetti, Marcos Moleón, Pedro Jordano et al."
+date: '2017-10-09'
+pub-journal: "Biological Reviews"
+year: "2017"
+volume: "93"
+pages: "845–862"
+citation-detail: "2017, 93: 845–862"
+volume-pages: "Vol. 93: 845–862"
+authors-full: "Galetti, M., Moleón, M., Jordano, P., Pires, M. M., Guimarães, P. R., Pape, T., Nichols, E., Hansen, D. M., Olesen, J. M., Munk, M., de Mattos, J. S., Schweiger, A., Owen‐Smith, N., Johnson, C. N., Marquis, R. J. and Svenning, J."
+publisher: "Wiley"
+doi: 10.1111/brv.12374
+citation-url: https://doi.org/10.1111/brv.12374
+format:
+  html:
+    toc: true
+---
+
+<!-- full-reference:start -->
+::: {.full-reference}
+Galetti, M., Moleón, M., Jordano, P., Pires, M. M., Guimarães, P. R., Pape, T., Nichols, E., Hansen, D. M., Olesen, J. M., Munk, M., de Mattos, J. S., Schweiger, A., Owen‐Smith, N., Johnson, C. N., Marquis, R. J. and Svenning, J. 2017. Ecological and evolutionary legacy of megafauna extinctions. *Biological Reviews* 93: 845–862. <https://doi.org/10.1111/brv.12374>
+:::
+<!-- full-reference:end -->
+
+## Publication Details
+
+**Published in:** Biological Reviews&emsp;&emsp;**Open Access:** Yes
+
+<!-- badges:start -->
+::: {.article-badges}
+<div class="badge-dimensions"><span class="__dimensions_badge_embed__" data-doi="10.1111/brv.12374" data-legend="always" data-style="small_circle"></span></div>
+
+<div class="badge-altmetric"><div class="altmetric-embed" data-doi="10.1111/brv.12374" data-badge-type="donut" data-badge-popover="right"></div></div>
+:::
+
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<!-- badges:end -->
+
+## Links
+
+::: {.paper-links}
+[DOI Link](https://doi.org/10.1111/brv.12374){.paper-link-primary}
+[PDF](https://www.zora.uzh.ch/handle/20.500.14742/142971)
+[OpenAlex](https://openalex.org/W2761128794)
+:::
+
+## BibTeX
+
+```bibtex
+@article{galetti2017ecological,
+  title     = {Ecological and evolutionary legacy of megafauna extinctions},
+  author    = {Galetti, Mauro and Moleón, Marcos and Jordano, Pedro and Pires, Mathias Mistretta and Guimarães, Paulo R. and Pape, Thomas and Nichols, Elizabeth and Hansen, Dennis M. and Olesen, Jens Mogens and Munk, Michael and Mattos, Jacqueline Salvi de and Schweiger, Andreas and Owen‐Smith, Norman and Johnson, Christopher N. and Marquis, Robert J. and Svenning, Jens‐Christian},
+  journal   = {Biological Reviews},
+  year      = {2017},
+  volume    = {93},
+  number    = {2},
+  pages     = {845--862},
+  doi       = {10.1111/brv.12374},
+  url       = {https://doi.org/10.1111/brv.12374},
+  pdf       = {https://www.zora.uzh.ch/handle/20.500.14742/142971},
+  abbr      = {BR},
+  selected  = {false}
+}
+```
