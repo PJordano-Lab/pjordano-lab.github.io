@@ -388,27 +388,27 @@ class OpenAlexArticleSync:
         return params
 
     def _fetch_all(self, filters, limit=None, max_retries=3):
-        """Fetch works matching `filters`, paging with a cursor.
+        """Fetch works matching `filters`, page by page.
 
         OpenAlex returns at most 200 records per request, so anything larger
-        (or unbounded) has to be walked with `cursor`. `limit` is the maximum
-        number of works to return overall; None means "everything".
+        (or unbounded) has to be walked with `page`. (`cursor` paging needs an
+        API key; `page` does not, and reaches the first 10,000 results.)
+        `limit` is the maximum number of works to return overall; None means
+        "everything".
         """
         url = f"{self.base_url}/works"
         works = []
-        cursor = '*'
+        page = 1
+        # Constant across pages: changing it would shift the page boundaries.
+        per_page = MAX_PER_PAGE if limit is None else min(MAX_PER_PAGE, limit)
 
-        while cursor:
-            remaining = MAX_PER_PAGE if limit is None else min(MAX_PER_PAGE, limit - len(works))
-            if remaining <= 0:
-                break
-
+        while limit is None or len(works) < limit:
             params = self._base_params()
             params.update({
                 'filter': ','.join(filters),
-                'per-page': remaining,
+                'per-page': per_page,
                 'sort': 'publication_date:desc',
-                'cursor': cursor,
+                'page': page,
             })
 
             for attempt in range(max_retries):
@@ -435,15 +435,14 @@ class OpenAlexArticleSync:
             batch = data.get('results', [])
             works.extend(batch)
 
-            meta = data.get('meta', {})
-            cursor = meta.get('next_cursor')
-            total = meta.get('count')
+            total = data.get('meta', {}).get('count')
             if total is not None:
                 print(f"  Retrieved {len(works)}/{total} works")
-            if not batch:
+            if len(batch) < per_page or (total is not None and len(works) >= total):
                 break
+            page += 1
 
-        return works
+        return works if limit is None else works[:limit]
 
     def fetch_author_works(self, author_name=None, orcid=None, limit=50):
         """Fetch works by author from OpenAlex"""
@@ -1190,7 +1189,7 @@ class OpenAlexArticleSync:
                   f"(datasets/code/appendices - linked from their parent paper)")
         print(f"Saved {len(generated)} article pages.")
 
-    def sync_author_works(self, author_name=None, orcid=None, limit=50):
+    def sync_author_works(self, author_name=None, orcid=None, limit=None):
         """Sync all works: fetch from OpenAlex, write BibTeX, CSV, and article pages."""
         articles = self.fetch_author_works(author_name=author_name, orcid=orcid, limit=limit)
 
@@ -1205,7 +1204,7 @@ class OpenAlexArticleSync:
 class FilteredOpenAlexSync(OpenAlexArticleSync):
     """Extended version with filtering options"""
 
-    def fetch_author_works(self, author_name=None, orcid=None, limit=50,
+    def fetch_author_works(self, author_name=None, orcid=None, limit=None,
                           min_citations=None, publication_year_from=None,
                           only_open_access=False, exclude_types=None):
         """Fetch works with advanced filtering"""
@@ -1242,5 +1241,5 @@ if __name__ == "__main__":
     syncer = FilteredOpenAlexSync()
     syncer.sync_author_works(
         orcid="0000-0003-2142-9116",
-        limit=50
+        limit=None
     )
