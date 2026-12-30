@@ -1,0 +1,12 @@
+# OpenAlex work IDs that open-alex.py leaves out of the site
+# (publications list, article pages, BibTeX file and CSV).
+# The ID is the last part of a work's OpenAlex URL.
+exclude:
+  # Not by this Pedro Jordano (ophthalmology paper by a namesake)
+  - W2014870194  # Coroiditis serpiginosa en paciente con carcinoma de cérvix uterino
+
+  # Chapters of the book "Mutualistic Networks" (2013); the book is listed
+  - W2484753843  # Ch. 1. Biodiversity and Plant-Animal Coevolution
+  - W4255944264  # Ch. 2. An Introduction to Complex Networks
+  - W2101651676  # Ch. 3. The Structure of Plant-Animal Mutualistic Networks
+  - W2480103259  # Ch. 5. Mutualistic Networks in Time and Space
