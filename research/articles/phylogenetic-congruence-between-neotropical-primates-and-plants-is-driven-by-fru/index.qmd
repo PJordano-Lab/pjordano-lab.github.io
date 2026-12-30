@@ -50,18 +50,17 @@ Fuzessy, L. F., Silveira, F. A. O., Culot, L., Jordano, P. and Verdú, M. 2021. 
 ## BibTeX
 
 ```bibtex
-@article{fuzessy2021phylogenetic,
-  title     = {Phylogenetic congruence between Neotropical primates and plants is driven by frugivory},
-  author    = {Fuzessy, Lisieux Franco and Silveira, Fernando A. O. and Culot, Laurence and Jordano, Pedro and Verdú, Miguel},
-  journal   = {Ecology Letters},
-  year      = {2021},
-  volume    = {25},
-  number    = {2},
-  pages     = {320--329},
-  doi       = {10.1111/ele.13918},
-  url       = {https://doi.org/10.1111/ele.13918},
-  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ele.13918},
-  abbr      = {EL},
-  selected  = {false}
+@article{RN30846,
+   author = {Fuzessy, Lisieux and Silveira, Fernando A. O. and Culot, Laurence and Jordano, Pedro and Verdú, Miguel},
+   title = {Phylogenetic congruence between Neotropical primates and plants is driven by frugivory},
+   journal = {Ecology Letters},
+   volume = {25},
+   number = {2},
+   pages = {320–329},
+   abstract = {Seed dispersal benefits plants and frugivores, and potentially drives co-evolution, with consequences to diversification evidenced for, e.g., primates. Evidence for macro-coevolutionary patterns in multi-specific, plant-animal mutualisms is scarce, and the mechanisms driving them remain unexplored. We tested for phylogenetic congruences in primate-plant interactions and showed strong cophylogenetic signals across Neotropical forests, suggesting that both primates and plants share evolutionary history. Phylogenetic congruence between Platyrrhini and Angiosperms was driven by the most generalist primates, modulated by their functional traits, interacting with a wide-range of Angiosperms. Consistently similar eco-evolutionary dynamics seem to be operating irrespective of local assemblages, since co-phylogenetic signal emerged independently across three Neotropical regions. Our analysis supports the idea that macroevolutionary, coevolved patterns among interacting mutualistic partners are driven by super-generalist taxa. Trait convergence among multiple partners within multi-specific assemblages appears as a mechanism favouring these likely coevolved outcomes.},
+   ISSN = {1461-023X, 1461-0248},
+   DOI = {10.1111/ele.13918},
+   year = {2022},
+   type = {Journal Article}
 }
 ```

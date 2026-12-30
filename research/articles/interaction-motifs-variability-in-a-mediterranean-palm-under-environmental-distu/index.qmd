@@ -48,17 +48,16 @@ Jácome‐Flores, M. E., Jordano, P., Delibes, M. and Fedriani, J. M. 2019. Inte
 ## BibTeX
 
 ```bibtex
-@article{jcomeflores2019interaction,
-  title     = {Interaction motifs variability in a Mediterranean palm under environmental disturbances: the mutualism–antagonism continuum},
-  author    = {Jácome‐Flores, Miguel E. and Jordano, Pedro and Delibes, Miguel and Fedriani, José María},
-  journal   = {Oikos},
-  year      = {2019},
-  volume    = {129},
-  number    = {3},
-  pages     = {367--379},
-  doi       = {10.1111/oik.06688},
-  url       = {https://doi.org/10.1111/oik.06688},
-  abbr      = {O},
-  selected  = {false}
+@article{RN27461,
+   author = {Jácome‐Flores, Miguel E. and Jordano, Pedro and Delibes, Miguel and Fedriani, Jose M.},
+   title = {Interaction motifs variability in a Mediterranean palm under environmental disturbances: the mutualism–antagonism continuum},
+   journal = {Oikos},
+   volume = {129},
+   number = {3},
+   pages = {367–379},
+   ISSN = {0030-1299, 1600-0706},
+   DOI = {10.1111/oik.06688},
+   year = {2020},
+   type = {Journal Article}
 }
 ```

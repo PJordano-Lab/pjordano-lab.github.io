@@ -49,18 +49,16 @@ Perea, A. J., Quintero, E., Isla, J., Acevedo‐Limón, L., Arroyo‐Correa, B.,
 ## BibTeX
 
 ```bibtex
-@article{perea2026seed,
-  title     = {Seed co‐occurrence caused by shared frugivores leaves a long‐lasting signal in the spatial co‐occurrence among plants},
-  author    = {Perea, Antonio J. and Quintero, Elena and Isla, Jorge and Acevedo‐Limón, Lucía and Arroyo‐Correa, Blanca and García, G. and Homet, Pablo and Wiegand, Thorsten and Jordano, Pedro},
-  journal   = {Oikos},
-  year      = {2026},
-  volume    = {2026},
-  number    = {9},
-  pages     = {e11830},
-  doi       = {10.1002/oik.11830},
-  url       = {https://doi.org/10.1002/oik.11830},
-  pdf       = {https://doi.org/10.1002/oik.11830},
-  abbr      = {O},
-  selected  = {false}
+@article{RN58507,
+   author = {Perea, Antonio J. and Quintero, Elena and Isla, Jorge and Acevedo‐Limón, Lucía and Arroyo‐Correa, Blanca and Calvo, Gemma and Homet, Pablo and Wiegand, Thorsten and Jordano, Pedro},
+   title = {Seed co‐occurrence caused by shared frugivores leaves a long‐lasting signal in the spatial co‐occurrence among plants},
+   journal = {Oikos},
+   volume = {2026},
+   number = {9},
+   ISSN = {0030-1299
+1600-0706},
+   DOI = {10.1002/oik.11830},
+   year = {2026},
+   type = {Journal Article}
 }
 ```

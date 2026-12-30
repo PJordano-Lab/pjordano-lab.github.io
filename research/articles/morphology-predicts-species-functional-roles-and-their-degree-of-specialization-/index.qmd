@@ -49,18 +49,15 @@ Dehling, D. M., Jordano, P., Schaefer, H. M., Böhning‐Gaese, K. and Schleunin
 ## BibTeX
 
 ```bibtex
-@article{dehling2016morphology,
-  title     = {Morphology predicts species' functional roles and their degree of specialization in plant–frugivore interactions},
-  author    = {Dehling, D. Matthias and Jordano, Pedro and Schaefer, H. Martin and Böhning‐Gaese, Katrin and Schleuning, Matthias},
-  journal   = {Proceedings of the Royal Society B: Biological Sciences},
-  year      = {2016},
-  volume    = {283},
-  number    = {1823},
-  pages     = {20152444},
-  doi       = {10.1098/rspb.2015.2444},
-  url       = {https://doi.org/10.1098/rspb.2015.2444},
-  pdf       = {https://royalsocietypublishing.org/doi/pdf/10.1098/rspb.2015.2444},
-  abbr      = {PRSBBS},
-  selected  = {false}
+@article{RN57489,
+   author = {Dehling, D Matthias and Jordano, Pedro and Schaefer, H Martin and Böhning-Gaese, Katrin and Schleuning, Matthias},
+   title = {Morphology predicts species' functional roles and their degree of specialization in plant{\textendash}frugivore interactions},
+   journal = {Proceedings of the Royal Society of London Series B-Biological Sciences},
+   volume = {283},
+   pages = {20152444},
+   DOI = {10.1098/rspb.2015.2444},
+   url = {http://rspb.royalsocietypublishing.org/content/royprsb/283/1823/20152444.full.pdf},
+   year = {2016},
+   type = {Journal Article}
 }
 ```

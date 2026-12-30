@@ -48,17 +48,21 @@ Rodríguez‐Rodríguez, M. C., Jordano, P. and Valido, A. 2013. Quantity and qu
 ## BibTeX
 
 ```bibtex
-@article{rodrguezrodrguez2013quantity,
-  title     = {Quantity and quality components of effectiveness in insular pollinator assemblages},
-  author    = {Rodríguez‐Rodríguez, María C. and Jordano, Pedro and Valido, Alfredo},
-  journal   = {Oecologia},
-  year      = {2013},
-  volume    = {173},
-  number    = {1},
-  pages     = {179--190},
-  doi       = {10.1007/s00442-013-2606-y},
-  url       = {https://doi.org/10.1007/s00442-013-2606-y},
-  abbr      = {O},
-  selected  = {false}
+@article{RN30805,
+   author = {Rodríguez-Rodríguez, María C. and Jordano, Pedro and Valido, Alfredo},
+   title = {Quantity and quality components of effectiveness in insular pollinator assemblages},
+   journal = {Oecologia},
+   volume = {173},
+   number = {1},
+   pages = {179–190},
+   keywords = {Canary Islands
+Bird pollination
+Lizard pollination
+Opportunistic nectar-feeding
+Plant reproductive biology},
+   ISSN = {0029-8549},
+   DOI = {10.1007/s00442-013-2606-y},
+   year = {2013},
+   type = {Journal Article}
 }
 ```

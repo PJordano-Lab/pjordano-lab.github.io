@@ -49,18 +49,16 @@ Jordano, P. and Herrera, C. M. 1981. THE FRUGIVOROUS DET OF BLACKCAP POPULATIONS
 ## BibTeX
 
 ```bibtex
-@article{jordano1981frugivorous,
-  title     = {THE FRUGIVOROUS DET OF BLACKCAP POPULATIONS SYLVIA ATRICAPILLA WINTERING IN SOUTHERN SPAIN},
-  author    = {Jordano, Pedro and Herrera, Carlos M.},
-  journal   = {Ibis},
-  year      = {1981},
-  volume    = {123},
-  number    = {4},
-  pages     = {502--507},
-  doi       = {10.1111/j.1474-919x.1981.tb04055.x},
-  url       = {https://doi.org/10.1111/j.1474-919x.1981.tb04055.x},
-  pdf       = {http://hdl.handle.net/10261/45064},
-  abbr      = {I},
-  selected  = {false}
+@article{RN26925,
+   author = {Jordano, Pedro and Herrera, Carlos M.},
+   title = {The frugivorous diet of blackcap populations Sylvia atricapilla wintering in Southern Spain},
+   journal = {Ibis},
+   volume = {123},
+   number = {4},
+   pages = {502–507},
+   abstract = {Blackcaps relied heavily on fruits, consuming insects only as a minor element in the diet.-P.J.Jarvis},
+   DOI = {10.1111/j.1474-919X.1981.tb04055.x},
+   year = {1981},
+   type = {Journal Article}
 }
 ```

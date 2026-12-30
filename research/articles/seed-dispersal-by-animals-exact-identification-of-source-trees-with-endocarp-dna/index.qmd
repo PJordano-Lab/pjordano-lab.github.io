@@ -49,18 +49,16 @@ Godoy, J. A. and Jordano, P. 2001. Seed dispersal by animals: exact identificati
 ## BibTeX
 
 ```bibtex
-@article{godoy2001seed,
-  title     = {Seed dispersal by animals: exact identification of source trees with endocarp DNA microsatellites},
-  author    = {Godoy, José Antonio and Jordano, Pedro},
-  journal   = {Molecular Ecology},
-  year      = {2001},
-  volume    = {10},
-  number    = {9},
-  pages     = {2275--2283},
-  doi       = {10.1046/j.0962-1083.2001.01342.x},
-  url       = {https://doi.org/10.1046/j.0962-1083.2001.01342.x},
-  pdf       = {http://hdl.handle.net/10261/42605},
-  abbr      = {ME},
-  selected  = {false}
+@article{RN28395,
+   author = {Godoy, Jose A. and Jordano, Pedro},
+   title = {Seed dispersal by animals: exact identification of source trees with endocarp DNA microsatellites},
+   journal = {Molecular Ecology},
+   volume = {10},
+   number = {9},
+   pages = {2275–2283},
+   ISSN = {0962-1083, 1365-294X},
+   DOI = {10.1046/j.0962-1083.2001.01342.x},
+   year = {2001},
+   type = {Journal Article}
 }
 ```

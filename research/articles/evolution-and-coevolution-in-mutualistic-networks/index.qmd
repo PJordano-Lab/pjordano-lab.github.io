@@ -49,18 +49,15 @@ Guimarães, P. R., Jordano, P. and Thompson, J. N. 2011. Evolution and coevoluti
 ## BibTeX
 
 ```bibtex
-@article{guimares2011evolution,
-  title     = {Evolution and coevolution in mutualistic networks},
-  author    = {Guimarães, Paulo R. and Jordano, Pedro and Thompson, John N.},
-  journal   = {Ecology Letters},
-  year      = {2011},
-  volume    = {14},
-  number    = {9},
-  pages     = {877--885},
-  doi       = {10.1111/j.1461-0248.2011.01649.x},
-  url       = {https://doi.org/10.1111/j.1461-0248.2011.01649.x},
-  pdf       = {http://hdl.handle.net/10261/40441},
-  abbr      = {EL},
-  selected  = {false}
+@article{RN57558,
+   author = {Guimarães Jr, Paulo R and Jordano, Pedro and Thompson, John N},
+   title = {Evolution and coevolution in mutualistic networks},
+   journal = {Ecology Letters},
+   volume = {14},
+   pages = {877–885},
+   DOI = {10.1111/j.1461-0248.2011.01649.x},
+   url = {https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1461-0248.2011.01649.x},
+   year = {2011},
+   type = {Journal Article}
 }
 ```

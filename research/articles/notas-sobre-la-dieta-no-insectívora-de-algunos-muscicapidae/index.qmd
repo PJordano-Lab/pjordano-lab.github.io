@@ -36,14 +36,13 @@ Jordano, P. 1987. Notas sobre la dieta no-insectívora de algunos Muscicapidae. 
 ## BibTeX
 
 ```bibtex
-@article{jordano1987notas,
-  title     = {Notas sobre la dieta no-insectívora de algunos Muscicapidae},
-  author    = {Jordano, Pedro},
-  journal   = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
-  year      = {1987},
-  volume    = {34},
-  pdf       = {https://digital.csic.es/bitstream/10261/45079/1/98.pdf},
-  abbr      = {NRC},
-  selected  = {false}
+@article{RN57469,
+   author = {Jordano, P},
+   title = {Notas sobre la dieta no-insectívora de algunos Muscicapidae},
+   journal = {Ardeola},
+   volume = {34},
+   pages = {89–98},
+   year = {2006},
+   type = {Journal Article}
 }
 ```

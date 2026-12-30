@@ -49,18 +49,15 @@ Gómez, J. M., Perfectti, F. and Jordano, P. 2011. The Functional Consequences o
 ## BibTeX
 
 ```bibtex
-@article{gmez2011functional,
-  title     = {The Functional Consequences of Mutualistic Network Architecture},
-  author    = {Gómez, José María and Perfectti, Francisco and Jordano, Pedro},
-  journal   = {PLoS ONE},
-  year      = {2011},
-  volume    = {6},
-  number    = {1},
-  pages     = {e16143},
-  doi       = {10.1371/journal.pone.0016143},
-  url       = {https://doi.org/10.1371/journal.pone.0016143},
-  pdf       = {https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0016143&type=printable},
-  abbr      = {PO},
-  selected  = {false}
+@article{RN25863,
+   author = {Gomez, J M and Jordano, P and Perfectti, F and Gómez, J M and Jordano, P and Perfectti, F},
+   title = {The functional consequences of mutualistic network architecture},
+   journal = {PLoS ONE},
+   volume = {6},
+   number = {1},
+   pages = {e16143–e16143},
+   DOI = {10.1371/journal.pone.0016143},
+   year = {2011},
+   type = {Journal Article}
 }
 ```

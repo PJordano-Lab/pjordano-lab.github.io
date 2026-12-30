@@ -37,14 +37,15 @@ Jordano, P., Pulido, F. J. A., Marín, J. A., García‐Castaño, J. L. and Garc
 ## BibTeX
 
 ```bibtex
-@incollection{jordano2004procesos,
-  title     = {Procesos de limitación demográfica},
-  author    = {Jordano, Pedro and Pulido, Fernando Javier Araujo and Marín, Juan Arroyo and García‐Castaño, Juan Luis and García-Fayos, Patricio},
-  booktitle = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
-  year      = {2004},
-  pages     = {231--250},
-  publisher = {Consejo Superior de Investigaciones Científicas},
-  pdf       = {https://digital.csic.es/bitstream/10261/40596/3/Procesos%20de%20limitaci%c3%b3n%20demogr%c3%a1fica.pdf},
-  selected  = {false}
+@inbook{RN11727,
+   author = {Jordano, Pedro and Pulido, Fernando and Arroyo, Juan and García-Castaño, Juan Luis and García-Fayos, Patricio},
+   title = {Procesos de limitación demográfica},
+   booktitle = {Ecología del bosque mediterráneo en un mundo cambiante},
+   editor = {Valladares, F},
+   publisher = {Ministerio de Medio Ambiente, EGRAF, S.A.},
+   address = {Madrid},
+   pages = {229–248},
+   year = {2004},
+   type = {Book Section}
 }
 ```

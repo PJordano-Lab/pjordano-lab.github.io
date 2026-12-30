@@ -49,18 +49,17 @@ Miguel, M. F., Jordano, P., Tabeni, S. and Campos, C. M. 2018. Context‐depende
 ## BibTeX
 
 ```bibtex
-@article{miguel2018contextdependency,
-  title     = {Context‐dependency and anthropogenic effects on individual plant–frugivore networks},
-  author    = {Miguel, M. Florencia and Jordano, Pedro and Tabeni, Solana and Campos, Claudia Mónica},
-  journal   = {Oikos},
-  year      = {2018},
-  volume    = {127},
-  number    = {7},
-  pages     = {1045--1059},
-  doi       = {10.1111/oik.04978},
-  url       = {https://doi.org/10.1111/oik.04978},
-  pdf       = {http://hdl.handle.net/11336/86740},
-  abbr      = {O},
-  selected  = {false}
+@article{RN57505,
+   author = {Miguel, M. Florencia and Jordano, Pedro and Tabeni, Solana and Campos, Claudia M.},
+   title = {Context-dependency and anthropogenic effects on individual plant-frugivore networks},
+   journal = {Oikos},
+   volume = {127},
+   pages = {1045–1059},
+   keywords = {ecological networks
+intrapopulation heterogeneity
+land uses},
+   DOI = {10.1111/oik.04978},
+   year = {2018},
+   type = {Journal Article}
 }
 ```

@@ -49,17 +49,14 @@ Cordero, S., Gálvez, F., Carvallo, G. O., Jordano, P. and Fontúrbel, F. E. 202
 ## BibTeX
 
 ```bibtex
-@article{cordero2025microhabitat,
-  title     = {Microhabitat structure modulates seed fate outcomes through differential effects on native and exotic rodent interactions in an endangered palm species},
-  author    = {Cordero, Sebastián and Gálvez, Francisca and Carvallo, Gastón O. and Jordano, Pedro and Fontúrbel, Francisco E.},
-  journal   = {Basic and Applied Ecology},
-  year      = {2025},
-  volume    = {90},
-  pages     = {140--145},
-  doi       = {10.1016/j.baae.2025.12.014},
-  url       = {https://doi.org/10.1016/j.baae.2025.12.014},
-  pdf       = {https://doi.org/10.1016/j.baae.2025.12.014},
-  abbr      = {BAE},
-  selected  = {false}
+@article{RN30793,
+   author = {Cordero, Sebastián and Gálvez, Francisca and Carvallo, Gastón O. and Jordano, Pedro and Fontúrbel, Francisco E.},
+   title = {Microhabitat structure modulates seed fate outcomes through differential effects on native and exotic rodent interactions in an endangered palm species},
+   journal = {Basic and Applied Ecology},
+   pages = {S1439179125001100},
+   ISSN = {14391791},
+   DOI = {10.1016/j.baae.2025.12.014},
+   year = {2025},
+   type = {Journal Article}
 }
 ```

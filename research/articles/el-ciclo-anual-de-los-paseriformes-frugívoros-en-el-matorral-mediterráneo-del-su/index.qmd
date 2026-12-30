@@ -36,14 +36,13 @@ Jordano, P. 1985. El ciclo anual de los Paseriformes frugívoros en el matorral 
 ## BibTeX
 
 ```bibtex
-@article{jordano1985el,
-  title     = {El ciclo anual de los Paseriformes frugívoros en el matorral mediterráneo del sur de España: importancia de su invernada y variaciones interanuales},
-  author    = {Jordano, Pedro},
-  journal   = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
-  year      = {1985},
-  volume    = {32},
-  pdf       = {http://hdl.handle.net/10261/45077},
-  abbr      = {NRC},
-  selected  = {false}
+@article{RN57500,
+   author = {Jordano, P},
+   title = {El ciclo anual de los paseriformes frugívoros en el matorral Mediterráneo del sur de España: importancia de su invernada y variaciones interanuales},
+   journal = {Ardeola},
+   volume = {32},
+   pages = {69–94},
+   year = {1985},
+   type = {Journal Article}
 }
 ```

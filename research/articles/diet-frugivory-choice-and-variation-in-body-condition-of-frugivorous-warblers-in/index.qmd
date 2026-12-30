@@ -34,13 +34,14 @@ Jordano, P. 1988. Diet. Frugivory choice and variation in body condition of frug
 ## BibTeX
 
 ```bibtex
-@article{jordano1988diet,
-  title     = {Diet. Frugivory choice and variation in body condition of frugivorous warblers in mediterranea schrubland},
-  author    = {Jordano, Pedro},
-  journal   = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
-  year      = {1988},
-  pdf       = {http://hdl.handle.net/10261/42662},
-  abbr      = {NRC},
-  selected  = {false}
+@article{RN59,
+   author = {Jordano, Pedro},
+   title = {Diet, fruit choice and variation in body condition of frugivorous warblers in Mediterranean scrubland},
+   journal = {Ardea},
+   volume = {76},
+   pages = {193–209},
+   keywords = {⛔ No DOI found},
+   year = {1988},
+   type = {Journal Article}
 }
 ```

@@ -35,13 +35,15 @@ Jordano, P., Galetti, M., Pizo and Silva, W. R. 2006. Ligando Frugivoria e Dispe
 ## BibTeX
 
 ```bibtex
-@incollection{jordano2006ligando,
-  title     = {Ligando Frugivoria e Dispersão de Sementes à Biologia da Conservação},
-  author    = {Jordano, Pedro and Galetti, Mauro and Pizo and Silva, W.R.},
-  booktitle = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
-  year      = {2006},
-  publisher = {Consejo Superior de Investigaciones Científicas},
-  pdf       = {http://hdl.handle.net/10261/40575},
-  selected  = {false}
+@inbook{RN11932,
+   author = {Jordano, Pedro and Galetti, M and SIlva, W R},
+   title = {Ligando frugivoria e dispersão de sementes a biologia da conservacao},
+   booktitle = {Biologia da conservação: essências},
+   editor = {Duarte, C F and Bergallo, H G and Dos Santos, M A and Va, A E},
+   publisher = {Editorial Rima},
+   address = {São Paulo, Brasil},
+   pages = {411–436},
+   year = {2006},
+   type = {Book Section}
 }
 ```

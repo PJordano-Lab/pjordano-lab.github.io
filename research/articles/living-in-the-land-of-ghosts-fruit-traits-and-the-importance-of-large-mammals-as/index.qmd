@@ -52,18 +52,15 @@ Donatti, C. I., Galetti, M., Pizo, M. A., R., J. G. P. and Jordano, P. 2007. Liv
 ## BibTeX
 
 ```bibtex
-@incollection{donatti2007living,
-  title     = {Living in the land of ghosts: fruit traits and the importance of large mammals as seed dispersers in the Pantanal, Brazil.},
-  author    = {Donatti, Camila I. and Galetti, Mauro and Pizo, Marco Aurélio and R., Jr. Guimarães P. and Jordano, Pedro},
-  booktitle = {Seed dispersal: theory and its application in a changing world},
-  year      = {2007},
-  pages     = {104--123},
-  publisher = {CABI},
-  address   = {UK},
-  isbn      = {9781845931650},
-  doi       = {10.1079/9781845931650.0104},
-  url       = {https://doi.org/10.1079/9781845931650.0104},
-  pdf       = {http://hdl.handle.net/11449/227373},
-  selected  = {false}
+@inbook{RN21689,
+   author = {Donatti, C I and Galetti, M and Pizo, M A and Guimarães Jr., P R and Jordano, Pedro},
+   title = {Living in the land of ghosts: Fruit traits and the importance of large mammals as seed dispersers in the Pantanal, Brazil},
+   booktitle = {Frugivory and seed dispersal: theory and applications in a changing world},
+   editor = {Dennis, A and Green, R and Schupp, E W and Wescott, D},
+   publisher = {Commonwealth Agricultural Bureau International},
+   address = {Wallingford, UK},
+   pages = {104–123},
+   year = {2007},
+   type = {Book Section}
 }
 ```

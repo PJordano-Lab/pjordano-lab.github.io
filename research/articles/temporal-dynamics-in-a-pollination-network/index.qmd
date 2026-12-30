@@ -49,18 +49,25 @@ Olesen, J. M., Bascompte, J., Elberling, H. and Jordano, P. 2008. TEMPORAL DYNAM
 ## BibTeX
 
 ```bibtex
-@article{olesen2008temporal,
-  title     = {TEMPORAL DYNAMICS IN A POLLINATION NETWORK},
-  author    = {Olesen, Jens Mogens and Bascompte, Jordi and Elberling, Heidi and Jordano, Pedro},
-  journal   = {Ecology},
-  year      = {2008},
-  volume    = {89},
-  number    = {6},
-  pages     = {1573--1582},
-  doi       = {10.1890/07-0451.1},
-  url       = {https://doi.org/10.1890/07-0451.1},
-  pdf       = {http://hdl.handle.net/10261/38399},
-  abbr      = {E},
-  selected  = {false}
+@article{RN4613,
+   author = {Olesen, JM and Bascompte, J and Elberling, H and Jordano, Pedro},
+   title = {Temporal dynamics in a pollination network},
+   journal = {Ecology},
+   volume = {89},
+   number = {6},
+   pages = {1573–1582},
+   keywords = {pollination
+phenology
+constraint
+abundance
+mutualistic
+ecological network
+network
+arctic
+linkages between species
+preferential attachment},
+   DOI = {10.1890/07-0451.1},
+   year = {2008},
+   type = {Journal Article}
 }
 ```

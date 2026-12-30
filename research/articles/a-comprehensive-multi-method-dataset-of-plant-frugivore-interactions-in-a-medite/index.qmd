@@ -49,18 +49,20 @@ Moracho, E., Arroyo, J. M., Arroyo‐Correa, B., Calvo, G., Homet, P., Isla, J.,
 ## BibTeX
 
 ```bibtex
-@article{moracho2026comprehensive,
-  title     = {A comprehensive, multi-method dataset of plant-frugivore interactions in a Mediterranean hotspot},
-  author    = {Moracho, Eva and Arroyo, Juan Miguel and Arroyo‐Correa, Blanca and Calvo, Gemma and Homet, Pablo and Isla, Jorge and Jácome‐Flores, Miguel E. and Mendoza, Irene and Quintero, Elena and Rodríguez‐Sánchez, Francisco and Villalva, Pablo and Jordano, Pedro},
-  journal   = {Scientific Data},
-  year      = {2026},
-  volume    = {13},
-  number    = {1},
-  pages     = {459},
-  doi       = {10.1038/s41597-026-06835-x},
-  url       = {https://doi.org/10.1038/s41597-026-06835-x},
-  pdf       = {https://doi.org/10.1038/s41597-026-06835-x},
-  abbr      = {SD},
-  selected  = {false}
+@article{RN31181,
+   author = {Moracho, Eva and Arroyo, Juan Miguel and Arroyo-Correa, Blanca and Calvo, Gemma and Homet, Pablo and Isla, Jorge and Jácome-Flores, Miguel and Mendoza, Irene and Quintero, Elena and Rodríguez-Sánchez, Francisco and Villalva, Pablo and Jordano, Pedro},
+   title = {A comprehensive, multi-method dataset of plant-frugivore interactions in a Mediterranean hotspot},
+   journal = {Scientific Data},
+   volume = {13},
+   number = {1},
+   pages = {459},
+   abstract = {Mutualistic plant-animal interactions for seed dispersal are crucial for vegetation dynamics, benefiting over half of the world’s plant species. Beyond the tropics, the Mediterranean biome harbors the highest proportion of species adapted to endozoochory, yet major gaps remain in quantifying interaction diversity in these biodiversity-rich areas and their links to ecosystem functioning. High-resolution, quantitative interaction data are essential not only to fill these gaps but also to enable large-scale ecological modeling of species interactions across biomes. Here, we present the FRUGivory INTegration (FRUGINT) dataset — an extensive collection of quantitative frugivory interactions and associated species traits from a Mediterranean biodiversity hotspot in southwestern Spain. By integrating six complementary sampling methods (camera trapping, continuous-monitoring cameras, DNA-barcoding, mist-netting, direct observation and track records) across multiple years, the dataset overcomes limitations of sampling biases, variable effort and spatio-temporal heterogeneity, providing a comprehensive picture of plant-frugivore interactions across the region. Based on a total of 37,923 interaction records and 481 unique pairwise interactions, involving 26 fleshy-fruited plant species present in Doñana and 78 frugivorous vertebrate species, FRUGINT yields estimates of regional-scale plant-frugivore networks based on pairwise interaction probabilities. The dataset encompasses both common and numerous rare interactions, offering a valuable resource for advancing research on plant-animal interactions, network ecology, and biodiversity conservation.},
+   keywords = {Science
+Humanities and Social Sciences
+multidisciplinary},
+   ISSN = {2052-4463},
+   DOI = {10.1038/s41597-026-06835-x},
+   year = {2026},
+   type = {Journal Article}
 }
 ```

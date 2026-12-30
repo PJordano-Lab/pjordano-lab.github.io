@@ -47,14 +47,14 @@ Bascompte, J. and Jordano, P. 2013. *Mutualistic Networks*. Princeton University
 ## BibTeX
 
 ```bibtex
-@book{bascompte2013mutualistic,
-  title     = {Mutualistic Networks},
-  author    = {Bascompte, Jordi and Jordano, Pedro},
-  year      = {2013},
-  publisher = {Princeton University Press},
-  isbn      = {9780691131269},
-  doi       = {10.23943/princeton/9780691131269.001.0001},
-  url       = {https://doi.org/10.23943/princeton/9780691131269.001.0001},
-  selected  = {false}
+@book{RN26844,
+   author = {Bascompte, Jordi and Jordano, Pedro},
+   title = {Mutualistic networks},
+   publisher = {Princeton University Press},
+   address = {Princeton, NJ},
+   series = {Monographs in Population Biology, No. 53},
+   pages = {1},
+   year = {2014},
+   type = {Book}
 }
 ```

@@ -52,18 +52,15 @@ Jordano, P. 2007. Frugivores, seeds and genes: analysing the key elements of see
 ## BibTeX
 
 ```bibtex
-@incollection{jordano2007frugivores,
-  title     = {Frugivores, seeds and genes: analysing the key elements of seed shadows.},
-  author    = {Jordano, Pedro},
-  booktitle = {Seed dispersal: theory and its application in a changing world},
-  year      = {2007},
-  pages     = {229--251},
-  publisher = {CABI},
-  address   = {UK},
-  isbn      = {9781845931650},
-  doi       = {10.1079/9781845931650.0229},
-  url       = {https://doi.org/10.1079/9781845931650.0229},
-  pdf       = {http://hdl.handle.net/10261/38467},
-  selected  = {false}
+@inbook{RN11338,
+   author = {Jordano, Pedro},
+   title = {Frugivores, seeds, and genes: analysing the key components of seed shadows},
+   booktitle = {Seed dispersal: theory and its application in a changing world},
+   editor = {Dennis, A J and Schupp, E W and Green, R and Westcott, D},
+   publisher = {CAB International Publishing},
+   address = {Wallingford, UK},
+   pages = {229–251},
+   year = {2007},
+   type = {Book Section}
 }
 ```

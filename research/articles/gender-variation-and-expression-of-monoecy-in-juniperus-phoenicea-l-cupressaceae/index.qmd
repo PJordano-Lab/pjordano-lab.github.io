@@ -49,18 +49,16 @@ Jordano, P. 1991. Gender Variation and Expression of Monoecy in Juniperus phoeni
 ## BibTeX
 
 ```bibtex
-@article{jordano1991gender,
-  title     = {Gender Variation and Expression of Monoecy in Juniperus phoenicea (L.) (Cupressaceae)},
-  author    = {Jordano, Pedro},
-  journal   = {Botanical Gazette},
-  year      = {1991},
-  volume    = {152},
-  number    = {4},
-  pages     = {476--485},
-  doi       = {10.1086/337909},
-  url       = {https://doi.org/10.1086/337909},
-  pdf       = {http://hdl.handle.net/10261/42658},
-  abbr      = {BG},
-  selected  = {false}
+@article{RN26814,
+   author = {Jordano, Pedro},
+   title = {Gender variation and expression of monoecy in Juniperus phoenicea (L.)(Cupressaceae)},
+   journal = {Botanical Gazette},
+   volume = {152},
+   number = {4},
+   pages = {476–485},
+   abstract = {Bot. Gaz.},
+   DOI = {10.1086/337909},
+   year = {1991},
+   type = {Journal Article}
 }
 ```

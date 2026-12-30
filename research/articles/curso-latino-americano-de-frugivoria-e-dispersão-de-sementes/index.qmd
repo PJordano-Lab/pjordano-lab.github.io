@@ -37,16 +37,21 @@ Jordano, P. and Galetti, M. 2010. Curso Latino Americano de Frugivoria e Dispers
 ## BibTeX
 
 ```bibtex
-@article{jordano2010curso,
-  title     = {Curso Latino Americano de Frugivoria e Dispersão de Sementes},
-  author    = {Jordano, Pedro and Galetti, Mauro},
-  journal   = {Ecosistemas},
-  year      = {2010},
-  volume    = {19},
-  number    = {3},
-  pages     = {89--93},
-  pdf       = {https://revistaecosistemas.net/index.php/ecosistemas/article/download/379/367},
-  abbr      = {E},
-  selected  = {false}
+@article{RN4053,
+   author = {Jordano, P and Galetti, M},
+   title = {Curso Latino Americano de Frugivoria e Dispersão de Sementes},
+   journal = {Ecosistemas},
+   volume = {19},
+   number = {3},
+   pages = {89–93},
+   keywords = {Animales frugívoros
+Cursos
+Dispersión de semillas
+Ecología
+info:eu-repo/semantics/article
+Interacciones planta-animal},
+   DOI = {10.7818/re.2014.19-3.00},
+   year = {2010},
+   type = {Journal Article}
 }
 ```

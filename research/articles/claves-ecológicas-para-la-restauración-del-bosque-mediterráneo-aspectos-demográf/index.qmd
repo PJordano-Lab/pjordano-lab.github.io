@@ -37,16 +37,13 @@ Jordano, P., Zamora, R., Marañón, T. and Arroyo, J. 2002. Claves ecológicas p
 ## BibTeX
 
 ```bibtex
-@article{jordano2002claves,
-  title     = {Claves ecológicas para la restauración del bosque mediterráneo. Aspectos demográficos, ecofisiológicos y genéticos},
-  author    = {Jordano, Pedro and Zamora, Regino and Marañón, Teodoro and Arroyo, Juan},
-  journal   = {Ecosistemas},
-  year      = {2002},
-  volume    = {11},
-  number    = {1},
-  pages     = {83--92},
-  pdf       = {https://revistaecosistemas.net/index.php/ecosistemas/article/download/308/303},
-  abbr      = {E},
-  selected  = {false}
+@article{RN57964,
+   author = {Jordano, Pedro and Zamora, Regino and Marañón, T and Arroyo, J},
+   title = {Claves ecol{ó}gicas para la restauraci{ó}n del bosque mediterr{á}neo. Aspectos demogr{á}ficos, ecofisiol{ó}gicos y gen{é}ticos},
+   journal = {Ecosistemas},
+   volume = {10},
+   pages = {1–13},
+   year = {2005},
+   type = {Journal Article}
 }
 ```

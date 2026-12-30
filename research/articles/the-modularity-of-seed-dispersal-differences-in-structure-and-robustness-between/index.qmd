@@ -49,18 +49,15 @@ Mello, M. A. R., Marquitti, F. M. D., Guimarães, P. R., Kalko, E. K. V., Jordan
 ## BibTeX
 
 ```bibtex
-@article{mello2011modularity,
-  title     = {The modularity of seed dispersal: differences in structure and robustness between bat– and bird–fruit networks},
-  author    = {Mello, Marco A. R. and Marquitti, Flávia Maria Darcie and Guimarães, Paulo R. and Kalko, Elisabeth K. V. and Jordano, Pedro and Aguiar, Marcus A. M. de},
-  journal   = {Oecologia},
-  year      = {2011},
-  volume    = {167},
-  number    = {1},
-  pages     = {131--140},
-  doi       = {10.1007/s00442-011-1984-2},
-  url       = {https://doi.org/10.1007/s00442-011-1984-2},
-  pdf       = {https://hdl.handle.net/20.500.12733/1659002},
-  abbr      = {O},
-  selected  = {false}
+@article{RN57546,
+   author = {Mello, Marco Aurelio Ribeiro and Marquitti, Flávia Maria Darcie and Guimaraes, Paulo R and Kalko, Elisabeth Klara Viktoria and Jordano, Pedro and Aguiar, Marcus Aloizio Martinez},
+   title = {The modularity of seed dispersal: differences in structure and robustness between bat- and bird-fruit networks},
+   journal = {Oecologia},
+   volume = {167},
+   pages = {131–140},
+   DOI = {10.1007/s00442-011-1984-2},
+   url = {https://link.springer.com/content/pdf/10.1007%2Fs00442-011-1984-2.pdf},
+   year = {2011},
+   type = {Journal Article}
 }
 ```

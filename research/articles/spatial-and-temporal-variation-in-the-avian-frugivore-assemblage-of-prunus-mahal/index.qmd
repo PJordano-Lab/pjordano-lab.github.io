@@ -49,18 +49,14 @@ Jordano, P. 1994. Spatial and Temporal Variation in the Avian-Frugivore Assembla
 ## BibTeX
 
 ```bibtex
-@article{jordano1994spatial,
-  title     = {Spatial and Temporal Variation in the Avian-Frugivore Assemblage of Prunus mahaleb: Patterns and Consequences},
-  author    = {Jordano, Pedro},
-  journal   = {Oikos},
-  year      = {1994},
-  volume    = {71},
-  number    = {3},
-  pages     = {479},
-  doi       = {10.2307/3545836},
-  url       = {https://doi.org/10.2307/3545836},
-  pdf       = {http://hdl.handle.net/10261/42647},
-  abbr      = {O},
-  selected  = {false}
+@article{RN27293,
+   author = {Jordano, Pedro},
+   title = {Spatial and temporal variation in the avian-frugivore assemblage of Prunus mahaleb: patterns and consequences},
+   journal = {Oikos},
+   volume = {71},
+   pages = {479–491},
+   DOI = {10.2307/3545836},
+   year = {1994},
+   type = {Journal Article}
 }
 ```

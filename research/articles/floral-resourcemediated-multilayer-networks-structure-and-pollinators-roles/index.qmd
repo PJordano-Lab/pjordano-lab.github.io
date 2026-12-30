@@ -49,18 +49,18 @@ Ballarin, C. S., Amorim, F. W. and Jordano, P. 2026. Floral resource‐mediated 
 ## BibTeX
 
 ```bibtex
-@article{ballarin2026floral,
-  title     = {Floral resource‐mediated multilayer networks: structure and pollinators' roles},
-  author    = {Ballarin, Caio S. and Amorim, Felipe Wanderley and Jordano, Pedro},
-  journal   = {Oikos},
-  year      = {2026},
-  volume    = {2026},
-  number    = {8},
-  pages     = {e11581},
-  doi       = {10.1002/oik.11581},
-  url       = {https://doi.org/10.1002/oik.11581},
-  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/oik.11581},
-  abbr      = {O},
-  selected  = {false}
+@article{RN58430,
+   author = {Ballarin, Caio S. and Amorim, Felipe W. and Jordano, Pedro},
+   title = {Floral resource‐mediated multilayer networks: structure and pollinators' roles},
+   journal = {Oikos},
+   volume = {2026},
+   pages = {e11581},
+   ISSN = {0030-1299
+1600-0706},
+   DOI = {10.1002/oik.11581},
+   url = {https://nsojournals.onlinelibrary.wiley.com/doi/epdf/10.1002/oik.11581
+https://nsojournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/oik.11581?download=true},
+   year = {2026},
+   type = {Journal Article}
 }
 ```

@@ -33,12 +33,13 @@ Jordano, P. and Diego, P. 2013. Relaciones entre plantas y aves frugivoras en el
 ## BibTeX
 
 ```bibtex
-@article{jordano2013relaciones,
-  title     = {Relaciones entre plantas y aves frugivoras en el matorral mediterráneo del área de Doñana},
-  author    = {Jordano, Pedro and Diego, Pedro},
-  journal   = {Dialnet (Universidad de la Rioja)},
-  year      = {2013},
-  abbr      = {DDL},
-  selected  = {false}
+@phdthesis{RN57945,
+   author = {Jordano, Pedro},
+   title = {Relaciones entre plantas y aves frugivoras en el matorral mediterráneo del área de Doñana},
+   university = {Universidad de Sevilla},
+   type = {Ph.D. Thesis},
+   url = {https://hdl.handle.net/11441/70423},
+   year = {1984},
+   type = {Thesis}
 }
 ```

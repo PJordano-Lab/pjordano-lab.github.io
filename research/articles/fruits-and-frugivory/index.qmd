@@ -52,18 +52,16 @@ Jordano, P. 2000. Fruits and frugivory. In: *Seeds: the ecology of regeneration 
 ## BibTeX
 
 ```bibtex
-@incollection{jordano2000fruits,
-  title     = {Fruits and frugivory.},
-  author    = {Jordano, Pedro},
-  booktitle = {Seeds: the ecology of regeneration in plant communities},
-  year      = {2000},
-  pages     = {125--165},
-  publisher = {CABI Publishing},
-  address   = {UK},
-  isbn      = {9780851999470},
-  doi       = {10.1079/9780851994321.0125},
-  url       = {https://doi.org/10.1079/9780851994321.0125},
-  pdf       = {https://digital.csic.es/bitstream/10261/42695/1/Jordano2000_FruFrug.pdf},
-  selected  = {false}
+@inbook{RN57999,
+   author = {Jordano, Pedro},
+   title = {Fruits and frugivory},
+   booktitle = {Seeds: the ecology of regeneration in plant communities},
+   editor = {Gallagher, R S},
+   publisher = {Commonwealth Agricultural Bureau International},
+   address = {Wallingford, England},
+   edition = {3rd},
+   pages = {18–61},
+   year = {2014},
+   type = {Book Section}
 }
 ```

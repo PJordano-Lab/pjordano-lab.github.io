@@ -49,18 +49,16 @@ Villalva, P., Quintero, E., Isla, J. and Jordano, P. 2024. Fleshy‐Fruit Consum
 ## BibTeX
 
 ```bibtex
-@article{villalva2024fleshyfruit,
-  title     = {Fleshy‐Fruit Consumption in Doñana},
-  author    = {Villalva, Pablo and Quintero, Elena and Isla, Jorge and Jordano, Pedro},
-  journal   = {Bulletin of the Ecological Society of America},
-  year      = {2024},
-  volume    = {106},
-  number    = {1},
-  pages     = {e02197},
-  doi       = {10.1002/bes2.2197},
-  url       = {https://doi.org/10.1002/bes2.2197},
-  pdf       = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/bes2.2197},
-  abbr      = {BESA},
-  selected  = {false}
+@article{RN30261,
+   author = {Villalva, Pablo and Quintero, Elena and Isla, Jorge and Jordano, Pedro},
+   title = {Fleshy‐fruit consumption in Doñana},
+   journal = {The Bulletin of the Ecological Society of America},
+   volume = {106},
+   number = {1},
+   pages = {e02197},
+   ISSN = {0012-9623, 2327-6096},
+   DOI = {10.1002/bes2.2197},
+   year = {2024},
+   type = {Journal Article}
 }
 ```

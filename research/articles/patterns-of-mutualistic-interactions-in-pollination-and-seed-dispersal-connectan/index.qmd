@@ -49,18 +49,14 @@ Jordano, P. 1987. Patterns of Mutualistic Interactions in Pollination and Seed D
 ## BibTeX
 
 ```bibtex
-@article{jordano1987patterns,
-  title     = {Patterns of Mutualistic Interactions in Pollination and Seed Dispersal: Connectance, Dependence Asymmetries, and Coevolution},
-  author    = {Jordano, Pedro},
-  journal   = {The American Naturalist},
-  year      = {1987},
-  volume    = {129},
-  number    = {5},
-  pages     = {657--677},
-  doi       = {10.1086/284665},
-  url       = {https://doi.org/10.1086/284665},
-  pdf       = {http://hdl.handle.net/10261/42668},
-  abbr      = {AN},
-  selected  = {false}
+@article{RN25572,
+   author = {Jordano, Pedro},
+   title = {Patterns of mutualistic interactions in pollination and seed dispersal: connectance, dependence asymmetries, and coevolution},
+   journal = {American Naturalist},
+   volume = {129},
+   pages = {657–677},
+   DOI = {10.1086/284665},
+   year = {1987},
+   type = {Journal Article}
 }
 ```

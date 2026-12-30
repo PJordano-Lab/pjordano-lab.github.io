@@ -48,17 +48,17 @@ Bascompte, J., Jordano, P. and Olesen, J. M. 2006. Response to Comment on "Asymm
 ## BibTeX
 
 ```bibtex
-@article{bascompte2006response,
-  title     = {Response to Comment on "Asymmetric Coevolutionary Networks Facilitate Biodiversity Maintenance"},
-  author    = {Bascompte, Jordi and Jordano, Pedro and Olesen, Jens Mogens},
-  journal   = {Science},
-  year      = {2006},
-  volume    = {313},
-  number    = {5795},
-  pages     = {1887},
-  doi       = {10.1126/science.1129628},
-  url       = {https://doi.org/10.1126/science.1129628},
-  abbr      = {S},
-  selected  = {false}
+@article{RN57467,
+   author = {Holland, J Nathaniel and Okuyama, Toshinori and DeAngelis, Donald L and Bascompte, Jordi and Jordano, Pedro and Olesen, Jens M},
+   title = {Comment on "Asymmetric coevolutionary networks facilitate biodiversity maintenance''},
+   journal = {Science},
+   volume = {313},
+   pages = {––},
+   keywords = {Competition
+Interaction Strength
+Stability},
+   DOI = {10.1126/science.1129628},
+   year = {2006},
+   type = {Journal Article}
 }
 ```

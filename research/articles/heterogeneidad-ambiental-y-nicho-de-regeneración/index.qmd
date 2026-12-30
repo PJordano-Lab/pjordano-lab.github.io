@@ -35,13 +35,16 @@ Marañón, T., Camarero, J. J., Gutiérrez, J. C., Esteban, M. D., Espelta, J. M
 ## BibTeX
 
 ```bibtex
-@incollection{maran2004heterogeneidad,
-  title     = {Heterogeneidad ambiental y nicho de regeneración},
-  author    = {Marañón, Teodoro and Camarero, J. Julio and Gutiérrez, Jorge Castro and Esteban, Mario Díaz and Espelta, Josep María and Hampe, Arndt and Jordano, Pedro and Ros, Fernando Valladares and Verdú, Miguel and Zamora, Regino},
-  booktitle = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
-  year      = {2004},
-  publisher = {Consejo Superior de Investigaciones Científicas},
-  pdf       = {https://digital.csic.es/bitstream/10261/40606/3/Heterogeneidad%20ambiental.pdf},
-  selected  = {false}
+@inbook{RN57983,
+   author = {Marañón, Teodoro and Camarero, Jesús Julio and Castro, Jorge and Díaz, Mario and Espelta, Josep María and Hampe, Arndt and Jordano, Pedro and Valladares, Fernando and Verdú, Miguel and Zamora, R},
+   title = {Heterogeneidad ambiental y nichos de regeneraci{ó}n},
+   booktitle = {Ecología del bosque mediterráneo en un mundo cambiante},
+   editor = {Valladares, F. },
+   publisher = {EGRAF S.A.},
+   address = {Madrid},
+   pages = {69–99},
+   ISBN = {84-8014-552-8},
+   year = {2004},
+   type = {Book Section}
 }
 ```

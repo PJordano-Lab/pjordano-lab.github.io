@@ -52,18 +52,15 @@ Godínez-Alvarez, H. O. and Jordano, P. 2007. An empirical approach to analysing
 ## BibTeX
 
 ```bibtex
-@incollection{godnezalvarez2007empirical,
-  title     = {An empirical approach to analysing the demographic consequences of seed dispersal by frugivores.},
-  author    = {Godínez-Alvarez, Héctor Octavio and Jordano, Pedro},
-  booktitle = {Seed dispersal: theory and its application in a changing world},
-  year      = {2007},
-  pages     = {391--406},
-  publisher = {CABI},
-  address   = {UK},
-  isbn      = {9781845931650},
-  doi       = {10.1079/9781845931650.0391},
-  url       = {https://doi.org/10.1079/9781845931650.0391},
-  pdf       = {http://hdl.handle.net/10261/38516},
-  selected  = {false}
+@inbook{RN27319,
+   author = {Godinez-Alvarez, H and Jordano, P},
+   title = {An empirical approach to analysing the demographic consequences of seed dispersal by frugivores},
+   booktitle = {Seed dispersal theory and its application in a changing world},
+   publisher = {CAB Interantional Publishing},
+   address = {Wallingford, UK},
+   pages = {391–406},
+   abstract = {This chapter reviews some existing approaches to the study of seed dispersal and presents a brief discussion of the population projected matrix models which are commonly used in plant demographic studies. Empirical data are used to illustrate the idea and the possible benefits and disadvantages of the empirical approach to analysing the demographic consequences of seed dispersal (of Neobuxbaumia tetetzo) by frugivores (e.g. birds and bats) are discussed. It argues that matrix population models can incorporate the necessary elements of analysis to clearly integrate the effects of frugivore activity on plant population dynamics.},
+   year = {2007},
+   type = {Book Section}
 }
 ```

@@ -49,18 +49,16 @@ Bascompte, J., Jordano, P., Melián, C. J. and Olesen, J. M. 2003. The nested as
 ## BibTeX
 
 ```bibtex
-@article{bascompte2003nested,
-  title     = {The nested assembly of plant–animal mutualistic networks},
-  author    = {Bascompte, Jordi and Jordano, Pedro and Melián, Carlos J. and Olesen, Jens Mogens},
-  journal   = {Proceedings of the National Academy of Sciences},
-  year      = {2003},
-  volume    = {100},
-  number    = {16},
-  pages     = {9383--9387},
-  doi       = {10.1073/pnas.1633576100},
-  url       = {https://doi.org/10.1073/pnas.1633576100},
-  pdf       = {https://europepmc.org/articles/PMC170927},
-  abbr      = {PNAS},
-  selected  = {false}
+@article{RN152,
+   author = {Bascompte, J. and Jordano, P. and Melian, C. J. and Olesen, J. M.},
+   title = {The nested assembly of plant-animal mutualistic networks},
+   journal = {Proceedings of the National Academy of Sciences},
+   volume = {100},
+   number = {16},
+   pages = {9383–9387},
+   ISSN = {0027-8424, 1091-6490},
+   DOI = {10.1073/pnas.1633576100},
+   year = {2003},
+   type = {Journal Article}
 }
 ```

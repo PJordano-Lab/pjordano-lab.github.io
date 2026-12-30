@@ -36,14 +36,13 @@ Jordano, P. 1981. Relaciones interespecificas y coexistencia entre el Águila Re
 ## BibTeX
 
 ```bibtex
-@article{jordano1981relaciones,
-  title     = {Relaciones interespecificas y coexistencia entre el Águila Real (Aquila chrysaetos) y el Águila Perdicera (Hieraaetus fasciatus) en sierra Morena central},
-  author    = {Jordano, Pedro},
-  journal   = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
-  year      = {1981},
-  volume    = {28},
-  pdf       = {https://digital.csic.es/bitstream/10261/45073/1/1170.pdf},
-  abbr      = {NRC},
-  selected  = {false}
+@article{RN6376,
+   author = {Jordano, P},
+   title = {Relaciones interespecíficas y coexistencia entre el águila real (Aquila chrysaetos) y el águila perdicera (Hieraaëtus fasciatus) en Sierra Morena central},
+   journal = {Ardeola},
+   volume = {28},
+   pages = {67–88},
+   year = {2006},
+   type = {Journal Article}
 }
 ```

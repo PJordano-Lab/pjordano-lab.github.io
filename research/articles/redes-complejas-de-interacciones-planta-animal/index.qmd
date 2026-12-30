@@ -35,13 +35,15 @@ Jordano, P., Vázquez, D. E. and Bascompte, J. 2009. Redes complejas de interacc
 ## BibTeX
 
 ```bibtex
-@incollection{jordano2009redes,
-  title     = {Redes complejas de interacciones planta-animal},
-  author    = {Jordano, Pedro and Vázquez, Diego Ezequiel and Bascompte, Jordi},
-  booktitle = {DIGITAL.CSIC (Spanish National Research Council (CSIC))},
-  year      = {2009},
-  publisher = {Consejo Superior de Investigaciones Científicas},
-  pdf       = {https://digital.csic.es/bitstream/10261/40617/1/Jordano_etal_2009_CYTED_Cap1.pdf},
-  selected  = {false}
+@inbook{RN57504,
+   author = {Jordano, Pedro and Vázquez, D and Bascompte, J},
+   title = {Redes complejas de interacciones planta---animal},
+   booktitle = {Interacciones planta---animal y la conservaci{ó}n de la biodiversidad},
+   editor = {Medel, R and Zamora, R and Aizen, M and Dirzo, R},
+   publisher = {CYTED},
+   address = {Madrid},
+   pages = {17–41},
+   year = {2009},
+   type = {Book Section}
 }
 ```

@@ -49,18 +49,17 @@ Hutchinson, M. C., Mora, B. B., Pilosof, S., Barner, A. K., Kéfi, S., Thébault
 ## BibTeX
 
 ```bibtex
-@article{hutchinson2018seeing,
-  title     = {Seeing the forest for the trees: Putting multilayer networks to work for community ecology},
-  author    = {Hutchinson, Matthew C. and Mora, Bernat Bramon and Pilosof, Shai and Barner, Allison K. and Kéfi, Sonia and Thébault, Élisa and Jordano, Pedro and Stouffer, Daniel B.},
-  journal   = {Functional Ecology},
-  year      = {2018},
-  volume    = {33},
-  number    = {2},
-  pages     = {206--217},
-  doi       = {10.1111/1365-2435.13237},
-  url       = {https://doi.org/10.1111/1365-2435.13237},
-  pdf       = {https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2435.13237},
-  abbr      = {FE},
-  selected  = {false}
+@article{RN58425,
+   author = {Hutchinson, Matthew C. and Bramon Mora, Bernat and Pilosof, Shai and Barner, Allison K. and Kéfi, Sonia and Thébault, Elisa and Jordano, Pedro and Stouffer, Daniel B. and Godoy, Oscar},
+   title = {Seeing the forest for the trees: Putting multilayer networks to work for community ecology},
+   journal = {Functional Ecology},
+   volume = {33},
+   number = {2},
+   pages = {206–217},
+   ISSN = {0269-8463
+1365-2435},
+   DOI = {10.1111/1365-2435.13237},
+   year = {2018},
+   type = {Journal Article}
 }
 ```

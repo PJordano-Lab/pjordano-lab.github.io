@@ -48,17 +48,26 @@ Bascompte, J., Jordano, P. and Olesen, J. M. 2006. Asymmetric Coevolutionary Net
 ## BibTeX
 
 ```bibtex
-@article{bascompte2006asymmetric,
-  title     = {Asymmetric Coevolutionary Networks Facilitate Biodiversity Maintenance},
-  author    = {Bascompte, Jordi and Jordano, Pedro and Olesen, Jens Mogens},
-  journal   = {Science},
-  year      = {2006},
-  volume    = {312},
-  number    = {5772},
-  pages     = {431--433},
-  doi       = {10.1126/science.1123412},
-  url       = {https://doi.org/10.1126/science.1123412},
-  abbr      = {S},
-  selected  = {false}
+@article{RN57991,
+   author = {Bascompte, Jordi and Jordano, Pedro and Olesen, Jens M},
+   title = {Asymetric coevolutionary networks facilitate biodiversity maintenance},
+   journal = {Science},
+   volume = {312},
+   pages = {431–433},
+   abstract = {The mutualistic interactions between plants and their pollinators or seed dispersers have played a major role in the maintenance of Earth's biodiversity. To investigate how coevolutionary interactions are shaped within species-rich communities, we characterized the architecture of an array of quantitative, mutualistic networks spanning a broad geographic range. These coevolutionary networks are highly asymmetric, so that if a plant species depends strongly on an animal species, the animal depends weakly on the plant. By using a simple dynamical model, we showed that asymmetries inherent in coevolutionary networks may enhance long-term coexistence and facilitate biodiversity maintenance.},
+   keywords = {Animals
+Biodiversity
+Biological
+Biological Evolution
+Ecosystem
+Mathematics
+Models
+Plant Physiological Phenomena
+Pollen
+Symbiosis},
+   ISSN = {1095-9203},
+   DOI = {10.1126/science.1123412},
+   year = {2006},
+   type = {Journal Article}
 }
 ```

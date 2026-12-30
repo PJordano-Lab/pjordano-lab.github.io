@@ -49,18 +49,15 @@ Jordano, P. 2016. Natural history matters: how biological constraints shape dive
 ## BibTeX
 
 ```bibtex
-@article{jordano2016natural,
-  title     = {Natural history matters: how biological constraints shape diversified interactions in pollination networks},
-  author    = {Jordano, Pedro},
-  journal   = {Journal of Animal Ecology},
-  year      = {2016},
-  volume    = {85},
-  number    = {6},
-  pages     = {1423--1426},
-  doi       = {10.1111/1365-2656.12584},
-  url       = {https://doi.org/10.1111/1365-2656.12584},
-  pdf       = {https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2656.12584},
-  abbr      = {JAE},
-  selected  = {false}
+@article{RN3836,
+   author = {Jordano, Pedro and Cocucci, Andrea and Sazatornil, In Focus},
+   title = {Natural history matters: how biological constraints shape diversified interactions in pollination networks},
+   journal = {Journal of Animal Ecology},
+   volume = {85},
+   number = {1867},
+   pages = {1423–1426},
+   DOI = {10.1111/1365-2656.12584},
+   year = {2016},
+   type = {Journal Article}
 }
 ```

@@ -49,18 +49,16 @@ Emer, C., Jordano, P., Pizo, M. A., Ribeiro, M. C., da Silva, F. R. and Galetti,
 ## BibTeX
 
 ```bibtex
-@article{emer2019seed,
-  title     = {Seed dispersal networks in tropical forest fragments: Area effects, remnant species, and interaction diversity},
-  author    = {Emer, Carine and Jordano, Pedro and Pizo, Marco Aurélio and Ribeiro, Milton Cézar and Silva, Fernanda Ribeiro da and Galetti, Mauro},
-  journal   = {Biotropica},
-  year      = {2019},
-  volume    = {52},
-  number    = {1},
-  pages     = {81--89},
-  doi       = {10.1111/btp.12738},
-  url       = {https://doi.org/10.1111/btp.12738},
-  pdf       = {https://www.biorxiv.org/content/biorxiv/early/2019/10/24/701730.full.pdf},
-  abbr      = {B},
-  selected  = {false}
+@article{RN147,
+   author = {Emer, Carine and Jordano, Pedro and Pizo, Marco A. and Ribeiro, Milton C. and Silva, Fernanda R. and Galetti, Mauro},
+   title = {Seed dispersal networks in tropical forest fragments: Area effects, remnant species, and interaction diversity},
+   journal = {Biotropica},
+   volume = {52},
+   number = {1},
+   pages = {81–89},
+   ISSN = {0006-3606, 1744-7429},
+   DOI = {10.1111/btp.12738},
+   year = {2020},
+   type = {Journal Article}
 }
 ```

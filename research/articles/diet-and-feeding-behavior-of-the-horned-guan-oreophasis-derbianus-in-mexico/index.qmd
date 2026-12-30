@@ -48,17 +48,27 @@ González‐García, F., Santana-C., E., Jordano, P., Rico‐Gray, V. and Moline
 ## BibTeX
 
 ```bibtex
-@article{gonzlezgarca2017diet,
-  title     = {Diet and Feeding Behavior of the Horned Guan (Oreophasis derbianus) In Mexico},
-  author    = {González‐García, Fernando and Santana-C., Eduardo and Jordano, Pedro and Rico‐Gray, Víctor and Moliner, Vicente Urios},
-  journal   = {The Wilson Journal of Ornithology},
-  year      = {2017},
-  volume    = {129},
-  number    = {4},
-  pages     = {771--782},
-  doi       = {10.1676/16-041.1},
-  url       = {https://doi.org/10.1676/16-041.1},
-  abbr      = {WJO},
-  selected  = {false}
+@article{RN27194,
+   author = {González-García, Author Fernando and Santana, Eduardo and Jordano, Pedro D and Rico-Gray, Victor and Moliner, Vicente Urios and The, Source and Journal, Wilson and Derbianus, Oreophasis and Alez-garc, Fernando Gonz and Santana-c, Eduardo and Jordano, Pedro D},
+   title = {Diet and Feeding Behavior of the Horned Guan ( Oreophasis derbianus ) In Mexico Your use of this PDF , the BioOne Web site , and all posted and associated content},
+   journal = {Wilson Journal of Ornithology},
+   volume = {129},
+   number = {4},
+   pages = {771–782},
+   keywords = {frugivory
+is
+foraging behavior
+forest birds
+el triunfo biosphere reserve
+horned guan
+mexican cloud forest
+oreophasis derbianus
+conservation of neotropical montane
+endemic to the humid
+montane forest of southern
+the horned guan},
+   DOI = {10.1676/16-041.1},
+   year = {2017},
+   type = {Journal Article}
 }
 ```

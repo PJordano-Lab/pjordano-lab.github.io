@@ -49,18 +49,14 @@ Jordano, P. 1993. Pollination biology of Prunus mahaleb L.: deferred consequence
 ## BibTeX
 
 ```bibtex
-@article{jordano1993pollination,
-  title     = {Pollination biology of Prunus mahaleb L.: deferred consequences of gender variation for fecundity and seed size},
-  author    = {Jordano, Pedro},
-  journal   = {Biological Journal of the Linnean Society},
-  year      = {1993},
-  volume    = {50},
-  number    = {1},
-  pages     = {65--84},
-  doi       = {10.1111/j.1095-8312.1993.tb00919.x},
-  url       = {https://doi.org/10.1111/j.1095-8312.1993.tb00919.x},
-  pdf       = {http://hdl.handle.net/10261/42654},
-  abbr      = {BJLS},
-  selected  = {false}
+@article{RN17168,
+   author = {Jordano, P},
+   title = {Pollination biology of Prunus mahaleb L.: deferred consequences of gender variation for fecundity and seed size},
+   journal = {Biological Journal of the Linnean Society},
+   volume = {50},
+   pages = {65–84},
+   DOI = {10.1111/j.1095-8312.1993.tb00919.x},
+   year = {1993},
+   type = {Journal Article}
 }
 ```

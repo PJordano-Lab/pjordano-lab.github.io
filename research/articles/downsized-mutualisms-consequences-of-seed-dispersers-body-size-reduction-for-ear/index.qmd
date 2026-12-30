@@ -49,18 +49,14 @@ Pérez‐Méndez, N., Jordano, P. and Valido, A. 2014. Downsized mutualisms: Con
 ## BibTeX
 
 ```bibtex
-@article{prezmndez2014downsized,
-  title     = {Downsized mutualisms: Consequences of seed dispersers’ body-size reduction for early plant recruitment},
-  author    = {Pérez‐Méndez, Néstor and Jordano, Pedro and Valido, Alfredo},
-  journal   = {Perspectives in Plant Ecology, Evolution and Systematics},
-  year      = {2014},
-  volume    = {17},
-  number    = {2},
-  pages     = {151--159},
-  doi       = {10.1016/j.ppees.2014.12.001},
-  url       = {https://doi.org/10.1016/j.ppees.2014.12.001},
-  pdf       = {http://americanae.aecid.es/americanae/es/registros/registro.do?tipoRegistro=MTD&idBib=3100359},
-  abbr      = {PPES},
-  selected  = {false}
+@article{RN26128,
+   author = {Pérez-Méndez, Néstor and Jordano, Pedro and Valido, Alfredo},
+   title = {Downsized mutualisms: Consequences of seed dispersers{\textquoteright} body-size reduction for early plant recruitment},
+   journal = {Perspectives in Plant Ecology Evolution and Systematics},
+   volume = {17},
+   pages = {151–159},
+   DOI = {10.1016/j.ppees.2014.12.001},
+   year = {2015},
+   type = {Journal Article}
 }
 ```

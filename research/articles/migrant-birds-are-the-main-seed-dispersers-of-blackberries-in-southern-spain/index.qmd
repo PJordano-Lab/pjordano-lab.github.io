@@ -49,18 +49,14 @@ Jordano, P. 1982. Migrant Birds Are the Main Seed Dispersers of Blackberries in 
 ## BibTeX
 
 ```bibtex
-@article{jordano1982migrant,
-  title     = {Migrant Birds Are the Main Seed Dispersers of Blackberries in Southern Spain},
-  author    = {Jordano, Pedro},
-  journal   = {Oikos},
-  year      = {1982},
-  volume    = {38},
-  number    = {2},
-  pages     = {183},
-  doi       = {10.2307/3544018},
-  url       = {https://doi.org/10.2307/3544018},
-  pdf       = {http://hdl.handle.net/10261/45061},
-  abbr      = {O},
-  selected  = {false}
+@article{RN27495,
+   author = {Jordano, Pedro},
+   title = {Migrant birds are the main seed dispersers of blackberries in Southern Spain},
+   journal = {Oikos},
+   volume = {38},
+   pages = {183–193},
+   DOI = {10.2307/3544018},
+   year = {1982},
+   type = {Journal Article}
 }
 ```

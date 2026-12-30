@@ -49,18 +49,18 @@ Olesen, J. M., Bascompte, J., Dupont, Y. L. and Jordano, P. 2007. The modularity
 ## BibTeX
 
 ```bibtex
-@article{olesen2007modularity,
-  title     = {The modularity of pollination networks},
-  author    = {Olesen, Jens Mogens and Bascompte, Jordi and Dupont, Yoko Luise and Jordano, Pedro},
-  journal   = {Proceedings of the National Academy of Sciences},
-  year      = {2007},
-  volume    = {104},
-  number    = {50},
-  pages     = {19891--19896},
-  doi       = {10.1073/pnas.0706375104},
-  url       = {https://doi.org/10.1073/pnas.0706375104},
-  pdf       = {https://pmc.ncbi.nlm.nih.gov/articles/PMC2148393/pdf/zpq19891.pdf},
-  abbr      = {PNAS},
-  selected  = {false}
+@article{RN5202,
+   author = {Olesen, Jens M and Bascompte, Jordi and Dupont, Yoko L and Jordano, Pedro},
+   title = {The modularity of pollination networks},
+   journal = {Proceedings of the National Academy of Sciences USA},
+   volume = {104},
+   number = {December},
+   pages = {19891–19896},
+   keywords = {mutualistic networks
+ecological netwo
+pollinaton},
+   DOI = {10.1073/pnas.0706375104},
+   year = {2007},
+   type = {Journal Article}
 }
 ```

@@ -37,16 +37,14 @@ Jordano, P. 1990. Biología de la reproducción de tres especies del género lon
 ## BibTeX
 
 ```bibtex
-@article{jordano1990biologa,
-  title     = {Biología de la reproducción de tres especies del género lonicera (Caprifoliaceae)en la Sierra de Cazorla},
-  author    = {Jordano, Pedro},
-  journal   = {Anales del Jardín Botánico de Madrid},
-  year      = {1990},
-  volume    = {48},
-  number    = {1},
-  pages     = {31--52},
-  pdf       = {https://dialnet.unirioja.es/descarga/articulo/2953979.pdf},
-  abbr      = {ADJBDM},
-  selected  = {false}
+@article{RN613,
+   author = {Jordano, Pedro},
+   title = {Biolog{í}a de la reproducci{ó}n de tres especies del g{é}nero Lonicera (Caprifoliaceae) en la Sierra de Cazorla},
+   journal = {Anal. Jard. Bot. Madrid},
+   volume = {48},
+   pages = {31–52},
+   keywords = {⛔ No DOI found},
+   year = {1990},
+   type = {Journal Article}
 }
 ```

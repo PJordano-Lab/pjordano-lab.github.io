@@ -49,18 +49,17 @@ Villalva, P. and Jordano, P. 2026. A Machine Learning Application to Camera‐Tr
 ## BibTeX
 
 ```bibtex
-@article{villalva2026machine,
-  title     = {A Machine Learning Application to Camera‐Traps: Robust Species Interactions Datasets for Analysis of Mutualistic Networks},
-  author    = {Villalva, Pablo and Jordano, Pedro},
-  journal   = {Ecology and Evolution},
-  year      = {2026},
-  volume    = {16},
-  number    = {1},
-  pages     = {e72584},
-  doi       = {10.1002/ece3.72584},
-  url       = {https://doi.org/10.1002/ece3.72584},
-  pdf       = {https://doi.org/10.1002/ece3.72584},
-  abbr      = {EE},
-  selected  = {false}
+@article{RN30458,
+   author = {Villalva, Pablo and Jordano, Pedro},
+   title = {A machine learning application to camera‐traps: robust species interactions datasets for analysis of mutualistic networks},
+   journal = {Ecology and Evolution},
+   volume = {16},
+   number = {1},
+   pages = {e72584},
+   abstract = {Recording and quantifying ecological interactions is vital for understanding biodiversity, ecosystem stability, and resilience. Camera traps have become a key tool for documenting plant-animal interactions, especially when combined with computer vision (CV) technology to handle large datasets. However, creating comprehensive ecological interaction databases remains challenging due to labor-intensive processes and a lack of standardization. While CV aids in data processing, it has limitations, including information loss, which can impact subsequent analyses.},
+   DOI = {10.1002/ece3.72584},
+   url = {https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.72584?download=true},
+   year = {2026},
+   type = {Journal Article}
 }
 ```
